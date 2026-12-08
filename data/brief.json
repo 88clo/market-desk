@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-07",
+  "label": "Mon, Dec 7",
+  "items": [
+    {
+      "cat": "Money", "g": "money",
+      "head": "Warren Buffett dies at 96",
+      "hook": "Berkshire confirmed Dec 1 that he died peacefully; Greg Abel runs the company and Howard Buffett chairs the board.",
+      "deep": "The partner who shaped him had a far harder life. In 1953, at 29, Charlie Munger was divorced, nearly broke and living apart from the family home. Then his nine-year-old son Teddy was diagnosed with leukemia. A friend recalled Munger holding the boy in the hospital, then walking the streets of Pasadena weeping. Teddy died in 1955. In his fifties, a botched cataract operation left Munger blind in his left eye, and the pain grew so bad that he had the eye removed. When doctors warned the other eye could fail too, he began learning braille. It didn't, and he kept reading until he died at 99. Buffett's own private life was unusual too. His wife Susie moved to San Francisco in 1977. Before she left, she introduced him to Astrid Menks, who moved in with him. The three stayed close, signing Christmas cards \"Warren, Susie and Astrid.\" He married Astrid in 2006, two years after Susie died.",
+      "ask": "Munger said self-pity was one of the worst ways to think. Who do you know who came back from something like that, and what did they do differently?",
+      "src": [["ABC News", "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"], ["Munger biography", "https://en.wikipedia.org/wiki/Charlie_Munger"], ["Joshua Kennon on Munger", "https://www.joshuakennon.com/if-charlie-munger-didnt-quit-when-he-was-divorced-broke-and-burying-his-9-year-old-son-you-have-no-excuse/"]]
+    },
+    {
+      "cat": "New York", "g": "city",
+      "head": "City offers a 10-year path to legalize basement apartments",
+      "hook": "Owners of one- and two-family homes would get ten years to make basement units legal, and tenants could stay meanwhile. A public hearing is set for Jan 5.",
+      "deep": "These are the apartments that drowned people. When Hurricane Ida hit in 2021, 13 New Yorkers died, and 11 of them were in flooded basement units. Tens of thousands of people still live in illegal basements and cellars, and it's some of the cheapest housing in the city. The obvious answer has failed before. A 2019 pilot in East New York drew just one homeowner, who never finished. The new rules try to make legalizing realistic: a decade to comply, phased fire-safety rules, and no eligibility in high flood-risk zones, which take in about 2% of basement units. The trade-off is plain. Push too hard and owners stay off the books, so tenants get evicted or stay hidden. Push too gently and the next storm finds them still there.",
+      "ask": "Who do you know who has lived in a basement or cellar unit? What did it take to make it work?",
+      "src": [["La Voce di New York", "https://lavocedinewyork.com/en/new-york/2026/12/03/city-proposes-ten-year-path-to-legalize-thousands-of-basement-apartments/"], ["amNY", "https://www.amny.com/news/mamdani-revives-basement-apartments-plan/"]]
+    },
+    {
+      "cat": "Politics", "g": "pol",
+      "head": "Chuck Schumer won't run again in 2028",
+      "hook": "The Senate Democratic leader will retire after more than 50 years in elected office.",
+      "deep": "He started young. Schumer grew up in Sheepshead Bay, the son of a man who ran a small exterminating business. In 1974, fresh out of Harvard Law, he won a State Assembly seat at 23, the youngest member since Theodore Roosevelt. Eighteen years in the House followed, then the Senate in 1998. In 2021 he became the first Jewish Senate majority leader. Even now he visits all 62 New York counties every year, still uses a beat-up flip phone, and holds his famous Sunday press conferences. He'll leave the Senate having spent essentially his whole adult life in one line of work, starting in the same Brooklyn he still talks about.",
+      "ask": "If you'd started your career at 23 and done one thing for 50 years, what would you hope it added up to?",
+      "src": [["Malay Mail (AFP profile)", "https://www.malaymail.com/news/world/2026/12/03/be-the-bridge-at-76-tireless-us-senate-operator-chuck-schumer-facing-calls-to-pass-the-torch/245621"], ["Democracy Now headlines, Dec 7", "https://www.democracynow.org/2026/12/7/headlines"]]
+    },
+    {
+      "cat": "World", "g": "world",
+      "head": "Gadi Eisenkot set to replace Netanyahu as Israel's prime minister",
+      "hook": "The former army chief, whose party won 21 seats, has the mandate to form a government. A Knesset confirmation is expected this week.",
+      "deep": "The personal side is hard to separate from the politics. Three years ago this week, on Dec 7, 2023, Eisenkot's son Gal, a 25-year-old reservist, was killed fighting in northern Gaza. Days later his nephew Maor was killed there too. At the funeral the general who had once run the whole army spoke simply as a father: \"Our young son Galush, your mother and I are here with a multitude to honor you one last time.\" He is likely to take office within days of that anniversary. He was a member of the war cabinet when his son died, and he has said he wants a broad unity government. Whatever people think of his politics, he will be leading a country through a war that cost him a child.",
+      "ask": "How do you think losing a child in a war changes how a leader weighs decisions about that war?",
+      "src": [["Jerusalem Post", "https://www.jpost.com/israel-news/article-777364"], ["Jerusalem Post live updates", "https://www.jpost.com/onlybody/blog/917084"], ["Democracy Now headlines, Dec 7", "https://www.democracynow.org/2026/12/7/headlines"]]
+    },
+    {
+      "cat": "Energy", "g": "world",
+      "head": "Attacks escalate in the Strait of Hormuz",
+      "hook": "Iran says five tankers caught fire after hitting mines. Weekly crossings fell 18% to 107 in late November.",
+      "deep": "What's unusual is that there are two blockades at once. The US has blockaded Iran's ports, and Iran has closed the strait in return. A June deal to trade one for the other fell apart. The IMO counts at least 150 incidents involving merchant ships in nine months of war. This one strait used to carry about a fifth of the world's oil and gas. Analysts expect tit-for-tat strikes rather than all-out war. Iran has also threatened Gulf undersea cables and data centres, which would carry the fight from shipping into the internet itself.",
+      "ask": "If one waterway can move the price of gas everywhere, what else do you think we depend on without noticing?",
+      "src": [["Al Jazeera explainer, Dec 4", "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"], ["Democracy Now headlines, Dec 7", "https://www.democracynow.org/2026/12/7/headlines"]]
+    },
+    {
+      "cat": "Tech & AI", "g": "sci",
+      "head": "AI models found flaws in the math behind some internet encryption",
+      "hook": "OpenAI and Anthropic each reported the flaws to the US government. NSA, CISA and nine tech companies are urging a faster move to post-quantum encryption.",
+      "deep": "This used to be the plot of a spy thriller: a machine finds cracks in the codes that protect bank logins and private messages. The companies say the flaws aren't an immediate threat and don't touch the new post-quantum standards. Still, both have moved up their own migration to the first half of 2027. Security people worry about \"harvest now, decrypt later\": someone records encrypted traffic today and waits for the tools to unlock it. If that's possible, the deadline isn't when the codes break. It's however long your secrets need to stay secret, which for medical records or diplomatic cables can be decades.",
+      "ask": "What's something you'd want kept private for 20 years, not just today?",
+      "src": [["Mind & Machine Weekly, Dec 6", "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december"]]
+    },
+    {
+      "cat": "Science", "g": "sci",
+      "head": "Humans carried wallabies across 100 km of open sea 42,000 years ago",
+      "hook": "A study in Science found two wallaby species on Indonesia's Tanimbar Islands that could only have arrived with people.",
+      "deep": "You can't take live animals across more than 100 km of sea by accident. Someone had to catch them, keep them alive and load them into boats, which means planning, food and a reason to bring them along. Doing that 42,000 years ago pushes back what we think Ice Age people could manage. The boats are long gone, and all that's left are the animals' bones. Still, the picture is hard to shake: early sailors bringing a living pantry, or maybe pets, to an island they couldn't yet see.",
+      "ask": "If you were sailing toward land you couldn't see, what one living thing would you bring?",
+      "src": [["Science (DOI)", "https://doi.org/10.1126/science.aeh5214"], ["Next Horizon roundup, Dec 6", "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-6-2026.html"]]
+    },
+    {
+      "cat": "Health", "g": "sci",
+      "head": "Washington proposes an official definition of \"ultra-processed\" food",
+      "hook": "HHS and USDA's proposed research definition is based on ingredients. School-meal changes come with it, and a 30-day comment period is open.",
+      "deep": "\"Ultra-processed\" is everywhere in health talk, but nobody had agreed what it means. That made it hard to study and impossible to regulate. The draft takes a practical approach: it looks at what's in the food, such as artificial colorings, non-nutritive sweeteners, certain preservatives, and additives for flavor, sweetness or texture. Under that test, some foods sold as healthy, like protein bars, flavored yogurts and diet drinks, could count, while some plain-looking foods wouldn't. Once a definition exists, it starts to shape research, school lunches and eventually labels, so a technical paper could end up changing what's on supermarket shelves.",
+      "ask": "What's one food you'd be surprised, or annoyed, to see called ultra-processed?",
+      "src": [["Weekly Health Debrief", "https://taylorgarvey.substack.com/p/the-weekly-health-debrief-november-672"]]
+    },
+    {
+      "cat": "Climate", "g": "sci",
+      "head": "The UN climate science panel is short of cash",
+      "hook": "The IPCC reportedly needs about $24 million to finish its next big report, which governments rely on for the 2028 global stocktake.",
+      "deep": "The world's main scientific assessment of climate change runs on a surprisingly small budget. One newsletter puts the gap at about $24 million to keep the IPCC going through 2029. That's less than one big-budget movie. It also reports that Saudi Arabia has given about $20,000 to the trust fund since 1989. At the same time, about 120 countries are back in London trying to agree on a path to net-zero shipping, an industry that produces 2–3% of global emissions. Some of the most consequential decisions get made by under-funded panels and in quiet rooms.",
+      "ask": "Which matters more to you, the big climate headlines or the small rules that decide what actually changes?",
+      "src": [["Climate Diplomacy Brief, Dec 1", "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-december"]]
+    },
+    {
+      "cat": "Books", "g": "cult",
+      "head": "The New York Times picks its 10 best books of 2026",
+      "hook": "The list includes Colson Whitehead's \"Cool Machine\", which ends his Harlem trilogy in 1980s New York, and Heather Ann Thompson's \"Fear and Fury\".",
+      "deep": "\"Fear and Fury\" goes back to a moment many older New Yorkers remember well. In December 1984, Bernhard Goetz shot four Black teenagers on a subway train and was treated as a folk hero by part of the city. Thompson, who won the Pulitzer for her book on the Attica uprising, uses the case to ask how fear of crime and racial violence became normal in American life. The book arrives as the city is again debating subway safety, the same week thousands marched for a chef killed in a subway beating. It shows how the city tends to argue over who gets to feel safe underground, and who gets to decide.",
+      "ask": "How safe does the subway feel to you now compared with when you first moved here?",
+      "src": [["NYT list via Diken", "https://www.diken.com.tr/new-york-times-secti-2026nin-en-iyi-10-kitabi/"], ["Book Riot", "https://bookriot.com/?p=666604"]]
+    },
+    {
+      "cat": "Film", "g": "cult",
+      "head": "Awards season starts, and \"Project Hail Mary\" wins best film from the National Board of Review",
+      "hook": "The Board also named Phil Lord and Christopher Miller best director. Elsewhere, Antonio Banderas won the New York critics' supporting-actor award for the small indie \"Tony\".",
+      "deep": "The book behind it has an unusual history. Andy Weir, who wrote it, broke through with \"The Martian\", which he first posted free on his website a chapter at a time while working as a software engineer. Readers asked for an easier format, so he put it on Kindle for 99 cents. It climbed the charts, then got a publishing deal and a Matt Damon movie. \"Project Hail Mary\" now wins prizes alongside films from much bigger names. A hobby project became a career because readers found it first.",
+      "ask": "What's something you made just for fun that turned out to matter more than you expected?",
+      "src": [["Spokesman-Review on awards week", "https://www.spokesman.com/stories/2026/dec/06/oscar-season-is-finally-here-who-were-the-big-winn/"]]
+    },
+    {
+      "cat": "Stage", "g": "cult",
+      "head": "August Wilson's \"Seven Guitars\" returns at Lincoln Center",
+      "hook": "Ruben Santiago-Hudson directs it at the Mitzi E. Newhouse Theater, through Jan 17. Reviews call it slow but deeply felt.",
+      "deep": "The director was in the original. Santiago-Hudson won a Tony playing Canewell in the 1996 Broadway premiere, and 30 years later he is staging the play himself. Wilson's own story is just as striking. He dropped out of high school at 15 after a teacher accused him of plagiarizing a paper he had actually written. Then he educated himself at the Carnegie Library in Pittsburgh. He went on to write the Century Cycle, ten plays covering each decade of Black life in the 20th century, nine of them set in Pittsburgh's Hill District. \"Seven Guitars\" is set in 1948. It opens just after a musician's funeral, then goes back to his last week among the neighbors who share his backyard.",
+      "ask": "Who's a teacher, good or bad, who changed the direction of your life?",
+      "src": [["New York Theatre Guide review", "https://www.newyorktheatreguide.com/reviews/seven-guitars-off-broadway-review"], ["amNY", "https://www.amny.com/"]]
+    },
+    {
+      "cat": "Sports", "g": "sport",
+      "head": "St. John's beats No. 6 Arizona 64–62 at the Garden",
+      "hook": "It's the Red Storm's biggest ranked win since 2018. Keyshawn Hall scored 19 of his 20 points after halftime.",
+      "deep": "The ending came down to who could handle the pressure. Hall played the final stretch with four fouls, one away from fouling out. With 3.7 seconds left he made both free throws to win it. At the other end, Arizona's Ruben Prey missed two free throws with 1.2 seconds left. Same shot, same building, opposite results. LeBron James sat courtside to watch his son Bryce's Arizona team, a night after playing in Atlanta. For a New York program that hasn't had many nights like this in years, it was a loud one at MSG.",
+      "ask": "When have you had to deliver with everyone watching? What helped you not choke?",
+      "src": [["Washington Times (AP)", "https://www.washingtontimes.com/news/2026/dec/5/st-johns-earns-biggest-ranked-win-since-2018-knocks-no-6-arizona/"], ["KSAT (AP)", "https://www.ksat.com/sports/2026/12/05/halls-big-2nd-second-half-and-clutch-free-throws-lift-no-15-st-johns-over-no-6-arizona-64-62/"]]
+    },
+    {
+      "cat": "Lives", "g": "life",
+      "head": "Andrea Stewart-Cousins, 76, first woman to lead the New York State Senate",
+      "hook": "She died suddenly in late November. Westchester's Shelley Mayer was elected Dec 4 to succeed her.",
+      "deep": "She came to elected office late. She spent decades in the private sector and didn't take a public job until 1992, when she became director of community affairs for Yonkers. She won her Senate seat by unseating Nick Spano. By 2019 she led the chamber, the first woman and the first Black woman to do so. In those years Albany passed a large share of what New Yorkers now take for granted, including rent-law changes, a climate law, legal cannabis and \"good cause\" eviction protections. She and Assembly Speaker Carl Heastie called themselves the \"Wonder Twins.\" Asked about her style, she said, \"I do prefer order to chaos.\"",
+      "ask": "Do you think starting a big career late is an advantage? Who do you know who did it?",
+      "src": [["City & State", "https://www.cityandstateny.com/personality/2026/11/andrea-stewart-cousins-dies-76/417444/"], ["amNY", "https://www.amny.com/"]]
+    }
+  ]
+}
