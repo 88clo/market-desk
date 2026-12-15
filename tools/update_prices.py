@@ -50,8 +50,19 @@ try:
     p, _ = fetch('CL=F', '3mo'); pulse['oil'] = {'last': round(p[-1][1], 2), 'chg4w': round((p[-1][1] / back(p, 20) - 1) * 100, 1)}
 except Exception as e: print('oil failed', e)
 
+# Latest price for every market move in the weekly log, so the page can show "since then".
+weekly_now = dict(old.get('weekly_now', {}))
+try:
+    syms = sorted({w['market']['sym'] for w in json.load(open('data/weekly.json'))['weeks']})
+except Exception as e:
+    syms = []; print('weekly log unreadable', e)
+for s in syms:
+    try:
+        p, _ = fetch(s, '5d'); weekly_now[s] = [round(p[-1][1], 2), p[-1][0]]
+    except Exception as e: print('weekly fetch failed', s, e)
+
 out = {'asof': dt.datetime.now(NY).isoformat(timespec='minutes'),
        'note': 'Daily closes; the last point is the latest price during market hours.',
-       'series': series, 'pulse': pulse}
+       'series': series, 'pulse': pulse, 'weekly_now': weekly_now}
 json.dump(out, open(OUT, 'w'), separators=(',', ':'))
 print('updated', out['asof'], json.dumps(pulse))

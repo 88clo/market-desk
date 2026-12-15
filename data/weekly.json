@@ -1,0 +1,245 @@
+{
+ "note": "One story and one market move per week. Fill in each verdict at year-end: did it still matter?",
+ "weeks": [
+  {
+   "week": "2026-10-05",
+   "spx_wk": 1.2,
+   "news": {
+    "head": "10-year Treasury yield hits 5.31%, its highest since 2002",
+    "why": "Inflation worries pushed long-term borrowing costs to a 24-year high on Oct 5, raising mortgage and corporate borrowing costs.",
+    "src": [
+     [
+      "S&P 500 dashboard timeline",
+      "https://88clo.github.io/market-desk/spx/"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "^GSPC",
+    "name": "S&P 500",
+    "head": "Record close of 7,819 on Oct 6",
+    "why": "The peak before the AI unwind. Everything below is measured against it.",
+    "close": 7811.54,
+    "close_date": "2026-10-09",
+    "wk": 1.2
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-10-12",
+   "spx_wk": -1.9,
+   "news": {
+    "head": "Brent oil touches $110 as Hormuz shipping is disrupted",
+    "why": "First time at that level since May. It raised fears that inflation would push the Fed to hike.",
+    "src": [
+     [
+      "JournalArta, Oct 17",
+      "https://journalarta.com/en/2026/10/17/stock-market-week-chip-selloff-ai-debt-fears/"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "SMH",
+    "name": "Chip stocks (SMH)",
+    "head": "Worst chip week since April 2025",
+    "why": "Debt worries at AI cloud renters like CoreWeave made investors question who will pay for the AI build-out. Micron and AMD each fell about 13–15%.",
+    "close": 539.79,
+    "close_date": "2026-10-16",
+    "wk": -10.5
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-10-19",
+   "spx_wk": -0.5,
+   "news": {
+    "head": "Iran's Revolutionary Guards say their war doctrine is turning offensive",
+    "why": "An escalation in rhetoric as the Iran war entered its eighth month and Hormuz traffic kept shrinking.",
+    "src": [
+     [
+      "Al Jazeera live blog, Oct 22",
+      "https://www.aljazeera.com/news/liveblog/2026/10/22/iran-war-live-irgc-vows-invasion-as-defence-doctrine-turns-offensive"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "META",
+    "name": "Meta",
+    "head": "Raises AI spending plans again",
+    "why": "Earnings beat, but investors balked at the bill for AI data centres.",
+    "close": 642.62,
+    "close_date": "2026-10-23",
+    "wk": -9.4
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-10-26",
+   "spx_wk": -0.6,
+   "news": {
+    "head": "Fed holds rates, but two officials want a hike",
+    "why": "The 10–2 vote on Oct 28 showed the Fed leaning toward tightening, not cutting.",
+    "src": [
+     [
+      "S&P 500 dashboard timeline",
+      "https://88clo.github.io/market-desk/spx/"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "GOOGL",
+    "name": "Alphabet",
+    "head": "Worst day since listing as AI spending outruns cash",
+    "why": "Big Tech's quarterly AI spending ($201.9 billion) outran its operating cash flow ($175.5 billion). Investors started asking about the return on all that spending.",
+    "close": 279.84,
+    "close_date": "2026-10-30",
+    "wk": -12.6
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-11-02",
+   "spx_wk": -2.7,
+   "news": {
+    "head": "US midterm elections on Nov 3",
+    "why": "As of Dec 14, 6:10pm ET, AP counts Democrats with 260 House seats won and a Senate total of 56. Counts may have changed since.",
+    "src": [
+     [
+      "Associated Press results, as of Dec 14",
+      ""
+     ]
+    ]
+   },
+   "market": {
+    "sym": "MU",
+    "name": "Micron",
+    "head": "AI memory trade cracks; S&P −4.4% on Nov 5",
+    "why": "On Nov 5 the S&P 500 fell 4.4% and the Nasdaq 5.5%, with memory and chip stocks hit hardest. Micron also paused a $4.5 billion Taiwan plant.",
+    "close": 690.0,
+    "close_date": "2026-11-06",
+    "wk": -22.0
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-11-09",
+   "spx_wk": 2.5,
+   "news": {
+    "head": "Jensen Huang resigns as Nvidia CEO",
+    "why": "He quit on Nov 11 over extramarital affairs and concerns about possible Chinese intelligence ties, which China denies. CFO Colette Kress became interim CEO.",
+    "src": [
+     [
+      "Al Jazeera, Dec 10",
+      "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "head": "Rivals AMD and Broadcom jump ~18% while it has no CEO",
+    "why": "Investors rotated into rival AI chipmakers while Nvidia had no leader.",
+    "close": 162.85,
+    "close_date": "2026-11-13",
+    "wk": -12.7
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-11-16",
+   "spx_wk": -8.6,
+   "news": {
+    "head": "Anthropic's record IPO",
+    "why": "It raised about $81 billion at roughly a $2 trillion valuation on Nov 19, the largest IPO ever. It opened 34% above its $83 offer price, then gave back most of the gain the next day.",
+    "src": [
+     [
+      "Al Jazeera, Nov 19",
+      "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "head": "Sales doubled, stock fell anyway; S&P −8.6% on the week",
+    "why": "Sales doubled, but AI cost worries and leaderless uncertainty won out. By Nov 20 the S&P 500 was 11.6% below its record. It's the low point of the correction so far.",
+    "close": 125.53,
+    "close_date": "2026-11-20",
+    "wk": -22.9
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-11-23",
+   "spx_wk": 5.6,
+   "news": {
+    "head": "Huang returns to Nvidia after Trump steps in",
+    "why": "He was reinstated 12 days after resigning. The same week, chef Jacky Liang was fatally beaten on the subway on Thanksgiving eve.",
+    "src": [
+     [
+      "ROIC, Nov 27",
+      "https://www.roic.ai/news/wall-street-logs-best-week-in-over-a-year-as-nvidia-rally-ignites-broad-rebound-11-27-2026"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "NVDA",
+    "name": "Nvidia",
+    "head": "Up 31% in a day on Huang's return",
+    "why": "The S&P 500 rose 5.6% in a Thanksgiving-shortened week.",
+    "close": 150.49,
+    "close_date": "2026-11-27",
+    "wk": 19.9
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-11-30",
+   "spx_wk": -0.0,
+   "news": {
+    "head": "Warren Buffett dies at 96",
+    "why": "Berkshire confirmed on Dec 1. Greg Abel runs the company and Howard Buffett chairs the board.",
+    "src": [
+     [
+      "ABC News",
+      "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "BTC-USD",
+    "name": "Bitcoin",
+    "head": "Falls below $42,000 on AI-encryption fears",
+    "why": "Its worst level since January 2024, driven by fears that AI-found flaws in encryption math could threaten crypto security. Over $2 billion of bets were liquidated in an hour.",
+    "close": 43018.34,
+    "close_date": "2026-12-04",
+    "wk": -27.7
+   },
+   "verdict": null
+  },
+  {
+   "week": "2026-12-07",
+   "spx_wk": -3.2,
+   "news": {
+    "head": "The Fed raises rates to 4–4.25% and signals more",
+    "why": "Warsh's Fed defied Trump's call for cuts. Officials' median forecast sees about 4.6% by the end of 2027.",
+    "src": [
+     [
+      "JournalArta, Dec 10",
+      "https://journalarta.com/en/2026/12/10/kevin-warsh-raises-fed-rates-quarter-point-defying/"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "TSLA",
+    "name": "Tesla",
+    "head": "SpaceX merger talks collapse",
+    "why": "The talks ended on Dec 7 over valuation. Even the Dec 10 Miami launch of paid Cybercab rides did not stop the slide.",
+    "close": 349.17,
+    "close_date": "2026-12-11",
+    "wk": -15.0
+   },
+   "verdict": null
+  }
+ ]
+}
