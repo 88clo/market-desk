@@ -53,7 +53,7 @@ except Exception as e: print('oil failed', e)
 # Latest price for every market move in the weekly log, so the page can show "since then".
 weekly_now = dict(old.get('weekly_now', {}))
 try:
-    syms = sorted({w['market']['sym'] for w in json.load(open('data/weekly.json'))['weeks']})
+    syms = sorted({x[k]['sym'] for x in json.load(open('data/weekly.json'))['weeks'] for k in ('market', 'surprise') if x.get(k)})
 except Exception as e:
     syms = []; print('weekly log unreadable', e)
 for s in syms:
