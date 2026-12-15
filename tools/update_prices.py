@@ -23,8 +23,16 @@ if os.path.exists(OUT):
     try: old = json.load(open(OUT))
     except Exception: old = {}
 
-series = dict(old.get('series', {}))
-for s in CHART:
+# The latest week's surprise mover from the weekly log also goes on the chart.
+surprise = old.get('surprise')
+try:
+    wk = max(json.load(open('data/weekly.json'))['weeks'], key=lambda w: w['week'])
+    if wk.get('surprise'):
+        surprise = {'sym': wk['surprise']['sym'], 'name': wk['surprise']['name'], 'week': wk['week'], 'wk': wk['surprise']['wk']}
+except Exception as e: print('surprise unreadable', e)
+
+series = {k: v for k, v in old.get('series', {}).items() if k in CHART}
+for s in CHART + ([surprise['sym']] if surprise and surprise['sym'] not in CHART else []):
     try:
         pts, _ = fetch(s, '6mo')
         series[s] = [[d, round(v, 2)] for d, v in pts][-130:]
@@ -63,6 +71,6 @@ for s in syms:
 
 out = {'asof': dt.datetime.now(NY).isoformat(timespec='minutes'),
        'note': 'Daily closes; the last point is the latest price during market hours.',
-       'series': series, 'pulse': pulse, 'weekly_now': weekly_now}
+       'series': series, 'pulse': pulse, 'weekly_now': weekly_now, 'surprise': surprise}
 json.dump(out, open(OUT, 'w'), separators=(',', ':'))
 print('updated', out['asof'], json.dumps(pulse))
