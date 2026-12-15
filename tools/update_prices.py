@@ -2,7 +2,7 @@
 Run from the repo root. Used by .github/workflows/prices.yml (every 30 minutes in US market hours)."""
 import json, urllib.request, urllib.parse, datetime as dt, os
 
-CHART = ['VOO', 'NVDA', 'SMH', 'XLP', 'XBI']
+CHART = ['VOO', 'NVDA', 'SMH', 'XBI']
 NY = dt.timezone(dt.timedelta(hours=-5))
 OUT = 'data/prices.json'
 
@@ -28,7 +28,7 @@ surprise = old.get('surprise')
 try:
     wk = max(json.load(open('data/weekly.json'))['weeks'], key=lambda w: w['week'])
     if wk.get('surprise'):
-        surprise = {'sym': wk['surprise']['sym'], 'name': wk['surprise']['name'], 'week': wk['week'], 'wk': wk['surprise']['wk']}
+        surprise = {'sym': wk['surprise']['sym'], 'name': wk['surprise']['name'], 'week': wk['week'], 'wk': wk['surprise']['wk'], 'tag': wk['surprise'].get('tag', '')}
 except Exception as e: print('surprise unreadable', e)
 
 series = {k: v for k, v in old.get('series', {}).items() if k in CHART}

@@ -14,7 +14,7 @@ Append one object for the week that just ended (Monday's date as `week`, e.g. "2
  "news": {"head": "≤ 60 chars", "why": "1–2 sentences, facts only", "src": [["Outlet, date", "https://real-url"]]},
  "market": {"sym": "NVDA", "name": "Nvidia", "head": "≤ 55 chars, don't repeat name or %",
             "why": "1–2 sentences", "close": 123.45, "close_date": "YYYY-MM-DD", "wk": -12.3},
- "surprise": {"sym": "XLP", "name": "Consumer staples (XLP)", "wk": 3.1, "head": "one line",
+ "surprise": {"sym": "XLP", "name": "Consumer staples (XLP)", "wk": 3.1, "head": "one line", "tag": "≤ 28 chars, why it was surprising, e.g. Fell as Iran rationed fuel",
               "why": "2–3 sentences: what this move tells us about the economy or one slice of it"},
  "verdict": null
 }

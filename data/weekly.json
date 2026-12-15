@@ -29,7 +29,8 @@
     "name": "Visa",
     "wk": 6.9,
     "head": "Payment networks beat the AI names in a record week",
-    "why": "Visa (+6.9%), Mastercard (+6.7%) and Walmart (+6.8%) led while chip stocks fell 4%. That's an early sign of a rotation: money moving toward companies that earn a small fee on everyday consumer spending, which was still holding up."
+    "why": "Visa (+6.9%), Mastercard (+6.7%) and Walmart (+6.8%) led while chip stocks fell 4%. That's an early sign of a rotation: money moving toward companies that earn a small fee on everyday consumer spending, which was still holding up.",
+    "tag": "Rose as AI stocks fell"
    }
   },
   {
@@ -60,7 +61,8 @@
     "name": "Home Depot",
     "wk": 6.5,
     "head": "A housing stock rose as mortgage rates neared 24-year highs",
-    "why": "Home Depot gained 6.5% in a down week with the 10-year yield above 5%. When mortgage rates are high, owners don't sell; they stay put and fix up the house they have. Investors also crowded into steady, domestic businesses as chips and AI names sold off."
+    "why": "Home Depot gained 6.5% in a down week with the 10-year yield above 5%. When mortgage rates are high, owners don't sell; they stay put and fix up the house they have. Investors also crowded into steady, domestic businesses as chips and AI names sold off.",
+    "tag": "Rose as yields topped 5%"
    }
   },
   {
@@ -91,7 +93,8 @@
     "name": "Gold (GLD)",
     "wk": -4.0,
     "head": "Gold fell 4% even as the Iran war escalated",
-    "why": "Gold usually rises when wars escalate. It fell because with 10-year Treasuries paying over 5%, holding gold, which pays nothing, has a real cost. High interest rates can outweigh fear."
+    "why": "Gold usually rises when wars escalate. It fell because with 10-year Treasuries paying over 5%, holding gold, which pays nothing, has a real cost. High interest rates can outweigh fear.",
+    "tag": "Fell as the Iran war escalated"
    }
   },
   {
@@ -122,7 +125,8 @@
     "name": "Eli Lilly",
     "wk": 11.3,
     "head": "Eli Lilly jumped 11% the week Big Tech stumbled",
-    "why": "As Alphabet had its worst day since listing, money moved into growth that doesn't depend on AI spending. Lilly's weight-loss drugs are one of the few other big growth stories in the market."
+    "why": "As Alphabet had its worst day since listing, money moved into growth that doesn't depend on AI spending. Lilly's weight-loss drugs are one of the few other big growth stories in the market.",
+    "tag": "Rose as Big Tech slumped"
    }
   },
   {
@@ -153,7 +157,8 @@
     "name": "Berkshire Hathaway",
     "wk": 5.2,
     "head": "Berkshire rose 5% in the week of the 4.4% one-day crash",
-    "why": "Berkshire holds a huge cash pile and mostly old-economy businesses such as railroads, insurance and utilities. In an AI sell-off it behaves almost like a safe haven. Buffett's patience was the point, weeks before his death."
+    "why": "Berkshire holds a huge cash pile and mostly old-economy businesses such as railroads, insurance and utilities. In an AI sell-off it behaves almost like a safe haven. Buffett's patience was the point, weeks before his death.",
+    "tag": "Rose in a crash week"
    }
   },
   {
@@ -184,7 +189,8 @@
     "name": "Bitcoin",
     "wk": -15.3,
     "head": "Bitcoin fell 15% while stocks rose 2.5%",
-    "why": "Bitcoin usually rises and falls with tech stocks. This week it broke away and fell on its own, three weeks before its 28% crash. Crypto was losing buyers even when the stock market was calm."
+    "why": "Bitcoin usually rises and falls with tech stocks. This week it broke away and fell on its own, three weeks before its 28% crash. Crypto was losing buyers even when the stock market was calm.",
+    "tag": "Fell while stocks rose"
    }
   },
   {
@@ -215,7 +221,8 @@
     "name": "Walmart",
     "wk": -0.1,
     "head": "Walmart barely moved while the S&P 500 fell 8.6%",
-    "why": "Walmart (−0.1%) and Costco (−0.4%) hardly moved in the worst week of the correction. The panic was about AI valuations, not about whether people would keep buying groceries. Consumer spending on essentials was intact."
+    "why": "Walmart (−0.1%) and Costco (−0.4%) hardly moved in the worst week of the correction. The panic was about AI valuations, not about whether people would keep buying groceries. Consumer spending on essentials was intact.",
+    "tag": "Flat while the S&P fell 8.6%"
    }
   },
   {
@@ -246,7 +253,8 @@
     "name": "Biotech (XBI)",
     "wk": 13.1,
     "head": "Small biotech stocks rose 13% in the rebound",
-    "why": "Small biotechs often have years of losses before a drug pays off, so they're very sensitive to interest rates and to investors' appetite for risk. A 13% week shows how fast that appetite came back once Nvidia steadied."
+    "why": "Small biotechs often have years of losses before a drug pays off, so they're very sensitive to interest rates and to investors' appetite for risk. A 13% week shows how fast that appetite came back once Nvidia steadied.",
+    "tag": "Up 13% in a week"
    }
   },
   {
@@ -277,7 +285,8 @@
     "name": "Micron",
     "wk": 12.4,
     "head": "Micron rose 12% while Bitcoin crashed 28%",
-    "why": "A month after its 22% plunge, Micron bounced back while Bitcoin collapsed. Demand for memory chips in AI data centres is real and steady. Bitcoin had nothing behind it except buyers, and the buyers left."
+    "why": "A month after its 22% plunge, Micron bounced back while Bitcoin collapsed. Demand for memory chips in AI data centres is real and steady. Bitcoin had nothing behind it except buyers, and the buyers left.",
+    "tag": "Rose as Bitcoin crashed"
    }
   },
   {
@@ -308,7 +317,8 @@
     "name": "US oil (USO)",
     "wk": -7.0,
     "head": "Oil fell 7% the week the Fed hiked and Iran rationed fuel",
-    "why": "Iran's fuel crisis was a local shortage, not lost world supply. Meanwhile a Fed rate hike signals slower growth and lower demand for oil. In this market, central banks moved oil prices more than the war did."
+    "why": "Iran's fuel crisis was a local shortage, not lost world supply. Meanwhile a Fed rate hike signals slower growth and lower demand for oil. In this market, central banks moved oil prices more than the war did.",
+    "tag": "Fell as Iran rationed fuel"
    }
   }
  ]
