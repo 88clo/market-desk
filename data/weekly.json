@@ -28,9 +28,18 @@
     "sym": "V",
     "name": "Visa",
     "wk": 6.9,
-    "head": "Payment networks beat the AI names in a record week",
-    "why": "Visa (+6.9%), Mastercard (+6.7%) and Walmart (+6.8%) led while chip stocks fell 4%. That's an early sign of a rotation: money moving toward companies that earn a small fee on everyday consumer spending, which was still holding up.",
-    "tag": "Rose as AI stocks fell"
+    "tag": "Rose as AI stocks fell",
+    "head": "Payment networks rallied in a record week while chip stocks fell",
+    "happened": "Visa rose 6.9% and Mastercard 6.7% in the week the S&P 500 hit its record. Chip stocks (SMH) fell 4.3%.",
+    "surprising": "In a record-setting week you expect the market leaders, AI and chips, to lead. Instead, steady fee-collectors did.",
+    "reason": "No company news. Visa rose seven days in a row, which Trefis called \"mostly Visa's own story,\" with fundamentals that didn't clearly justify it. It looks like investors quietly moving money from AI names into steady earners.",
+    "meaning": "The rotation out of AI had started before the headlines noticed. When record highs are led by \"safe\" stocks, the market is getting cautious under the surface.",
+    "src": [
+     [
+      "Trefis, Oct 10",
+      "https://www.trefis.com/stock/v/articles/618305/visa-stock-climbs-7-3-on-a-7-day-winning-streak/2026-10-10"
+     ]
+    ]
    }
   },
   {
@@ -57,12 +66,21 @@
    },
    "verdict": null,
    "surprise": {
-    "sym": "HD",
-    "name": "Home Depot",
-    "wk": 6.5,
-    "head": "A housing stock rose as mortgage rates neared 24-year highs",
-    "why": "Home Depot gained 6.5% in a down week with the 10-year yield above 5%. When mortgage rates are high, owners don't sell; they stay put and fix up the house they have. Investors also crowded into steady, domestic businesses as chips and AI names sold off.",
-    "tag": "Rose as yields topped 5%"
+    "sym": "WMT",
+    "name": "Walmart",
+    "wk": 6.7,
+    "tag": "Rose as chips fell 10%",
+    "head": "Walmart rose 7% in the worst chip week since April 2025",
+    "happened": "Walmart rose 6.7% while chip stocks fell 10.5% and the S&P 500 fell 1.9%. UnitedHealth, Lilly and Home Depot each rose about 6–7%.",
+    "surprising": "In a sell-off driven by AI debt worries and $110 oil, you'd expect most stocks to fall. Steady companies rose sharply instead.",
+    "reason": "There was no Walmart news. The moves line up with money leaving AI and chip stocks for companies whose profits don't depend on the AI build-out, such as groceries, health insurance and drugs.",
+    "meaning": "Investors weren't leaving stocks, just the AI trade. That makes this a rotation, not a panic.",
+    "src": [
+     [
+      "JournalArta on the chip sell-off, Oct 17",
+      "https://journalarta.com/en/2026/10/17/stock-market-week-chip-selloff-ai-debt-fears/"
+     ]
+    ]
    }
   },
   {
@@ -92,9 +110,18 @@
     "sym": "GLD",
     "name": "Gold (GLD)",
     "wk": -4.0,
-    "head": "Gold fell 4% even as the Iran war escalated",
-    "why": "Gold usually rises when wars escalate. It fell because with 10-year Treasuries paying over 5%, holding gold, which pays nothing, has a real cost. High interest rates can outweigh fear.",
-    "tag": "Fell as the Iran war escalated"
+    "tag": "Fell as the Iran war escalated",
+    "head": "Gold had its worst week in four months as the Iran war escalated",
+    "happened": "Gold fell about 4% and briefly dropped below $4,000 for the first time since mid-July.",
+    "surprising": "Gold usually rises when wars escalate. It is the classic \"fear\" asset.",
+    "reason": "The war pushed oil above $100, which revived inflation fears and the odds of another Fed hike. With Treasuries yielding around 5% and the dollar firmer, gold, which pays no interest, became less attractive. A tech sell-off also forced some investors to sell gold to meet margin calls.",
+    "meaning": "Higher interest rates can outweigh fear. Here the war mattered to gold mostly through oil and the Fed, not as a reason to hide in it.",
+    "src": [
+     [
+      "InvestingLive, Oct 23",
+      "https://investinglive.com/commodities/gold-dips-below-4-000-in-worst-week-in-four-months-as-oil-fuels-fed-hike-fears/"
+     ]
+    ]
    }
   },
   {
@@ -124,9 +151,18 @@
     "sym": "LLY",
     "name": "Eli Lilly",
     "wk": 11.3,
-    "head": "Eli Lilly jumped 11% the week Big Tech stumbled",
-    "why": "As Alphabet had its worst day since listing, money moved into growth that doesn't depend on AI spending. Lilly's weight-loss drugs are one of the few other big growth stories in the market.",
-    "tag": "Rose as Big Tech slumped"
+    "tag": "Rose as Big Tech slumped",
+    "head": "Eli Lilly jumped 11% the week Alphabet had its worst day since listing",
+    "happened": "Lilly rose 11.3% to about $1,418 while Alphabet fell 12.6%.",
+    "surprising": "A giant drugmaker rarely moves 11% in a week, and this one went up while Big Tech was getting hit.",
+    "reason": "Blowout third-quarter results. Sales rose 39% to $24.4 billion, about $1.8 billion above forecasts. Mounjaro sales rose 65% and Zepbound 49%, and Lilly raised its 2026 sales outlook to $91–92 billion.",
+    "meaning": "Weight-loss drugs are the one growth story as big as AI that doesn't depend on AI spending. Investors leaving tech had somewhere to go.",
+    "src": [
+     [
+      "TIKR, Oct 31",
+      "https://www.tikr.com/blog/eli-lilly-rallies-11-in-a-week-as-q3-sales-jump-39-exceeding-our-prior-expectations"
+     ]
+    ]
    }
   },
   {
@@ -156,9 +192,18 @@
     "sym": "BRK-B",
     "name": "Berkshire Hathaway",
     "wk": 5.2,
+    "tag": "Rose in a crash week",
     "head": "Berkshire rose 5% in the week of the 4.4% one-day crash",
-    "why": "Berkshire holds a huge cash pile and mostly old-economy businesses such as railroads, insurance and utilities. In an AI sell-off it behaves almost like a safe haven. Buffett's patience was the point, weeks before his death.",
-    "tag": "Rose in a crash week"
+    "happened": "Berkshire rose 5.2% while the S&P 500 fell 2.7% for the week, including a 4.4% drop on Nov 5.",
+    "surprising": "Big conglomerates usually fall with the market in a crash.",
+    "reason": "Investors treated it as a haven. Fortune called Berkshire \"a haven again as investors flee the AI rout.\" It owns railroads, insurance and energy, which have little AI exposure, and holds $377 billion in cash and Treasury bills. It also bought back $9.6 billion of its own stock last quarter.",
+    "meaning": "In an AI panic, a pile of cash and boring businesses becomes the safety asset. Buffett's patience was the point, weeks before he died.",
+    "src": [
+     [
+      "24/7 Wall St, Nov 7",
+      "https://247wallst.com/investing/2026/11/07/forget-the-ai-friday-rally-why-big-money-is-still-fleeing-to-warren-buffetts-berkshire-hathaway/"
+     ]
+    ]
    }
   },
   {
@@ -188,9 +233,18 @@
     "sym": "BTC-USD",
     "name": "Bitcoin",
     "wk": -15.3,
-    "head": "Bitcoin fell 15% while stocks rose 2.5%",
-    "why": "Bitcoin usually rises and falls with tech stocks. This week it broke away and fell on its own, three weeks before its 28% crash. Crypto was losing buyers even when the stock market was calm.",
-    "tag": "Fell while stocks rose"
+    "tag": "Fell while stocks rose",
+    "head": "Bitcoin fell 15% in a week when stocks rose 2.5%",
+    "happened": "Bitcoin dropped below $70,000 for the first time since August, while the S&P 500 rose for the week.",
+    "surprising": "Bitcoin usually trades like a high-risk tech stock, rising and falling with them.",
+    "reason": "Hotter-than-expected inflation data made a December Fed hike look almost certain. The 10-year yield rose to about 5.13% and the dollar strengthened, which pulls money away from assets that pay nothing. Leveraged crypto bets were then forced to sell, which made the fall faster.",
+    "meaning": "Crypto is the most sensitive asset to interest rates. It fell three weeks before its 28% crash and four weeks before the Fed did hike.",
+    "src": [
+     [
+      "Motley Fool, Nov 13",
+      "https://www.fool.com/investing/2026/11/13/why-bitcoin-is-falling-today/"
+     ]
+    ]
    }
   },
   {
@@ -220,9 +274,18 @@
     "sym": "WMT",
     "name": "Walmart",
     "wk": -0.1,
-    "head": "Walmart barely moved while the S&P 500 fell 8.6%",
-    "why": "Walmart (−0.1%) and Costco (−0.4%) hardly moved in the worst week of the correction. The panic was about AI valuations, not about whether people would keep buying groceries. Consumer spending on essentials was intact.",
-    "tag": "Flat while the S&P fell 8.6%"
+    "tag": "Flat while the S&P fell 8.6%",
+    "head": "Walmart barely moved in the worst week of the correction",
+    "happened": "Walmart fell 0.1% and Costco 0.4%, while the S&P 500 fell 8.6% and Nvidia 23%.",
+    "surprising": "In a week that bad, almost everything falls.",
+    "reason": "Walmart reported on Nov 19. Sales of $188.8 billion beat forecasts, and it raised its full-year outlook for a second straight quarter. Management said it expects a strong holiday season.",
+    "meaning": "The crash was about AI stock prices, not about the shopper. People kept buying groceries and essentials, so the economy underneath was holding up even as stocks fell.",
+    "src": [
+     [
+      "Finviz, Nov 19",
+      "https://finviz.com/news/425394/walmart-raises-its-outlook-again-but-a-whisper-miss-and-normalizing-profit-growth-test-a-stock-that-ran-hard-into-the-print"
+     ]
+    ]
    }
   },
   {
@@ -252,9 +315,22 @@
     "sym": "XBI",
     "name": "Biotech (XBI)",
     "wk": 13.1,
-    "head": "Small biotech stocks rose 13% in the rebound",
-    "why": "Small biotechs often have years of losses before a drug pays off, so they're very sensitive to interest rates and to investors' appetite for risk. A 13% week shows how fast that appetite came back once Nvidia steadied.",
-    "tag": "Up 13% in a week"
+    "tag": "Up 13%, double the S&P",
+    "head": "Small biotech stocks rose 13%, more than double the S&P 500",
+    "happened": "The biotech fund XBI rose 13.1% in the Thanksgiving-week rebound, versus 5.6% for the S&P 500.",
+    "surprising": "The rebound was led by Nvidia, yet the biggest winner was a corner of the market with nothing to do with AI.",
+    "reason": "No single news item. Small biotechs are the highest-risk part of health care, with years of losses before a drug pays off, so they swing hardest when investor mood flips. Traders were also lining up ahead of the December medical meetings, including the big blood-cancer conference (ASH, Dec 12–15).",
+    "meaning": "When investors get their nerve back, the riskiest, longest-shot stocks move first and most.",
+    "src": [
+     [
+      "Stocktwits, Nov 30",
+      "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-cancer-data-potential-350m-payday-lead-week-ahead/cNR42DbR9nz"
+     ],
+     [
+      "Webull, Dec 3",
+      "https://www.webull.com/news/16029952469853184"
+     ]
+    ]
    }
   },
   {
@@ -284,9 +360,18 @@
     "sym": "MU",
     "name": "Micron",
     "wk": 12.4,
-    "head": "Micron rose 12% while Bitcoin crashed 28%",
-    "why": "A month after its 22% plunge, Micron bounced back while Bitcoin collapsed. Demand for memory chips in AI data centres is real and steady. Bitcoin had nothing behind it except buyers, and the buyers left.",
-    "tag": "Rose as Bitcoin crashed"
+    "tag": "Rose as Bitcoin crashed",
+    "head": "Micron rose 12% the week Bitcoin crashed 28%",
+    "happened": "Micron rose 12.4%, a month after its 22% plunge, while Bitcoin collapsed.",
+    "surprising": "Both are \"speculative\" AI-era bets that had been falling together. This week they split sharply.",
+    "reason": "Evidence that AI demand is real. Korea reported November chip exports up 265% from a year earlier. Micron's CEO called memory \"a strategic asset\" and said 2027–28 supply will be tighter than 2026. Micron has signed more multi-year customer contracts.",
+    "meaning": "The market started separating AI businesses with real orders from assets that only had buyers. Memory chips have orders behind them; Bitcoin didn't.",
+    "src": [
+     [
+      "TIKR, Dec 3",
+      "https://www.tikr.com/blog/micron-soars-20-in-a-week-sk-hynix-up-18-as-its-ceo-calls-memory-a-strategic-asset"
+     ]
+    ]
    }
   },
   {
@@ -316,9 +401,22 @@
     "sym": "USO",
     "name": "US oil (USO)",
     "wk": -7.0,
-    "head": "Oil fell 7% the week the Fed hiked and Iran rationed fuel",
-    "why": "Iran's fuel crisis was a local shortage, not lost world supply. Meanwhile a Fed rate hike signals slower growth and lower demand for oil. In this market, central banks moved oil prices more than the war did.",
-    "tag": "Fell as Iran rationed fuel"
+    "tag": "Fell as war fears eased",
+    "head": "Oil fell 7% to a four-month low during an active war",
+    "happened": "US crude fell 7.2% for the week to $77.20, its lowest since August. It dropped 6% on Friday alone.",
+    "surprising": "There's still a war with Iran, tankers are hitting mines in the Strait of Hormuz, and Iran is rationing fuel. You'd expect oil to rise.",
+    "reason": "Mostly, the \"war premium\" came out of the price. That's the extra traders pay when they fear supply will be cut off. Three things eased that fear. The House voted 213–208 to stop the Iran war unless Congress authorizes it. Eisenkot replaced Netanyahu as Israel's prime minister and may not renew strikes on Iran. The US military said Gulf oil exports were running at record levels. The Fed's rate hike and weaker demand forecasts added a little, but they weren't the main driver.",
+    "meaning": "Oil prices follow the odds of supply disruption, not the war headlines. Iran's fuel crisis is a domestic shortage from sanctions and damage, not a cut in world supply.",
+    "src": [
+     [
+      "Market report, Dec 11",
+      "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/"
+     ],
+     [
+      "Nairametrics, Dec 11",
+      "https://nairametrics.com/2026/12/11/oil-prices-sink-below-86-as-middle-east-exports-surge/"
+     ]
+    ]
    }
   }
  ]

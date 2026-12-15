@@ -14,8 +14,13 @@ Append one object for the week that just ended (Monday's date as `week`, e.g. "2
  "news": {"head": "≤ 60 chars", "why": "1–2 sentences, facts only", "src": [["Outlet, date", "https://real-url"]]},
  "market": {"sym": "NVDA", "name": "Nvidia", "head": "≤ 55 chars, don't repeat name or %",
             "why": "1–2 sentences", "close": 123.45, "close_date": "YYYY-MM-DD", "wk": -12.3},
- "surprise": {"sym": "XLP", "name": "Consumer staples (XLP)", "wk": 3.1, "head": "one line", "tag": "≤ 28 chars, why it was surprising, e.g. Fell as Iran rationed fuel",
-              "why": "2–3 sentences: what this move tells us about the economy or one slice of it"},
+ "surprise": {"sym": "USO", "name": "US oil (USO)", "wk": -7.0, "tag": "≤ 28 chars, e.g. Fell as war fears eased",
+              "head": "one line",
+              "happened": "the move, with numbers",
+              "surprising": "what you'd have expected instead, and why",
+              "reason": "the main cause, from sources you read; if several, say which mattered most and which only a little",
+              "meaning": "what it tells us about the economy or one slice of it",
+              "src": [["Outlet, date", "https://real-url"]]},
  "verdict": null
 }
 ```
@@ -23,6 +28,8 @@ Append one object for the week that just ended (Monday's date as `week`, e.g. "2
 - **news**: the single most consequential story of the week, anywhere (not necessarily markets).
 - **market**: the most *important* move (biggest consequence for the market), from big stocks and major ETFs.
 - **surprise**: the most *unexpected* move — one that ran against the week's story — and what it reveals.
+  Explain it so a non-expert understands it in one read: no hedged lists of equal causes. Research the actual cause
+  (news, earnings, data) before writing; if no news drove it, say so plainly and say what the move lines up with.
   Pick a different name than `market`, and prefer variety across weeks (sectors, countries, bonds, gold, oil, crypto).
 - Compute `spx_wk`, `wk` and `close` from Yahoo daily closes (Friday close vs previous Friday close):
   `https://query1.finance.yahoo.com/v8/finance/chart/<SYM>?range=1mo&interval=1d`.
