@@ -16,10 +16,7 @@ Append one object for the week that just ended (Monday's date as `week`, e.g. "2
             "why": "1–2 sentences", "close": 123.45, "close_date": "YYYY-MM-DD", "wk": -12.3},
  "surprise": {"sym": "USO", "name": "US oil (USO)", "wk": -7.0, "tag": "≤ 28 chars, e.g. Fell as war fears eased",
               "head": "one line",
-              "happened": "the move, with numbers",
-              "surprising": "what you'd have expected instead, and why",
-              "reason": "the main cause, from sources you read; if several, say which mattered most and which only a little",
-              "meaning": "what it tells us about the economy or one slice of it",
+              "summary": "one concise paragraph (2–4 sentences): what moved, why it was surprising, the main reason, and what it tells us",
               "src": [["Outlet, date", "https://real-url"]]},
  "verdict": null
 }
@@ -28,7 +25,7 @@ Append one object for the week that just ended (Monday's date as `week`, e.g. "2
 - **news**: the single most consequential story of the week, anywhere (not necessarily markets).
 - **market**: the most *important* move (biggest consequence for the market), from big stocks and major ETFs.
 - **surprise**: the most *unexpected* move — one that ran against the week's story — and what it reveals.
-  Explain it so a non-expert understands it in one read: no hedged lists of equal causes. Research the actual cause
+  Write one concise paragraph a non-expert understands in one read: lead with the move, name the main reason, end with what it tells us. No hedged lists of equal causes. Research the actual cause
   (news, earnings, data) before writing; if no news drove it, say so plainly and say what the move lines up with.
   Pick a different name than `market`, and prefer variety across weeks (sectors, countries, bonds, gold, oil, crypto).
 - Compute `spx_wk`, `wk` and `close` from Yahoo daily closes (Friday close vs previous Friday close):
