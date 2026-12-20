@@ -5,7 +5,8 @@ from raw.githubusercontent.com, so **only these files change** — never edit in
 
 ## 1. Add last week to `data/weekly.json`
 
-Append one object for the week that just ended (Monday's date as `week`, e.g. "2026-12-14"):
+If `data/weekly.json` already has an entry for that week (same `week`), leave it as it is and skip to step 2.
+Otherwise append one object for the week that just ended (Monday's date as `week`, e.g. "2026-12-14"):
 
 ```json
 {
