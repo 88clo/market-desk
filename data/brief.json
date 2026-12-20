@@ -1,94 +1,215 @@
 {
-  "date": "2026-12-14",
-  "label": "Mon, Dec 14",
-  "items": [
-    {
-      "cat": "Money", "g": "money",
-      "head": "The Fed raises rates and signals more to come",
-      "hook": "On Dec 9 the Fed lifted its rate a quarter point to 4–4.25%. Officials' median forecast has it near 4.6% by the end of 2027.",
-      "deep": "Kevin Warsh was President Trump's pick to run the Fed, and he has now raised rates against Trump's loud demand for cuts. Trump wrote, \"We don't need a little rate cut, we need a giant one.\" Days earlier, a Trump aide had emailed Fed board members urging cuts. Warsh, who calls himself a \"kid from upstate New York,\" was long known as an inflation hawk. Many people expected him to soften once in the job, and he hasn't. The reason is in the numbers. Core inflation was running at 3.3%, and Fed officials don't expect it back at the 2% target until 2029. A hike now makes mortgages, car loans and business borrowing dearer. Warsh himself said housing is \"suffering more than these other asset markets.\"",
-      "ask": "If the person who hired you wanted the opposite of what you thought was right, how would you handle it?",
-      "src": [["JournalArta, Dec 10", "https://journalarta.com/en/2026/12/10/kevin-warsh-raises-fed-rates-quarter-point-defying/"], ["Reuters week ahead (Khaleej Times)", "https://www.khaleejtimes.com/business/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"], ["Nations Map week in review", "https://nationsmap.com/news/this-week/"]]
-    },
-    {
-      "cat": "Politics", "g": "pol",
-      "head": "Shutdown averted, with funding only until March",
-      "hook": "The Senate passed a stopgap 82–14 on Dec 11 and Trump signed it. The next funding fight comes in March, with the newly elected Congress.",
-      "deep": "The headline is that the government stays open. The more interesting part is what got carried along with it. The bill gives the president more control over the US Copyright Office. That sounds dull, but it could matter a lot to AI companies, which are fighting lawsuits over training their models on copyrighted books, music and art. Stopgap bills that must pass are where small, consequential changes tend to ride along, because nobody wants to be blamed for a shutdown over a footnote. Democrats had pushed to limit money for military operations against Iran, which was one of the main sticking points.",
-      "ask": "Who should get paid when an AI learns from someone's writing or music?",
-      "src": [["Al Jazeera, Dec 12", "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"], ["NHPR / NPR", "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"]]
-    },
-    {
-      "cat": "World", "g": "world",
-      "head": "Blasts level a Serbian explosives factory",
-      "hook": "Explosions at the Prva Iskra plant near Belgrade on Dec 12 killed at least 11 and injured more than 1,700. About 6,000 residents were evacuated.",
-      "deep": "The plant has a long history. Prva Iskra was founded in 1938, was heavily damaged in NATO's 1999 bombing of Yugoslavia, and had a deadly explosion in 2006. Serbia's acting defence minister says sabotage isn't ruled out, but no evidence has been made public and investigators are also looking at safety failures. It matters beyond Serbia because Serbian-made munitions have reached Ukraine through third countries, which Russia has criticised. So a blast at an arms plant in a country trying to stay friendly with both sides immediately raises the question of who might benefit. More than 1,700 people injured shows how close these plants sit to the towns around them.",
-      "ask": "When a disaster might be an accident or an attack, how long would you wait before deciding which it was?",
-      "src": [["Al Jazeera, Dec 12", "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"], ["OPB / AP", "https://www.opb.org/article/2026/12/12/blasts-at-serbian-explosives-factory-injure-more-than-1300-people/"]]
-    },
-    {
-      "cat": "Energy", "g": "world",
-      "head": "Iran shuts down for a day to save fuel",
-      "hook": "On Dec 9 Iran closed government offices nationwide to conserve fuel during severe natural gas shortages.",
-      "deep": "Iran is one of the world's major natural gas producers, yet it keeps running short of gas in winter. Years of sanctions have starved its pipes, power plants and processing of investment, so it can't deliver what's in the ground. War and US pressure have made it much worse. US officials describe the campaign as squeezing Iran to the brink, and a day off for the whole country is what that looks like in daily life: cold homes, closed schools and lost wages. One-day shutdowns have happened in earlier winters too, so this is a symptom of a long decline as well as of the current war.",
-      "ask": "What do you think hurts a country more, being cut off from the world or being bombed?",
-      "src": [["South China Morning Post", "https://scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"], ["OilPrice", "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html"]]
-    },
-    {
-      "cat": "New York", "g": "city",
-      "head": "Teen indicted for murder in the subway killing of chef Jacky Liang",
-      "hook": "A teenager was charged on Dec 7 in the Thanksgiving-eve beating that killed the Chinatown chef. Thousands had marched for him that weekend.",
-      "deep": "The case has become a citywide argument about subway safety, youth crime and how Asian New Yorkers are protected. It also has a quieter, painful side. Liang died before his family abroad could get US visas to reach his bedside, which turned the case into a story about immigration rules as well as crime. The indictment of a teenager also puts the city's young-offender laws back in the spotlight. People who agree that justice matters often disagree sharply on what justice for a teenager should look like.",
-      "ask": "What would make you feel safer on the subway at night, more police or something else?",
-      "src": [["Nations Map week in review", "https://nationsmap.com/news/this-week/"], ["Newsweek", "https://newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061"]]
-    },
-    {
-      "cat": "Sports", "g": "sport",
-      "head": "The Knicks' slump: five straight losses, then a win",
-      "hook": "New York fell to 12–11 after losing at Washington, then beat Charlotte behind 33 points from Karl-Anthony Towns.",
-      "deep": "The numbers show where it's going wrong. Last season the Knicks were 21–13 in close games. This season they're 5–9. In crunch time Jalen Brunson has taken 39 shots and made 41%. Towns has made 64% but has taken only 14. Opponents have worked out coach Mike Brown's plan to give the ball to Brunson at the end. It's the old sports argument in miniature: go with your star even when everyone knows he's getting the ball, or go to the player who's actually making shots. The defense has also slipped badly, from 103 points allowed a game early on to 118 during the skid.",
-      "ask": "Last shot of the game: your best player, or whoever's hot tonight?",
-      "src": [["amNY, Dec 9", "https://www.amny.com/sports/why-are-the-knicks-struggling-so-much/"], ["theScore recap", "https://www.thescore.com/nba/event/2481931/recap"]]
-    },
-    {
-      "cat": "Tech", "g": "sci",
-      "head": "Nvidia cuts Jensen Huang's pay to $1",
-      "hook": "A Dec 10 filing sets his salary at $1 a year until early 2028, after he resigned and was reinstated 12 days later. Nvidia also warned it may face fines over export controls.",
-      "deep": "This year's strangest business story. Huang co-founded Nvidia and built it into one of the world's most valuable companies. In November he resigned over extramarital affairs and over concerns linked to a former Megaspeed executive whom some US officials accuse of ties to Chinese intelligence, which China denies. Twelve days later he was back, after President Trump intervened, and the stock jumped 31% in a day. The $1 salary is mostly symbolic. He gave up about $189 million in unvested stock, but his 3.6% stake was worth roughly $123 billion. One study found that $1 CEOs actually earn more in total than their peers on average, and their companies' shares do worse.",
-      "ask": "Should one person's private life be able to move one of the world's biggest stocks?",
-      "src": [["Al Jazeera, Dec 10", "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"], ["ROIC on Huang's return", "https://www.roic.ai/news/wall-street-logs-best-week-in-over-a-year-as-nvidia-rally-ignites-broad-rebound-11-27-2026"]]
-    },
-    {
-      "cat": "Science", "g": "sci",
-      "head": "OpenAI posts claimed proofs of famous math problems",
-      "hook": "On Dec 12 OpenAI published 12 AI-written manuscripts, including claimed proofs of the abc conjecture and Schanuel's conjecture. None is peer reviewed yet.",
-      "deep": "The abc conjecture already has one of math's oddest histories. In 2012 the Japanese mathematician Shinichi Mochizuki posted a proof of more than 500 pages built on a theory almost nobody else understood. After years of argument, most experts concluded it had a gap. Now a machine claims it, after about three hours of computing per paper. OpenAI calls the papers \"raw research data\" and says some unformalized results \"could have issues.\" The main results have been checked by Lean, a computer proof checker, but a check like that is only as good as how the problem was written down for it. If the proofs hold up, the hard part of math may shift from finding proofs to checking and understanding them.",
-      "ask": "If a machine proves something true but nobody understands why, have we learned anything?",
-      "src": [["FourWeekMBA", "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/"], ["Next Horizon, Dec 13", "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-13-2026.html"]]
-    },
-    {
-      "cat": "Climate", "g": "sci",
-      "head": "Antarctica's two biggest ice shelves have a tipping point",
-      "hook": "A Nature Climate Change study estimates the Ross Ice Shelf collapses at about 4°C of warming and Filchner–Ronne at about 5.5°C, each give or take 1.3°C.",
-      "deep": "Ice shelves are floating tongues of ice that work like a cork in a bottle. They hold back the much larger glaciers behind them, and if a shelf goes, the land ice behind it flows faster into the sea and raises sea levels. The new numbers are partly reassuring, since both thresholds are well above today's warming of about 1.3°C. But they're also a warning about long timescales. On a high-emissions path those thresholds come into reach, and once a shelf collapses it doesn't grow back on any human timescale. For a coastal city like New York, the sea level our grandchildren live with depends on choices made over the next few decades.",
-      "ask": "Would you make a sacrifice now for something that only pays off after you're gone?",
-      "src": [["Nature Climate Change", "https://www.nature.com/articles/s41558-026-02809-4"], ["Next Horizon, Dec 13", "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-13-2026.html"]]
-    },
-    {
-      "cat": "Film", "g": "cult",
-      "head": "Nolan's \"The Odyssey\" leads the Golden Globe nominations",
-      "hook": "Christopher Nolan's epic, starring Matt Damon, got about eight nominations. Olivia Wilde is up for both director and actress for \"The Invite\". The ceremony is Jan 10.",
-      "deep": "The Globes themselves have changed more than most viewers realize. For decades they were voted on by the Hollywood Foreign Press Association, a small and much-criticized group of journalists. In 2023 the awards were bought by Eldridge Industries and Penske Media and became a for-profit business, and the old association was dissolved. It is now suing, alleging the deal was a fraudulent attempt to create a monopoly. There are other oddities too. Host Nikki Glaser is nominated for her own stand-up special, and Taylor Swift and Jack Antonoff are up for a \"Toy Story 5\" song. Behind the glamour, awards shows are a business whose rules shape which films get seen.",
-      "ask": "What's a film you loved that no awards show noticed?",
-      "src": [["NPR full list", "https://www.kuow.org/npr-news/2026-12-07/2027-golden-globe-nominations-the-full-list"]]
-    },
-    {
-      "cat": "Auction", "g": "cult",
-      "head": "Diana's \"revenge dress\" sells for a record $7.2 million in New York",
-      "hook": "The Christina Stambolian gown sold at Sotheby's on Dec 9 for $5.8 million, or $7.2 million with fees, beating the record held by a Marilyn Monroe dress.",
-      "deep": "The dress is famous for one evening. On June 29, 1994, Prince Charles admitted on national TV that he had been unfaithful. That same night Diana walked into a Vanity Fair dinner at London's Serpentine Gallery in a short, off-the-shoulder black dress the royal rulebook would never have allowed. The next morning's front pages were about her, not him. She nearly wore a Valentino instead and switched after details leaked to the press. She sold this one in 1997 at a charity auction for about $65,000, two months before she died. The unnamed buyer is an institution that says it wants to preserve it, so a dress that won one news cycle may end up in a museum.",
-      "ask": "What's the best comeback you've seen someone make without saying a word?",
-      "src": [["IBTimes UK, Dec 10", "https://www.ibtimes.co.uk/princess-diana-revenge-dress-auction-record-1837833"], ["KOMO / Sinclair", "https://komonews.com/news/entertainment/princess-dianas-revenge-dress-sells-for-58-million-shattering-auction-record"]]
-    }
-  ]
+ "date": "2026-12-14",
+ "label": "Mon, Dec 14",
+ "items": [
+  {
+   "cat": "Money",
+   "g": "money",
+   "head": "The Fed raises rates and signals more to come",
+   "hook": "On Dec 9 the Fed lifted its rate a quarter point to 4–4.25%. Officials' median forecast has it near 4.6% by the end of 2027.",
+   "deep": "Kevin Warsh was President Trump's pick to run the Fed, and he has now raised rates against Trump's loud demand for cuts. Trump wrote, \"We don't need a little rate cut, we need a giant one.\" Days earlier, a Trump aide had emailed Fed board members urging cuts. Warsh, who calls himself a \"kid from upstate New York,\" was long known as an inflation hawk. Many people expected him to soften once in the job, and he hasn't. The reason is in the numbers. Core inflation was running at 3.3%, and Fed officials don't expect it back at the 2% target until 2029. A hike now makes mortgages, car loans and business borrowing dearer. Warsh himself said housing is \"suffering more than these other asset markets.\"",
+   "ask": "If the person who hired you wanted the opposite of what you thought was right, how would you handle it?",
+   "src": [
+    [
+     "JournalArta, Dec 10",
+     "https://journalarta.com/en/2026/12/10/kevin-warsh-raises-fed-rates-quarter-point-defying/"
+    ],
+    [
+     "Reuters week ahead (Khaleej Times)",
+     "https://www.khaleejtimes.com/business/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
+    ],
+    [
+     "Nations Map week in review",
+     "https://nationsmap.com/news/this-week/"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Politics",
+   "g": "pol",
+   "head": "Shutdown averted, with funding only until March",
+   "hook": "The Senate passed a stopgap 82–14 on Dec 11 and Trump signed it. The next funding fight comes in March, with the newly elected Congress.",
+   "deep": "The headline is that the government stays open. The more interesting part is what got carried along with it. The bill gives the president more control over the US Copyright Office. That sounds dull, but it could matter a lot to AI companies, which are fighting lawsuits over training their models on copyrighted books, music and art. Stopgap bills that must pass are where small, consequential changes tend to ride along, because nobody wants to be blamed for a shutdown over a footnote. Democrats had pushed to limit money for military operations against Iran, which was one of the main sticking points.",
+   "ask": "Who should get paid when an AI learns from someone's writing or music?",
+   "src": [
+    [
+     "Al Jazeera, Dec 12",
+     "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+    ],
+    [
+     "NHPR / NPR",
+     "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "World",
+   "g": "world",
+   "head": "Blasts level a Serbian explosives factory",
+   "hook": "Explosions at the Prva Iskra plant near Belgrade on Dec 12 killed at least 11 and injured more than 1,700. About 6,000 residents were evacuated.",
+   "deep": "The plant has a long history. Prva Iskra was founded in 1938, was heavily damaged in NATO's 1999 bombing of Yugoslavia, and had a deadly explosion in 2006. Serbia's acting defence minister says sabotage isn't ruled out, but no evidence has been made public and investigators are also looking at safety failures. It matters beyond Serbia because Serbian-made munitions have reached Ukraine through third countries, which Russia has criticised. So a blast at an arms plant in a country trying to stay friendly with both sides immediately raises the question of who might benefit. More than 1,700 people injured shows how close these plants sit to the towns around them.",
+   "ask": "When a disaster might be an accident or an attack, how long would you wait before deciding which it was?",
+   "src": [
+    [
+     "Al Jazeera, Dec 12",
+     "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+    ],
+    [
+     "OPB / AP",
+     "https://www.opb.org/article/2026/12/12/blasts-at-serbian-explosives-factory-injure-more-than-1300-people/"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Energy",
+   "g": "world",
+   "head": "Iran shuts down for a day to save fuel",
+   "hook": "On Dec 9 Iran closed government offices nationwide to conserve fuel during severe natural gas shortages.",
+   "deep": "Iran is one of the world's major natural gas producers, yet it keeps running short of gas in winter. Years of sanctions have starved its pipes, power plants and processing of investment, so it can't deliver what's in the ground. War and US pressure have made it much worse. US officials describe the campaign as squeezing Iran to the brink, and a day off for the whole country is what that looks like in daily life: cold homes, closed schools and lost wages. One-day shutdowns have happened in earlier winters too, so this is a symptom of a long decline as well as of the current war.",
+   "ask": "What do you think hurts a country more, being cut off from the world or being bombed?",
+   "src": [
+    [
+     "South China Morning Post",
+     "https://scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
+    ],
+    [
+     "OilPrice",
+     "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "New York",
+   "g": "city",
+   "head": "Teen indicted for murder in the subway killing of chef Jacky Liang",
+   "hook": "A teenager was charged on Dec 7 in the Thanksgiving-eve beating that killed the Chinatown chef. Thousands had marched for him that weekend.",
+   "deep": "The case has become a citywide argument about subway safety, youth crime and how Asian New Yorkers are protected. It also has a quieter, painful side. Liang died before his family abroad could get US visas to reach his bedside, which turned the case into a story about immigration rules as well as crime. The indictment of a teenager also puts the city's young-offender laws back in the spotlight. People who agree that justice matters often disagree sharply on what justice for a teenager should look like.",
+   "ask": "What would make you feel safer on the subway at night, more police or something else?",
+   "src": [
+    [
+     "Nations Map week in review",
+     "https://nationsmap.com/news/this-week/"
+    ],
+    [
+     "Newsweek",
+     "https://newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Sports",
+   "g": "sport",
+   "head": "The Knicks' slump: five straight losses, then a win",
+   "hook": "New York fell to 12–11 after losing at Washington, then beat Charlotte behind 33 points from Karl-Anthony Towns.",
+   "deep": "The numbers show where it's going wrong. Last season the Knicks were 21–13 in close games. This season they're 5–9. In crunch time Jalen Brunson has taken 39 shots and made 41%. Towns has made 64% but has taken only 14. Opponents have worked out coach Mike Brown's plan to give the ball to Brunson at the end. It's the old sports argument in miniature: go with your star even when everyone knows he's getting the ball, or go to the player who's actually making shots. The defense has also slipped badly, from 103 points allowed a game early on to 118 during the skid.",
+   "ask": "Last shot of the game: your best player, or whoever's hot tonight?",
+   "src": [
+    [
+     "amNY, Dec 9",
+     "https://www.amny.com/sports/why-are-the-knicks-struggling-so-much/"
+    ],
+    [
+     "theScore recap",
+     "https://www.thescore.com/nba/event/2481931/recap"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Tech",
+   "g": "sci",
+   "head": "Nvidia cuts Jensen Huang's pay to $1",
+   "hook": "A Dec 10 filing sets his salary at $1 a year until early 2028, after he resigned and was reinstated 12 days later. Nvidia also warned it may face fines over export controls.",
+   "deep": "This year's strangest business story. Huang co-founded Nvidia and built it into one of the world's most valuable companies. In November he resigned over extramarital affairs and over concerns linked to a former Megaspeed executive whom some US officials accuse of ties to Chinese intelligence, which China denies. Twelve days later he was back, after President Trump intervened, and the stock jumped 31% in a day. The $1 salary is mostly symbolic. He gave up about $189 million in unvested stock, but his 3.6% stake was worth roughly $123 billion. One study found that $1 CEOs actually earn more in total than their peers on average, and their companies' shares do worse.",
+   "ask": "Should one person's private life be able to move one of the world's biggest stocks?",
+   "src": [
+    [
+     "Al Jazeera, Dec 10",
+     "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"
+    ],
+    [
+     "ROIC on Huang's return",
+     "https://www.roic.ai/news/wall-street-logs-best-week-in-over-a-year-as-nvidia-rally-ignites-broad-rebound-11-27-2026"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Science",
+   "g": "sci",
+   "head": "OpenAI posts claimed proofs of famous math problems",
+   "hook": "On Dec 12 OpenAI published 12 AI-written manuscripts, including claimed proofs of the abc conjecture and Schanuel's conjecture. None is peer reviewed yet.",
+   "deep": "The abc conjecture already has one of math's oddest histories. In 2012 the Japanese mathematician Shinichi Mochizuki posted a proof of more than 500 pages built on a theory almost nobody else understood. After years of argument, most experts concluded it had a gap. Now a machine claims it, after about three hours of computing per paper. OpenAI calls the papers \"raw research data\" and says some unformalized results \"could have issues.\" The main results have been checked by Lean, a computer proof checker, but a check like that is only as good as how the problem was written down for it. If the proofs hold up, the hard part of math may shift from finding proofs to checking and understanding them.",
+   "ask": "If a machine proves something true but nobody understands why, have we learned anything?",
+   "src": [
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/"
+    ],
+    [
+     "Next Horizon, Dec 13",
+     "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-13-2026.html"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Climate",
+   "g": "sci",
+   "head": "Antarctica's two biggest ice shelves have a tipping point",
+   "hook": "A Nature Climate Change study estimates the Ross Ice Shelf collapses at about 4°C of warming and Filchner–Ronne at about 5.5°C, each give or take 1.3°C.",
+   "deep": "Ice shelves are floating tongues of ice that work like a cork in a bottle. They hold back the much larger glaciers behind them, and if a shelf goes, the land ice behind it flows faster into the sea and raises sea levels. The new numbers are partly reassuring, since both thresholds are well above today's warming of about 1.3°C. But they're also a warning about long timescales. On a high-emissions path those thresholds come into reach, and once a shelf collapses it doesn't grow back on any human timescale. For a coastal city like New York, the sea level our grandchildren live with depends on choices made over the next few decades.",
+   "ask": "Would you make a sacrifice now for something that only pays off after you're gone?",
+   "src": [
+    [
+     "Nature Climate Change",
+     "https://www.nature.com/articles/s41558-026-02809-4"
+    ],
+    [
+     "Next Horizon, Dec 13",
+     "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-13-2026.html"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Film",
+   "g": "cult",
+   "head": "Nolan's \"The Odyssey\" leads the Golden Globe nominations",
+   "hook": "Christopher Nolan's epic, starring Matt Damon, got about eight nominations. Olivia Wilde is up for both director and actress for \"The Invite\". The ceremony is Jan 10.",
+   "deep": "The Globes themselves have changed more than most viewers realize. For decades they were voted on by the Hollywood Foreign Press Association, a small and much-criticized group of journalists. In 2023 the awards were bought by Eldridge Industries and Penske Media and became a for-profit business, and the old association was dissolved. It is now suing, alleging the deal was a fraudulent attempt to create a monopoly. There are other oddities too. Host Nikki Glaser is nominated for her own stand-up special, and Taylor Swift and Jack Antonoff are up for a \"Toy Story 5\" song. Behind the glamour, awards shows are a business whose rules shape which films get seen.",
+   "ask": "What's a film you loved that no awards show noticed?",
+   "src": [
+    [
+     "NPR full list",
+     "https://www.kuow.org/npr-news/2026-12-07/2027-golden-globe-nominations-the-full-list"
+    ]
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "cat": "Auction",
+   "g": "cult",
+   "head": "Diana's \"revenge dress\" sells for a record $7.2 million in New York",
+   "hook": "The Christina Stambolian gown sold at Sotheby's on Dec 9 for $5.8 million, or $7.2 million with fees, beating the record held by a Marilyn Monroe dress.",
+   "deep": "The dress is famous for one evening. On June 29, 1994, Prince Charles admitted on national TV that he had been unfaithful. That same night Diana walked into a Vanity Fair dinner at London's Serpentine Gallery in a short, off-the-shoulder black dress the royal rulebook would never have allowed. The next morning's front pages were about her, not him. She nearly wore a Valentino instead and switched after details leaked to the press. She sold this one in 1997 at a charity auction for about $65,000, two months before she died. The unnamed buyer is an institution that says it wants to preserve it, so a dress that won one news cycle may end up in a museum.",
+   "ask": "What's the best comeback you've seen someone make without saying a word?",
+   "src": [
+    [
+     "IBTimes UK, Dec 10",
+     "https://www.ibtimes.co.uk/princess-diana-revenge-dress-auction-record-1837833"
+    ],
+    [
+     "KOMO / Sinclair",
+     "https://komonews.com/news/entertainment/princess-dianas-revenge-dress-sells-for-58-million-shattering-auction-record"
+    ]
+   ],
+   "updated": "2026-12-14"
+  }
+ ]
 }
