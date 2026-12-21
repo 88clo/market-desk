@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "label": "Mon, Dec 14",
+ "date": "2026-12-21",
+ "label": "Mon, Dec 21",
  "items": [
   {
    "cat": "Money",
@@ -28,40 +28,40 @@
   {
    "cat": "Politics",
    "g": "pol",
-   "head": "Shutdown averted, with funding only until March",
-   "hook": "The Senate passed a stopgap 82–14 on Dec 11 and Trump signed it. The next funding fight comes in March, with the newly elected Congress.",
-   "deep": "The headline is that the government stays open. The more interesting part is what got carried along with it. The bill gives the president more control over the US Copyright Office. That sounds dull, but it could matter a lot to AI companies, which are fighting lawsuits over training their models on copyrighted books, music and art. Stopgap bills that must pass are where small, consequential changes tend to ride along, because nobody wants to be blamed for a shutdown over a footnote. Democrats had pushed to limit money for military operations against Iran, which was one of the main sticking points.",
-   "ask": "Who should get paid when an AI learns from someone's writing or music?",
+   "head": "Congress overrides Trump's veto on the Epstein files",
+   "hook": "On Dec 17 the House voted 415–5 and the Senate 98–1 to make a second Epstein files law take effect, less than a day after the president vetoed it.",
+   "deep": "Overrides almost never happen. Senate records count 113 out of about 2,600 presidential vetoes, including this one. The surprise is what the law doesn't do: it doesn't order a single new page released. Instead it lets survivors, state attorneys general and lawmakers sue the Justice Department if they think files were mishandled. Survivors are at the center of both sides' arguments. Trump said the bill failed to protect witnesses, would violate victims' privacy and wouldn't add transparency. The department says it already followed the first law and will fight parts of this one in court. Many lawmakers accuse it of holding material back. Earlier releases did expose some survivors' names through faulty redactions, while millions of pages stayed sealed partly to protect them.",
+   "ask": "When victims' privacy and the public's right to know collide, who should get the final say?",
    "src": [
     [
-     "Al Jazeera, Dec 12",
-     "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+     "Al Jazeera, Dec 17",
+     "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
     ],
     [
-     "NHPR / NPR",
-     "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+     "ABC News",
+     "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "cat": "World",
    "g": "world",
-   "head": "Blasts level a Serbian explosives factory",
-   "hook": "Explosions at the Prva Iskra plant near Belgrade on Dec 12 killed at least 11 and injured more than 1,700. About 6,000 residents were evacuated.",
-   "deep": "The plant has a long history. Prva Iskra was founded in 1938, was heavily damaged in NATO's 1999 bombing of Yugoslavia, and had a deadly explosion in 2006. Serbia's acting defence minister says sabotage isn't ruled out, but no evidence has been made public and investigators are also looking at safety failures. It matters beyond Serbia because Serbian-made munitions have reached Ukraine through third countries, which Russia has criticised. So a blast at an arms plant in a country trying to stay friendly with both sides immediately raises the question of who might benefit. More than 1,700 people injured shows how close these plants sit to the towns around them.",
-   "ask": "When a disaster might be an accident or an attack, how long would you wait before deciding which it was?",
+   "head": "US intelligence points to Russia in Serbia's factory blasts",
+   "hook": "US officials believe Russia's military spy agency was behind the Dec 12 explosions near Belgrade, which killed at least 16. The finding is preliminary, and Moscow denies any role.",
+   "deep": "The strange part is who the target would be. Serbia is one of Russia's friendliest partners in Europe: it isn't in NATO or the EU and has refused to join sanctions on Moscow. But Serbian weapons have reached Ukraine through middlemen, and Russia's foreign intelligence service publicly accused two Serbian ammunition makers of this in 2025. No evidence has been made public. Russia's ambassador calls the claim \"an absolute lie,\" and Serbian prosecutors, who only got into the ruined plant on Dec 17, are still weighing a safety failure against sabotage. So Serbia is doing something awkward for a country that sits between two camps. It is bringing in outsiders, with a European team of prosecutors and experts due today and offers of help from the FBI and Britain.",
+   "ask": "How much proof should a government show the public before it blames another country for an attack?",
    "src": [
     [
-     "Al Jazeera, Dec 12",
-     "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+     "Radio Free Europe/Radio Liberty",
+     "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
     ],
     [
-     "OPB / AP",
-     "https://www.opb.org/article/2026/12/12/blasts-at-serbian-explosives-factory-injure-more-than-1300-people/"
+     "Euromaidan Press, Dec 20",
+     "https://euromaidanpress.com/2026/12/20/serbia-asks-foreign-investigators-for-help-as-us-intelligence-points-to-russias-military-spies-over-the-tnt-plant-blasts/"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "cat": "Energy",
@@ -85,21 +85,17 @@
   {
    "cat": "New York",
    "g": "city",
-   "head": "Teen indicted for murder in the subway killing of chef Jacky Liang",
-   "hook": "A teenager was charged on Dec 7 in the Thanksgiving-eve beating that killed the Chinatown chef. Thousands had marched for him that weekend.",
-   "deep": "The case has become a citywide argument about subway safety, youth crime and how Asian New Yorkers are protected. It also has a quieter, painful side. Liang died before his family abroad could get US visas to reach his bedside, which turned the case into a story about immigration rules as well as crime. The indictment of a teenager also puts the city's young-offender laws back in the spotlight. People who agree that justice matters often disagree sharply on what justice for a teenager should look like.",
-   "ask": "What would make you feel safer on the subway at night, more police or something else?",
+   "head": "Luigi Mangione gets 35 years in federal court",
+   "hook": "On Dec 18 a Manhattan federal judge sentenced him to 35 years and five months on stalking charges for the 2024 killing of UnitedHealthcare CEO Brian Thompson. Prosecutors had asked for life, the defense for 25.",
+   "deep": "For two years the case was argued as a symbol of anger at health insurance. In the courtroom it was about two families. Thompson's mother called Mangione \"the coward who shot my son in the back,\" and his former wife described a devoted co-parent. Mangione apologized to the Thompsons and to his own family, saying, \"Nothing about what I did took strength, and it was weak.\" Prosecutors added a detail that complicates the folk-hero story: he was never insured by UnitedHealthcare and never had a claim denied. The judge accepted that he believed he was striking at the health care system, and called it \"a story of so much suffering.\" As it ended, someone still shouted, \"We love you, Luigi.\" It isn't over, because he faces a state murder trial that could bring a life sentence.",
+   "ask": "Why do you think some people turned him into a hero, and has that changed?",
    "src": [
     [
-     "Nations Map week in review",
-     "https://nationsmap.com/news/this-week/"
-    ],
-    [
-     "Newsweek",
-     "https://newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061"
+     "CBS New York, live from court",
+     "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "cat": "Sports",
@@ -142,21 +138,17 @@
   {
    "cat": "Science",
    "g": "sci",
-   "head": "OpenAI posts claimed proofs of famous math problems",
-   "hook": "On Dec 12 OpenAI published 12 AI-written manuscripts, including claimed proofs of the abc conjecture and Schanuel's conjecture. None is peer reviewed yet.",
-   "deep": "The abc conjecture already has one of math's oddest histories. In 2012 the Japanese mathematician Shinichi Mochizuki posted a proof of more than 500 pages built on a theory almost nobody else understood. After years of argument, most experts concluded it had a gap. Now a machine claims it, after about three hours of computing per paper. OpenAI calls the papers \"raw research data\" and says some unformalized results \"could have issues.\" The main results have been checked by Lean, a computer proof checker, but a check like that is only as good as how the problem was written down for it. If the proofs hold up, the hard part of math may shift from finding proofs to checking and understanding them.",
-   "ask": "If a machine proves something true but nobody understands why, have we learned anything?",
+   "head": "The \"dire wolves\" may be mostly wolf, with a bit of dog",
+   "hook": "A New York Times investigation, described by TechCrunch on Dec 18, says two of Colossal's three famous pups carry no edits from ancient dire wolf DNA.",
+   "deep": "In 2025 Colossal Biosciences, now valued at $10 billion, said it had brought back an extinct species by editing gray wolves using DNA from fossils. According to the Times, the company's own patents tell another story: two of the three wolves have only five edits, all taken from dog genetics. The third does have dire wolf-inspired edits, but was born with skin sores, and a sister the company never discussed publicly died 10 days after birth. Colossal says it hasn't misled anyone and that the patents don't list every edit. A former executive who co-invented them says they do, and the company sued him last month for allegedly stealing trade secrets. Meanwhile it has unveiled two more pups, and owns part of a venture that wants to engineer military and police dogs.",
+   "ask": "If it looks like a dire wolf and howls like one, does it matter what's in its DNA?",
    "src": [
     [
-     "FourWeekMBA",
-     "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/"
-    ],
-    [
-     "Next Horizon, Dec 13",
-     "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-13-2026.html"
+     "TechCrunch, Dec 18",
+     "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-21"
   },
   {
    "cat": "Climate",

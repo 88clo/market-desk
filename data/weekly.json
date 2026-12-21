@@ -388,6 +388,48 @@
     ],
     "summary": "Oil fell 7% to a four-month low despite the Iran war. Traders stopped paying a \"war premium\" for fear of lost supply: the House voted to stop the war unless Congress authorizes it, Israel's new prime minister may not renew strikes, and Gulf exports hit records. Iran's fuel rationing is a shortage inside Iran, not a cut in world supply."
    }
+  },
+  {
+   "week": "2026-12-14",
+   "spx_wk": 3.3,
+   "news": {
+    "head": "Congress overrides Trump's veto on the Epstein files",
+    "why": "The House voted 415–5 and the Senate 98–1 on Dec 17. The new law lets survivors and lawmakers sue the Justice Department over how it handled the files.",
+    "src": [
+     [
+      "Al Jazeera, Dec 17",
+      "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "SMH",
+    "name": "Chip stocks (SMH)",
+    "head": "Rebound on hopes of more chip sales to China",
+    "why": "Beijing said Trump told Xi the US is willing to export more chips to China, and a Dec 17 Senate hearing brought no new export limits. AMD rose 22% and Nvidia 11%, helping pull the S&P 500 up from Tuesday's low, its weakest close since April.",
+    "close": 470.61,
+    "close_date": "2026-12-18",
+    "wk": 10.2
+   },
+   "verdict": null,
+   "surprise": {
+    "sym": "ORCL",
+    "name": "Oracle",
+    "wk": 24.0,
+    "tag": "Soared while burning cash",
+    "head": "Oracle jumped 24% after a quarter in which it burned $24 billion",
+    "summary": "Oracle jumped 24% after reporting that it burned through $24.4 billion in cash in a single quarter, the kind of AI bill that sank Alphabet and Meta in October. The main reason was proof of demand: revenue from renting out its AI computing power rose 146% to $10 billion. Investors will forgive huge AI spending again, as long as the sales show up. The risk hasn't gone away, since Oracle doesn't expect to generate spare cash until the second half of its 2028 fiscal year.",
+    "src": [
+     [
+      "Motley Fool, Dec 18",
+      "https://www.fool.com/coverage/market-movers/2026/12/18/why-oracle-stock-surged-over-20-this-week/"
+     ],
+     [
+      "tastylive weekly recap",
+      "https://tastylive.substack.com/p/the-weekly-recap-wall-streets-three"
+     ]
+    ]
+   }
   }
  ]
 }
