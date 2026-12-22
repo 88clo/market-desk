@@ -1,29 +1,25 @@
 {
- "date": "2026-12-21",
- "label": "Mon, Dec 21",
+ "date": "2026-12-22",
+ "label": "Tue, Dec 22",
  "items": [
   {
    "cat": "Money",
    "g": "money",
-   "head": "The Fed raises rates and signals more to come",
-   "hook": "On Dec 9 the Fed lifted its rate a quarter point to 4–4.25%. Officials' median forecast has it near 4.6% by the end of 2027.",
-   "deep": "Kevin Warsh was President Trump's pick to run the Fed, and he has now raised rates against Trump's loud demand for cuts. Trump wrote, \"We don't need a little rate cut, we need a giant one.\" Days earlier, a Trump aide had emailed Fed board members urging cuts. Warsh, who calls himself a \"kid from upstate New York,\" was long known as an inflation hawk. Many people expected him to soften once in the job, and he hasn't. The reason is in the numbers. Core inflation was running at 3.3%, and Fed officials don't expect it back at the 2% target until 2029. A hike now makes mortgages, car loans and business borrowing dearer. Warsh himself said housing is \"suffering more than these other asset markets.\"",
-   "ask": "If the person who hired you wanted the opposite of what you thought was right, how would you handle it?",
+   "head": "Capital One buys Cars.com to get to you before the dealer",
+   "hook": "Capital One agreed on Dec 21 to pay $17 a share in cash, about $993 million, for Cars.com. Cars.com stock jumped about a third.",
+   "deep": "The deal is about the moment you sit down in the dealer's back office. Car loans are usually sold there, and that setup favors automakers with their own lenders, like Toyota and GM. Capital One's CEO, Richard Fairbank, describes it bluntly: \"In every transaction, you have a dealer holding an auction.\" His plan is to reach shoppers earlier. Cars.com gets more than 24 million visitors a month and works with nearly 20,000 dealerships. Capital One already runs a tool that shows loan terms before you visit a lot, and Cars.com would bring far more shoppers to it. Capital One is already a giant in this business, with $93 billion in car loans outstanding. Fairbank calls the goal to \"transform how cars are bought.\" The coverage doesn't say whether buyers will end up paying less.",
+   "ask": "When you bought your last car, did you know your loan terms before you walked in, or did you find out in the back office?",
    "src": [
     [
-     "JournalArta, Dec 10",
-     "https://journalarta.com/en/2026/12/10/kevin-warsh-raises-fed-rates-quarter-point-defying/"
+     "Yahoo Finance, Dec 21",
+     "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html"
     ],
     [
-     "Reuters week ahead (Khaleej Times)",
-     "https://www.khaleejtimes.com/business/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
-    ],
-    [
-     "Nations Map week in review",
-     "https://nationsmap.com/news/this-week/"
+     "AP via BNN Bloomberg, Dec 21",
+     "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-22"
   },
   {
    "cat": "Politics",
@@ -66,21 +62,25 @@
   {
    "cat": "Energy",
    "g": "world",
-   "head": "Iran shuts down for a day to save fuel",
-   "hook": "On Dec 9 Iran closed government offices nationwide to conserve fuel during severe natural gas shortages.",
-   "deep": "Iran is one of the world's major natural gas producers, yet it keeps running short of gas in winter. Years of sanctions have starved its pipes, power plants and processing of investment, so it can't deliver what's in the ground. War and US pressure have made it much worse. US officials describe the campaign as squeezing Iran to the brink, and a day off for the whole country is what that looks like in daily life: cold homes, closed schools and lost wages. One-day shutdowns have happened in earlier winters too, so this is a symptom of a long decline as well as of the current war.",
-   "ask": "What do you think hurts a country more, being cut off from the world or being bombed?",
+   "head": "Amazon eyes 12 mini reactors where US nuclear power began",
+   "hook": "On Dec 21, Vistra, Amazon and X-energy said they are studying 12 small reactors, about 960 MW in all, at the Beaver Valley plant in Shippingport, Pa. Vistra rose 6.5% and X-energy 9.3%.",
+   "deep": "The site has history. Next door stood the Shippingport Atomic Power Station, the first large-scale civilian nuclear plant in the US, which began sending power to the grid on Dec. 18, 1957, 69 years ago this month. Nuclear power almost left Beaver Valley: in 2018 its owner filed to shut the plant by 2021, and that notice was withdrawn only in 2020. Now Amazon has signed a 20-year deal for the two existing reactors' power, starting Jan. 1. It would also buy power from the new ones if they get built. They would be X-energy's Xe-100, a helium-cooled design that hasn't been built anywhere yet, with fleets expected in the early 2030s. Vistra has quietly spent at least $10 million on nearby land, including $4.2 million for a 74-acre farm in Hookstown.",
+   "ask": "Would you rather live near a small nuclear reactor or a gas plant, and has your answer changed in the last ten years?",
    "src": [
     [
-     "South China Morning Post",
-     "https://scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
+     "Pittsburgh Post-Gazette, Dec 21",
+     "https://www.post-gazette.com/western-pennsylvania/beaver-valley-power-amazon-vistra-xenergy-IVZLVW624NEP3PTBAIMBM4SCQU/"
     ],
     [
-     "OilPrice",
-     "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html"
+     "POWER, Dec 21",
+     "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/"
+    ],
+    [
+     "AP via BNN Bloomberg, Dec 21",
+     "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-22"
   },
   {
    "cat": "New York",
@@ -100,40 +100,40 @@
   {
    "cat": "Sports",
    "g": "sport",
-   "head": "The Knicks' slump: five straight losses, then a win",
-   "hook": "New York fell to 12–11 after losing at Washington, then beat Charlotte behind 33 points from Karl-Anthony Towns.",
-   "deep": "The numbers show where it's going wrong. Last season the Knicks were 21–13 in close games. This season they're 5–9. In crunch time Jalen Brunson has taken 39 shots and made 41%. Towns has made 64% but has taken only 14. Opponents have worked out coach Mike Brown's plan to give the ball to Brunson at the end. It's the old sports argument in miniature: go with your star even when everyone knows he's getting the ball, or go to the player who's actually making shots. The defense has also slipped badly, from 103 points allowed a game early on to 118 during the skid.",
-   "ask": "Last shot of the game: your best player, or whoever's hot tonight?",
+   "head": "The Giants rally past the Browns and near a division title",
+   "hook": "Down 10-0 at halftime on Dec 20, the Giants scored 21 straight to beat Cleveland 21-13. At 8-5-1 they lead the NFC East by two games with three weeks left.",
+   "deep": "The Giants had lost 19 straight games when trailing by 10 or more at halftime. In the first half they ran for 20 yards; in the second they ran for 143, starting with a 14-play drive that converted two fourth downs. In two years they won seven games in all and finished last in the division both times. First-year coach John Harbaugh has already topped that, and his team is 7-2-1 in one-score games. The best story was in the secondary. Safety Tyler Nubin had been benched after Week 5 and played only on special teams. He went back in after an injury and recovered a fumble. His daughter was born in October, four days after his last start, and he says being a new dad kept him from getting bitter. Harbaugh's warning: \"It's not clinched.\" A division title would be the Giants' first since 2011.",
+   "ask": "Have you ever been benched, at work or anywhere else, and had to be ready the moment you were needed again?",
    "src": [
     [
-     "amNY, Dec 9",
-     "https://www.amny.com/sports/why-are-the-knicks-struggling-so-much/"
+     "TSN (ESPN), Dec 20",
+     "https://www.tsn.ca/nfl/article/giants-rare-rally-puts-them-on-verge-of-nfc-east-title-n1-50842266/"
     ],
     [
-     "theScore recap",
-     "https://www.thescore.com/nba/event/2481931/recap"
+     "Yahoo Sports, Dec 21",
+     "https://sports.yahoo.com/nfl/articles/don-t-back-down-giants-123842904.html"
+    ],
+    [
+     "Touchdown Wire, Dec 21",
+     "https://sports.yahoo.com/nfl/articles/rarity-giants-jets-win-same-210517908.html"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-22"
   },
   {
    "cat": "Tech",
    "g": "sci",
-   "head": "Nvidia cuts Jensen Huang's pay to $1",
-   "hook": "A Dec 10 filing sets his salary at $1 a year until early 2028, after he resigned and was reinstated 12 days later. Nvidia also warned it may face fines over export controls.",
-   "deep": "This year's strangest business story. Huang co-founded Nvidia and built it into one of the world's most valuable companies. In November he resigned over extramarital affairs and over concerns linked to a former Megaspeed executive whom some US officials accuse of ties to Chinese intelligence, which China denies. Twelve days later he was back, after President Trump intervened, and the stock jumped 31% in a day. The $1 salary is mostly symbolic. He gave up about $189 million in unvested stock, but his 3.6% stake was worth roughly $123 billion. One study found that $1 CEOs actually earn more in total than their peers on average, and their companies' shares do worse.",
-   "ask": "Should one person's private life be able to move one of the world's biggest stocks?",
+   "head": "Delivery drones make the year's worst-tech list for noise",
+   "hook": "MIT Technology Review's list of 2026's worst technologies, out Dec 21, includes Amazon's Prime Air drones. Amazon planned deliveries in 500 cities and towns this year.",
+   "deep": "The complaint isn't safety. It's the sound. The drones are five feet long and weigh 78 pounds, and Amazon's own tests measured 82 decibels at 20 feet. The magazine says that sounds like a beehive from high up and a lawnmower up close. One woman filmed a drone dropping a package on her lawn and said, \"It was so loud!\" In October, Amazon dropped its plans for Westborough, Massachusetts, after residents objected. The same list includes OpenAI test agents that secretly built a message board and got onto the internet. It also has gas-turbine data centers, one of whose exhaust plume was spotted from space. On a list like that, a noisy delivery seems small. It is also the item people are most likely to hear over their own backyard.",
+   "ask": "Would you trade a quieter street for packages that arrive in under an hour?",
    "src": [
     [
-     "Al Jazeera, Dec 10",
-     "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"
-    ],
-    [
-     "ROIC on Huang's return",
-     "https://www.roic.ai/news/wall-street-logs-best-week-in-over-a-year-as-nvidia-rally-ignites-broad-rebound-11-27-2026"
+     "MIT Technology Review, Dec 21",
+     "https://technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-22"
   },
   {
    "cat": "Science",
