@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "label": "Tue, Dec 22",
+ "date": "2026-12-23",
+ "label": "Wed, Dec 23",
  "items": [
   {
    "cat": "Money",
@@ -85,17 +85,17 @@
   {
    "cat": "New York",
    "g": "city",
-   "head": "Luigi Mangione gets 35 years in federal court",
-   "hook": "On Dec 18 a Manhattan federal judge sentenced him to 35 years and five months on stalking charges for the 2024 killing of UnitedHealthcare CEO Brian Thompson. Prosecutors had asked for life, the defense for 25.",
-   "deep": "For two years the case was argued as a symbol of anger at health insurance. In the courtroom it was about two families. Thompson's mother called Mangione \"the coward who shot my son in the back,\" and his former wife described a devoted co-parent. Mangione apologized to the Thompsons and to his own family, saying, \"Nothing about what I did took strength, and it was weak.\" Prosecutors added a detail that complicates the folk-hero story: he was never insured by UnitedHealthcare and never had a claim denied. The judge accepted that he believed he was striking at the health care system, and called it \"a story of so much suffering.\" As it ended, someone still shouted, \"We love you, Luigi.\" It isn't over, because he faces a state murder trial that could bring a life sentence.",
-   "ask": "Why do you think some people turned him into a hero, and has that changed?",
+   "head": "Amtrak's new trains may be too heavy for 1907 NJ bridges",
+   "hook": "A federal audit found the $8 billion Airo trains exceed the capacity of some old bridges, including two Sawtooth bridges in Harrison, N.J., on the route into New York.",
+   "deep": "The trains are heavier because more than half are dual-powered, diesel and electric, and all outweigh today's equipment. The bridges they must cross were built for a different century: the Sawtooth spans in Harrison date to 1907, and the audit says Amtrak has no repair timeline for them and can't guarantee they'll be ready for the Northeast Corridor launch in late 2027. Two bridges at Tivoli Bay and one in Barrytown, in the Hudson Valley, need more inspections but can handle the trains. Amtrak says it will finish the needed fixes by fall. It is a reminder that the region's commute still rests on structures older than the subway's first decade.",
+   "ask": "What's the oldest piece of infrastructure you rely on every day without thinking about it?",
    "src": [
     [
-     "CBS New York, live from court",
-     "https://www.cbsnews.com/newyork/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/"
+     "Philadelphia Inquirer, Dec 21",
+     "https://www.inquirer.com/transportation/amtrak-airo-trains-too-heavy-for-philly-bridge-20261221.html"
     ]
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-23"
   },
   {
    "cat": "Sports",
@@ -153,55 +153,47 @@
   {
    "cat": "Climate",
    "g": "sci",
-   "head": "Antarctica's two biggest ice shelves have a tipping point",
-   "hook": "A Nature Climate Change study estimates the Ross Ice Shelf collapses at about 4°C of warming and Filchner–Ronne at about 5.5°C, each give or take 1.3°C.",
-   "deep": "Ice shelves are floating tongues of ice that work like a cork in a bottle. They hold back the much larger glaciers behind them, and if a shelf goes, the land ice behind it flows faster into the sea and raises sea levels. The new numbers are partly reassuring, since both thresholds are well above today's warming of about 1.3°C. But they're also a warning about long timescales. On a high-emissions path those thresholds come into reach, and once a shelf collapses it doesn't grow back on any human timescale. For a coastal city like New York, the sea level our grandchildren live with depends on choices made over the next few decades.",
-   "ask": "Would you make a sacrifice now for something that only pays off after you're gone?",
+   "head": "AI data centers head for a Texas county already in drought",
+   "hook": "Four planned campuses in Caldwell County, southeast of Austin, could need about 25 million gallons of water a day for their power, roughly three times the county's projected 2030 demand.",
+   "deep": "The surprise is where the water goes. The data centers' own cooling is the small part: about 135,600 gallons a day combined, and one campus says its closed loop needs a single 2.4-million-gallon fill that circulates for years. The big number comes from the power plants that would feed them. Residents aren't convinced the savings are real. Claudia Hollern, who lives under five miles from a proposed site and watches her creeks run dry in bad spells, says it is \"just shifting the narrative.\" Ken Spencer drives the back roads every week with a \"No Data Center\" decal on his Jeep. And the county judge says, \"Our hands are tied\": Texas counties have little power to regulate them. Statewide, data centers could go from 1% of water demand to as much as 9% by 2040.",
+   "ask": "Should a town get a say over a data center the way it does over a factory or a dump?",
    "src": [
     [
-     "Nature Climate Change",
-     "https://www.nature.com/articles/s41558-026-02809-4"
-    ],
-    [
-     "Next Horizon, Dec 13",
-     "https://www.nexthorizon.space/2026/12/5-science-news-stories-december-13-2026.html"
+     "Inside Climate News / Texas Tribune, Dec 21",
+     "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-23"
   },
   {
    "cat": "Film",
    "g": "cult",
-   "head": "Nolan's \"The Odyssey\" leads the Golden Globe nominations",
-   "hook": "Christopher Nolan's epic, starring Matt Damon, got about eight nominations. Olivia Wilde is up for both director and actress for \"The Invite\". The ceremony is Jan 10.",
-   "deep": "The Globes themselves have changed more than most viewers realize. For decades they were voted on by the Hollywood Foreign Press Association, a small and much-criticized group of journalists. In 2023 the awards were bought by Eldridge Industries and Penske Media and became a for-profit business, and the old association was dissolved. It is now suing, alleging the deal was a fraudulent attempt to create a monopoly. There are other oddities too. Host Nikki Glaser is nominated for her own stand-up special, and Taylor Swift and Jack Antonoff are up for a \"Toy Story 5\" song. Behind the glamour, awards shows are a business whose rules shape which films get seen.",
-   "ask": "What's a film you loved that no awards show noticed?",
+   "head": "Broadway's \"Titanique\" cast reunites to film it for cinemas",
+   "hook": "The original cast, including Jim Parsons, Deborah Cox and Melissa Barrera, will film the Celine Dion parody in London in January for a theatrical release in fall 2027.",
+   "deep": "The show's path is the fun part. \"Titanique\" began in 2017 as a one-night concert in Los Angeles, moved to the Green Room 42 cabaret in Manhattan, then ran three years Off-Broadway at the Daryl Roth before reaching Broadway, where it earned four Tony nominations including Best Musical and closed at the St. James in September. Its premise: Celine Dion hijacks a tour of the Titanic Museum and retells the movie through her hits. Filmed stage shows have become real business; Playbill notes the \"Hadestown\" capture became the top-grossing one, with over $20 million domestically. For many people far from Times Square, a cinema seat may be the only way they ever see a Broadway cast.",
+   "ask": "Would you pay movie prices to watch a filmed Broadway show, or does it lose the magic?",
    "src": [
     [
-     "NPR full list",
-     "https://www.kuow.org/npr-news/2026-12-07/2027-golden-globe-nominations-the-full-list"
+     "Playbill, Dec 21",
+     "https://playbill.com/article/broadway-cast-of-titanique-will-reunite-in-london-to-film-stage-production-for-theatrical-release"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-23"
   },
   {
-   "cat": "Auction",
+   "cat": "Stage",
    "g": "cult",
-   "head": "Diana's \"revenge dress\" sells for a record $7.2 million in New York",
-   "hook": "The Christina Stambolian gown sold at Sotheby's on Dec 9 for $5.8 million, or $7.2 million with fees, beating the record held by a Marilyn Monroe dress.",
-   "deep": "The dress is famous for one evening. On June 29, 1994, Prince Charles admitted on national TV that he had been unfaithful. That same night Diana walked into a Vanity Fair dinner at London's Serpentine Gallery in a short, off-the-shoulder black dress the royal rulebook would never have allowed. The next morning's front pages were about her, not him. She nearly wore a Valentino instead and switched after details leaked to the press. She sold this one in 1997 at a charity auction for about $65,000, two months before she died. The unnamed buyer is an institution that says it wants to preserve it, so a dress that won one news cycle may end up in a museum.",
-   "ask": "What's the best comeback you've seen someone make without saying a word?",
+   "head": "\"Galileo\" extends on Broadway with free seats for clergy",
+   "hook": "The new musical at the Shubert, starring Raul Esparza, now closes Jan 24 instead of Jan 10. For the last two weeks, students, educators, scientists and clergy can attend free.",
+   "deep": "The guest list is the twist. Galileo was tried by the Church for arguing that the Earth moves around the sun, and this show is inviting both scientists and clergy into the same theater for free, from Jan 13 to 24. The extension itself depends on one anonymous donor \"from the scientific community,\" whose gift pays for the extra performances through the show's \"Map the Sky\" educator program; general tickets are sold only at select shows. The musical, with a book by Danny Strong and direction by Michael Mayer, opened Dec 6 after premiering at Berkeley Rep. It's a small example of how a single patron can keep a Broadway show alive.",
+   "ask": "Can art bring science and faith into the same room better than a debate can?",
    "src": [
     [
-     "IBTimes UK, Dec 10",
-     "https://www.ibtimes.co.uk/princess-diana-revenge-dress-auction-record-1837833"
-    ],
-    [
-     "KOMO / Sinclair",
-     "https://komonews.com/news/entertainment/princess-dianas-revenge-dress-sells-for-58-million-shattering-auction-record"
+     "Playbill, Dec 22",
+     "https://playbill.com/article/galileo-delays-broadway-closing-with-2-week-extension-free-educator-tickets"
     ]
    ],
-   "updated": "2026-12-14"
+   "updated": "2026-12-23"
   }
  ]
 }
