@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "label": "Wed, Dec 23",
+ "date": "2026-12-24",
+ "label": "Thu, Dec 24",
  "items": [
   {
    "cat": "Money",
@@ -24,40 +24,36 @@
   {
    "cat": "Politics",
    "g": "pol",
-   "head": "Congress overrides Trump's veto on the Epstein files",
-   "hook": "On Dec 17 the House voted 415–5 and the Senate 98–1 to make a second Epstein files law take effect, less than a day after the president vetoed it.",
-   "deep": "Overrides almost never happen. Senate records count 113 out of about 2,600 presidential vetoes, including this one. The surprise is what the law doesn't do: it doesn't order a single new page released. Instead it lets survivors, state attorneys general and lawmakers sue the Justice Department if they think files were mishandled. Survivors are at the center of both sides' arguments. Trump said the bill failed to protect witnesses, would violate victims' privacy and wouldn't add transparency. The department says it already followed the first law and will fight parts of this one in court. Many lawmakers accuse it of holding material back. Earlier releases did expose some survivors' names through faulty redactions, while millions of pages stayed sealed partly to protect them.",
-   "ask": "When victims' privacy and the public's right to know collide, who should get the final say?",
+   "head": "First full farm bill since 2018 heads to Trump's pen",
+   "hook": "The Senate passed the five-year farm bill 88–9 on Dec 18, and White House officials said Trump planned to sign it on Dec 23 at Mar-a-Lago.",
+   "deep": "Most people hear \"farm bill\" and picture crop subsidies, but about 72% of its spending, roughly $985 billion over 10 years, goes to SNAP food aid. Covered programs are projected to cost nearly $1.4 trillion over a decade. The fiercest fight inside the Republican Party wasn't over farm aid. It was over gasoline: the bill permanently allows year-round sales of E15, a blend with up to 15% ethanol. Majority Leader John Thune called that a win for drivers and corn farmers, while Wyoming's John Barrasso voted no, saying it threatens small refiners. Democrats signed on after winning a two-year delay of a rule from last year's tax law that would make states pay part of SNAP costs if their error rates hit 6% or more. Sen. Amy Klobuchar estimated the delay saves Minnesota about $260 million. The bill also brings back country-of-origin labels on beef, which Congress dropped in 2015 after trade rulings.",
+   "ask": "Would a \"Product of USA\" label change which steak you buy, even if it cost a little more?",
    "src": [
     [
-     "Al Jazeera, Dec 17",
-     "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+     "CBS News, Dec 22",
+     "https://cbsnews.com/news/trump-farm-bill-2026"
     ],
     [
-     "ABC News",
-     "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     "AP via ITV News, Dec 18",
+     "https://www.itv.com/news/2026-12-18/senate-passes-5-year-farm-bill-to-bolster-agriculture-support"
     ]
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-24"
   },
   {
    "cat": "World",
    "g": "world",
-   "head": "US intelligence points to Russia in Serbia's factory blasts",
-   "hook": "US officials believe Russia's military spy agency was behind the Dec 12 explosions near Belgrade, which killed at least 16. The finding is preliminary, and Moscow denies any role.",
-   "deep": "The strange part is who the target would be. Serbia is one of Russia's friendliest partners in Europe: it isn't in NATO or the EU and has refused to join sanctions on Moscow. But Serbian weapons have reached Ukraine through middlemen, and Russia's foreign intelligence service publicly accused two Serbian ammunition makers of this in 2025. No evidence has been made public. Russia's ambassador calls the claim \"an absolute lie,\" and Serbian prosecutors, who only got into the ruined plant on Dec 17, are still weighing a safety failure against sabotage. So Serbia is doing something awkward for a country that sits between two camps. It is bringing in outsiders, with a European team of prosecutors and experts due today and offers of help from the FBI and Britain.",
-   "ask": "How much proof should a government show the public before it blames another country for an attack?",
+   "head": "A former TV comic becomes the Philippines' vice president",
+   "hook": "Philippine lawmakers on Dec 23 confirmed Sen. Vicente \"Tito\" Sotto III as vice president, replacing Sara Duterte, who was removed by an impeachment court on Dec 17.",
+   "deep": "Sotto, 78, was a TV comedy host and actor before he entered politics as Quezon City's vice mayor in 1988. He went on to become the longest-serving senator in Philippine history, and he sang the national anthem in the chamber before his colleagues confirmed him. There's a twist: in 2022 he ran for vice president and lost to Duterte, the very person he now replaces. Fifteen senators sitting as an impeachment court found Duterte, 48, guilty of amassing unexplained wealth and falsely declaring her assets, and she is now permanently barred from public office. That makes her the highest-ranking Philippine official ever to lose a post through impeachment. She denies wrongdoing and says the office was stolen from her, but she asked her supporters not to protest. The verdict also upends her plans to run for president in 2028. Her father, former President Rodrigo Duterte, is on trial at the International Criminal Court in The Hague over his drug crackdown.",
+   "ask": "Should someone who lost an election ever be appointed to the job they lost?",
    "src": [
     [
-     "Radio Free Europe/Radio Liberty",
-     "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
-    ],
-    [
-     "Euromaidan Press, Dec 20",
-     "https://euromaidanpress.com/2026/12/20/serbia-asks-foreign-investigators-for-help-as-us-intelligence-points-to-russias-military-spies-over-the-tnt-plant-blasts/"
+     "AP via ABC News, Dec 23",
+     "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263"
     ]
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-24"
   },
   {
    "cat": "Energy",
@@ -138,17 +134,17 @@
   {
    "cat": "Science",
    "g": "sci",
-   "head": "The \"dire wolves\" may be mostly wolf, with a bit of dog",
-   "hook": "A New York Times investigation, described by TechCrunch on Dec 18, says two of Colossal's three famous pups carry no edits from ancient dire wolf DNA.",
-   "deep": "In 2025 Colossal Biosciences, now valued at $10 billion, said it had brought back an extinct species by editing gray wolves using DNA from fossils. According to the Times, the company's own patents tell another story: two of the three wolves have only five edits, all taken from dog genetics. The third does have dire wolf-inspired edits, but was born with skin sores, and a sister the company never discussed publicly died 10 days after birth. Colossal says it hasn't misled anyone and that the patents don't list every edit. A former executive who co-invented them says they do, and the company sued him last month for allegedly stealing trade secrets. Meanwhile it has unveiled two more pups, and owns part of a venture that wants to engineer military and police dogs.",
-   "ask": "If it looks like a dire wolf and howls like one, does it matter what's in its DNA?",
+   "head": "An orphaned elephant calf is taken back in by her aunts",
+   "hook": "Colorado State University researchers describe returning a 4-month-old orphaned calf to her family in Kenya's Samburu National Reserve, where an aunt who had lost her own baby began nursing her.",
+   "deep": "The calf wandered alone into a tourist camp, where staff tied her to a tree and called the researchers. Her mother, Sylvia, a matriarch who carried an old gunshot wound in her jaw, had been missing for two weeks and was later found dead, believed of natural causes. Before the reunion the team gave the calf water and a mud bath. When her aunt Adelaide called, the calf answered, and the family surrounded her, rumbling and trumpeting in what scientist George Wittemyer called a greeting ceremony. Another aunt, Markle, had lost her own calf earlier that year and began nursing the orphan. The next day the calf lay still in a riverbed after the herd moved to higher ground, and the researchers feared she had died. About an hour later she woke and called out. The family came back, and Adelaide led them into the river to help her up the bank. \"Elephants are one of the most sentient and, therefore, relatable animals we share this planet with,\" Wittemyer said.",
+   "ask": "When a family loses a parent, who in your experience steps up first, and why them?",
    "src": [
     [
-     "TechCrunch, Dec 18",
-     "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+     "Colorado State University via ScienceDaily, Dec 23",
+     "https://www.sciencedaily.com/releases/2026/12/261212075410.htm"
     ]
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-24"
   },
   {
    "cat": "Climate",
