@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "label": "Fri, Dec 25",
+ "date": "2026-12-26",
+ "label": "Sat, Dec 26",
  "items": [
   {
    "cat": "Money",
@@ -77,40 +77,44 @@
   {
    "cat": "New York",
    "g": "city",
-   "head": "Amtrak's new trains may be too heavy for 1907 NJ bridges",
-   "hook": "A federal audit found the $8 billion Airo trains exceed the capacity of some old bridges, including two Sawtooth bridges in Harrison, N.J., on the route into New York.",
-   "deep": "The trains are heavier because more than half are dual-powered, diesel and electric, and all outweigh today's equipment. The bridges they must cross were built for a different century: the Sawtooth spans in Harrison date to 1907, and the audit says Amtrak has no repair timeline for them and can't guarantee they'll be ready for the Northeast Corridor launch in late 2027. Two bridges at Tivoli Bay and one in Barrytown, in the Hudson Valley, need more inspections but can handle the trains. Amtrak says it will finish the needed fixes by fall. It is a reminder that the region's commute still rests on structures older than the subway's first decade.",
-   "ask": "What's the oldest piece of infrastructure you rely on every day without thinking about it?",
+   "head": "A Christmas Eve storm floods streets and grounds flights",
+   "hook": "Two to more than six inches of rain and gusts of up to 62 mph hit the region on Dec 24. Ground stops hit JFK, LaGuardia and Newark, and another nor'easter may arrive Monday.",
+   "deep": "The day before, travelers raced the weather: departures from LaGuardia left just before the storm arrived Wednesday night, and drivers crowded the Vince Lombardi service area on the Turnpike trying to get home ahead of the wind. On Thursday, hundreds of flights were canceled at the three big airports. In Lodi, NJ, the Saddle River flooded Main Street and two employees had to be rescued. Streets flooded in Queens and in Babylon on Long Island. NYC Parks got 487 calls about damaged or fallen trees. In Williamsburg, a falling tree struck a woman on the head; police said she was in stable condition. Early on Christmas morning almost 42,000 customers were still without power, most in Connecticut. Forecasters say a nor'easter could bring 1 to 2 more inches of rain and strong winds early Monday.",
+   "ask": "What's the worst holiday trip you ever made because of weather, and was it worth it?",
    "src": [
     [
-     "Philadelphia Inquirer, Dec 21",
-     "https://www.inquirer.com/transportation/amtrak-airo-trains-too-heavy-for-philly-bridge-20261221.html"
+     "ABC7 New York, Dec 24-25",
+     "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/entry/20193248/"
+    ],
+    [
+     "Streetsblog NYC, Dec 24",
+     "https://nyc.streetsblog.org/2026/12/24/thursdays-headlines-on-the-eve-edition"
     ]
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "cat": "Sports",
    "g": "sport",
-   "head": "The Giants rally past the Browns and near a division title",
-   "hook": "Down 10-0 at halftime on Dec 20, the Giants scored 21 straight to beat Cleveland 21-13. At 8-5-1 they lead the NFC East by two games with three weeks left.",
-   "deep": "The Giants had lost 19 straight games when trailing by 10 or more at halftime. In the first half they ran for 20 yards; in the second they ran for 143, starting with a 14-play drive that converted two fourth downs. In two years they won seven games in all and finished last in the division both times. First-year coach John Harbaugh has already topped that, and his team is 7-2-1 in one-score games. The best story was in the secondary. Safety Tyler Nubin had been benched after Week 5 and played only on special teams. He went back in after an injury and recovered a fumble. His daughter was born in October, four days after his last start, and he says being a new dad kept him from getting bitter. Harbaugh's warning: \"It's not clinched.\" A division title would be the Giants' first since 2011.",
-   "ask": "Have you ever been benched, at work or anywhere else, and had to be ready the moment you were needed again?",
+   "head": "Wembanyama sinks the Knicks; LeBron finally faces Bronny",
+   "hook": "In a Finals rematch at the Garden on Christmas, Victor Wembanyama scored 41 as the Spurs beat the champion Knicks 93-91. Across the country, LeBron James and his son Bronny met as opponents for the first time.",
+   "deep": "Wembanyama scored 12 of San Antonio's last 14 points, including a four-point play that fouled Karl-Anthony Towns out, even though the Spurs shot under 34% and were missing De'Aaron Fox. The loss dropped the Knicks, who beat San Antonio in the 2026 Finals, below .500. The quieter moment came in Los Angeles. LeBron, now with the 76ers, was back in L.A. for the first time since signing with Philadelphia, playing a record 21st Christmas game. With under six minutes left, Bronny checked in for the Lakers. NBA history had never seen a father and son on the court as opponents. A couple of minutes later, a screen left Bronny guarding his dad. LeBron backed him down, spun, and missed the fadeaway. The 76ers won 126-104, and LeBron passed Oscar Robertson for the most Christmas assists.",
+   "ask": "Have you ever had to compete against a parent, or your own kid, and did you want to win or want them to?",
    "src": [
     [
-     "TSN (ESPN), Dec 20",
-     "https://www.tsn.ca/nfl/article/giants-rare-rally-puts-them-on-verge-of-nfc-east-title-n1-50842266/"
+     "NBA.com, Dec 25",
+     "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
     ],
     [
-     "Yahoo Sports, Dec 21",
-     "https://sports.yahoo.com/nfl/articles/don-t-back-down-giants-123842904.html"
+     "Sports Illustrated, Dec 25",
+     "https://www.si.com/nba/winners-losers-from-the-nba-2026-christmas-day-slate"
     ],
     [
-     "Touchdown Wire, Dec 21",
-     "https://sports.yahoo.com/nfl/articles/rarity-giants-jets-win-same-210517908.html"
+     "CBS Sports, Dec 25",
+     "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
     ]
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-26"
   },
   {
    "cat": "Tech",
@@ -149,32 +153,36 @@
   {
    "cat": "Climate",
    "g": "sci",
-   "head": "AI data centers head for a Texas county already in drought",
-   "hook": "Four planned campuses in Caldwell County, southeast of Austin, could need about 25 million gallons of water a day for their power, roughly three times the county's projected 2030 demand.",
-   "deep": "The surprise is where the water goes. The data centers' own cooling is the small part: about 135,600 gallons a day combined, and one campus says its closed loop needs a single 2.4-million-gallon fill that circulates for years. The big number comes from the power plants that would feed them. Residents aren't convinced the savings are real. Claudia Hollern, who lives under five miles from a proposed site and watches her creeks run dry in bad spells, says it is \"just shifting the narrative.\" Ken Spencer drives the back roads every week with a \"No Data Center\" decal on his Jeep. And the county judge says, \"Our hands are tied\": Texas counties have little power to regulate them. Statewide, data centers could go from 1% of water demand to as much as 9% by 2040.",
-   "ask": "Should a town get a say over a data center the way it does over a factory or a dump?",
+   "head": "A rare-earth mine could cut off Sweden's reindeer path",
+   "hook": "A state-owned mine near Kiruna would yield rare earths from iron ore, and Sámi herders say it would block their last migration corridor. Scientists add that the reindeer help slow Arctic warming.",
+   "deep": "The usable corridor where the Gabna Sámi move their herds is about 170 feet wide, and LKAB's planned Per Geijer mine would sit across it. The county board found mining and herding could not coexist there and that the loss \"cannot be fully compensated,\" yet still recommended approval. Then the military objected and the recommendation was reversed. Under the EU's new critical-minerals law, permits are meant to take 27 months rather than a decade. The surprise is the climate math. On one mountain where reindeer don't graze, the treeline rose 148 feet between 1959 and 2000. On a nearby mountain where they do, it didn't move. Experiments at 28 Arctic sites found grazing affects plants about as much as warming does. \"We only count half the truth,\" says Stockholm University's Gunhild Rosqvist. The mine's ore is mostly iron, with about 600 times less rare-earth oxide. LKAB's public-affairs head admits the rare-earth angle drew far more attention.",
+   "ask": "When a green project threatens an old way of life, who should get the final say?",
    "src": [
     [
-     "Inside Climate News / Texas Tribune, Dec 21",
-     "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/"
+     "Inside Climate News, Dec 25",
+     "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/"
     ]
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "cat": "Film",
    "g": "cult",
-   "head": "Broadway's \"Titanique\" cast reunites to film it for cinemas",
-   "hook": "The original cast, including Jim Parsons, Deborah Cox and Melissa Barrera, will film the Celine Dion parody in London in January for a theatrical release in fall 2027.",
-   "deep": "The show's path is the fun part. \"Titanique\" began in 2017 as a one-night concert in Los Angeles, moved to the Green Room 42 cabaret in Manhattan, then ran three years Off-Broadway at the Daryl Roth before reaching Broadway, where it earned four Tony nominations including Best Musical and closed at the St. James in September. Its premise: Celine Dion hijacks a tour of the Titanic Museum and retells the movie through her hits. Filmed stage shows have become real business; Playbill notes the \"Hadestown\" capture became the top-grossing one, with over $20 million domestically. For many people far from Times Square, a cinema seat may be the only way they ever see a Broadway cast.",
-   "ask": "Would you pay movie prices to watch a filmed Broadway show, or does it lose the magic?",
+   "head": "Movie tickets top $10 billion for the first time since Covid",
+   "hook": "US and Canadian box office passed $10 billion on Dec 22, after \"Avengers: Doomsday\" and \"Dune: Part Three\" opened the same weekend and took in about $443 million between them.",
+   "deep": "The pairing, nicknamed \"Dunesday\" after 2023's Barbenheimer, helped make it a record weekend of about $465 million for all films. \"Doomsday\" reached $456 million in five days. Analyst Paul Dergarabedian, quoted by Variety, said $10 billion once looked out of reach, and pointed to two record weekends, a record summer and a record year for horror. The year still trails 2018's $11.9 billion, and Christmas releases like \"Jumanji: Open World\" are chasing the 2015 holiday record of $296.7 million. One small film shows how much a theater crowd still counts. A24's \"The Debut\" opened on five screens and averaged $107,773 per screen, the year's best. It went wide on Christmas Day.",
+   "ask": "What was the last movie that made you feel you had to see it in a theater with a crowd?",
    "src": [
     [
-     "Playbill, Dec 21",
-     "https://playbill.com/article/broadway-cast-of-titanique-will-reunite-in-london-to-film-stage-production-for-theatrical-release"
+     "The American Bazaar, Dec 24",
+     "https://americanbazaaronline.com/2026/12/24/hollywood-box-office-crosses-10-billion-dunesday-495362/"
+    ],
+    [
+     "Boxoffice Pro, Dec 13",
+     "https://www.boxofficepro.com/weekend-box-office-zero-a-d-the-birth-of-christ-edges-out-hunger-games-for-top-spot/"
     ]
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-26"
   },
   {
    "cat": "Stage",
