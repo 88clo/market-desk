@@ -93,3 +93,4 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
   .an-port { grid-template-columns: minmax(0, 1fr) auto; } .an-port span:nth-child(2) { display: none; }
   .an-mp > div:not(.gone) { grid-template-columns: minmax(0, 1fr) 3em 3.4em 5.6em; } .an-mp .bar { display: none; }
 }
+#actnow .an-find { width: 100%; max-width: 360px; margin: 6px 0 8px; padding: 8px 10px; font: inherit; font-size: 14px; border: 1px solid var(--an-line); border-radius: 6px; }

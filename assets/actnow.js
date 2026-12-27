@@ -84,6 +84,12 @@
     return head + '<div class="an-tw"><table class="an-t an-s"><thead><tr><th data-k="n">Fund</th><th data-k="m1">1 mo</th><th data-k="m3">3 mo</th><th data-k="ytd">2026</th><th data-k="off">Off high</th><th data-k="up">200-day</th></tr></thead><tbody>' +
       list.map(function (x) { var e = x[1]; return '<tr><td><b>' + esc(x[0]) + '</b> <small>' + esc(e.n) + '</small></td><td class="' + cls(e.m1) + '">' + pc(e.m1) + '</td><td class="' + cls(e.m3) + '">' + pc(e.m3) + '</td><td class="' + cls(e.ytd) + '">' + pc(e.ytd) + '</td><td>' + pc(e.off) + '</td><td class="' + (e.v200 > 0 ? 'up' : 'dn') + '">' + (e.v200 > 0 ? 'Above' : 'Below') + '</td></tr>'; }).join('') + '</tbody></table></div>';
   }
+  function allStocks(L, N) {
+    var nm = {}; (N || []).forEach(function (r) { nm[r[0]] = r; });
+    var list = Object.keys(L.stocks).map(function (k) { return [k, L.stocks[k]]; }).sort(function (a, b) { return b[1].ytd - a[1].ytd; });
+    return '<details class="an-more an-all"><summary>Every S&amp;P 500 stock, live prices (' + list.length + ')</summary><input type="search" class="an-find" placeholder="Find a ticker, name or sector" aria-label="Find a stock"><div class="an-tw"><table class="an-t an-s"><thead><tr><th>Stock</th><th>1 mo</th><th>3 mo</th><th>2026</th><th>Off high</th><th>200-day</th></tr></thead><tbody>' +
+      list.map(function (x) { var e = x[1], r = nm[x[0]] || []; return '<tr data-q="' + esc((x[0] + ' ' + (r[1] || '') + ' ' + (r[2] || '')).toLowerCase()) + '"><td><b>' + esc(x[0]) + '</b> <small>' + esc(r[1] || '') + '</small></td><td class="' + cls(e.m1) + '">' + pc(e.m1) + '</td><td class="' + cls(e.m3) + '">' + pc(e.m3) + '</td><td class="' + cls(e.ytd) + '">' + pc(e.ytd) + '</td><td>' + pc(e.off) + '</td><td class="' + (e.v200 > 0 ? 'up' : 'dn') + '">' + (e.v200 > 0 ? 'Above' : 'Below') + '</td></tr>'; }).join('') + '</tbody></table></div></details>';
+  }
   function scen(V) {
     return '<h3>What would change the plan</h3><div class="an-scn">' + V.scenarios.map(function (s) { return '<div><span class="k">' + esc(s.odds) + '</span><b>If ' + esc(s.if.charAt(0).toLowerCase() + s.if.slice(1)) + '</b><p>' + esc(s.then) + '</p></div>'; }).join('') + '</div><p class="an-watch"><b>Watch next:</b> ' + V.watch.map(esc).join(' · ') + '</p>';
   }
@@ -103,15 +109,17 @@
       '<div class="an-q"><b>Is Japan (EWJ) still the top idea?</b><p>' + esc(V.ewj) + '</p></div>';
   }
 
-  function render(L, V, C) {
+  function render(L, V, C, N) {
     var head = '<div class="an-hd"><div><span class="k">Act now · updated ' + fd(V.date) + '</span><h2>' + esc(V.headline) + '</h2></div><span class="asof">Prices as of ' + fd(L.date) + ' close · refresh automatically</span></div>';
     var body = '';
-    if (VIEW === 'spx') body = gauges(L) + stage(V, L) + act(V, L) + score(L, C) + winners(V, L);
+    if (VIEW === 'spx') body = gauges(L) + stage(V, L) + act(V, L) + score(L, C) + winners(V, L) + allStocks(L, N);
     else if (VIEW === 'downturn') body = gauges(L) + stage(V, L) + scen(V) + act(V, L) + score(L, C);
     else body = model(L, C) + act(V, L) + thesis(V) + score(L, C) + '<h3>Every fund we follow (live)</h3><p class="an-sub">Tap a column to sort.</p>' + screen(L, false);
     root.innerHTML = head + body + '<button type="button" id="anFull" class="an-full" aria-expanded="false"><b>Open the full dashboard</b><span>' + esc(root.getAttribute('data-full') || '') + '</span></button>';
     document.getElementById('anFull').addEventListener('click', function () { setFull(!full); if (full) document.getElementById('anFull').scrollIntoView({ behavior: 'smooth' }); });
     setFull(full);
+    var f = root.querySelector('.an-find');
+    if (f) f.addEventListener('input', function () { var q = f.value.trim().toLowerCase(); root.querySelectorAll('.an-all tbody tr').forEach(function (r) { r.style.display = !q || r.getAttribute('data-q').indexOf(q) >= 0 ? '' : 'none'; }); });
     root.querySelectorAll('table.an-s').forEach(function (tb) {
       tb.querySelectorAll('th').forEach(function (th, i) {
         th.addEventListener('click', function () {
@@ -125,6 +133,6 @@
     });
   }
   document.body.classList.add('an-lean');
-  Promise.all([get('live.json'), get('views.json'), get('calls.json')]).then(function (x) { render(x[0], x[1], x[2]); })
+  Promise.all([get('live.json'), get('views.json'), get('calls.json'), VIEW === 'spx' ? get('spx_names.json').catch(function () { return []; }) : []]).then(function (x) { render(x[0], x[1], x[2], x[3]); })
     .catch(function () { root.innerHTML = '<p class="an-sub">Could not load the latest data. Open the full dashboard below.</p><button type="button" id="anFull" class="an-full"><b>Open the full dashboard</b></button>'; document.getElementById('anFull').addEventListener('click', function () { setFull(!full); }); setFull(true); });
 })();
