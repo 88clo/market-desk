@@ -35,6 +35,15 @@ ETF = {
  'HYG': 'High-yield bonds', 'LQD': 'Corporate bonds', 'DBMF': 'Managed futures', 'IBIT': 'Bitcoin',
 }
 EXTRA = ['^VIX', '^TNX', '^GSPC']
+GROUPS = [  # how the ETF page groups the universe, in order
+ ('US market & style', 'SPY RSP QQQ IWM MDY IVE IVW MTUM QUAL USMV'),
+ ('US sectors', 'XLK XLC XLY XLF XLI XLB XLE XLU XLRE XLV XLP'),
+ ('Industries & themes', 'SMH IGV CIBR BOTZ XBI IBB IHI ITA XAR PAVE GRID IFRA TOLZ IYT KRE ITB XME COPX URA NLR GDX MLPX VNQ SRVR'),
+ ('Countries', 'VEA VWO EWJ EWG EWU EWC EWT EWY INDA MCHI EWW EWZ'),
+ ('Real assets', 'GLD SLV CPER USO DBC IBIT'),
+ ('Bonds & diversifiers', 'SHY IEF TLT TIP MBB LQD HYG DBMF'),
+]
+GROUP_OF = {s: g for g, ss in GROUPS for s in ss.split()}
 
 
 def fetch(sym, rng='1y', tries=3):
@@ -81,7 +90,7 @@ def main():
     ok = {s: h for s, h in hist.items() if h and len(h) > 30}
     print('fetched', len(ok), 'of', len(syms))
     S = {s: stats(ok[s]) for s in stocks if s in ok}
-    E = {s: dict(stats(ok[s]), n=ETF[s]) for s in ETF if s in ok}
+    E = {s: dict(stats(ok[s]), n=ETF[s], g=GROUP_OF.get(s, 'Other')) for s in ETF if s in ok}
     spx = ok['^GSPC']; v = [x[1] for x in spx]
     hi = max(v); hi_d = spx[v.index(hi)][0]
     def rel(a, b, n):
@@ -131,10 +140,69 @@ def main():
             pr = grow(P['weights']); br = grow(P['bench'])
             legs = {s: round((ok[s][-1][1] / [x for x in ok[s] if x[0] <= P['date']][-1][1] - 1) * 100, 1) for s in P['weights'] if s in ok}
             port.append(dict(id=P['id'], name=P['name'], date=P['date'], ret=pr, bench=br, legs=legs))
+    history()
     out = {'asof': dt.datetime.now(NY).isoformat(timespec='minutes'), 'date': spx[-1][0], 'gauges': g,
            'etf': E, 'stocks': S, 'track': track, 'portfolios': port}
     json.dump(out, open(os.path.join(ROOT, 'data', 'live.json'), 'w'), separators=(',', ':'))
     print('wrote live.json', g['spx'], 'breadth', breadth, 'track', len(track))
+
+
+def history():
+    """data/history.json: every S&P 500 decline of 10%+ (closing basis) since 1950, the day-by-day
+    path of the big ones since 2000 and of the current one, and the drawdown from the record since 2000."""
+    url = 'https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=-631152000&period2=9999999999&interval=1d'
+    try:
+        r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60))['chart']['result'][0]
+    except Exception as e:
+        print('history fail', e, file=sys.stderr); return
+    P = [(dt.datetime.fromtimestamp(t, dt.timezone.utc).astimezone(NY).date().isoformat(), v)
+         for t, v in zip(r['timestamp'], r['indicators']['quote'][0]['close']) if v]
+    if r['meta'].get('regularMarketPrice'):
+        P[-1] = (P[-1][0], r['meta']['regularMarketPrice'])
+    eps, pk, pi, cur = [], P[0][1], 0, None
+    for i, (d, v) in enumerate(P):
+        if v >= pk:
+            if cur:
+                cur['rec'] = d; cur['rec_days'] = i - cur['ti']; eps.append(cur); cur = None
+            pk, pi = v, i
+            continue
+        dd = v / pk - 1
+        if dd <= -0.10:
+            if not cur:
+                cur = {'peak': P[pi][0], 'pi': pi, 'depth': dd, 'trough': d, 'ti': i}
+            if dd < cur['depth']:
+                cur.update(depth=dd, trough=d, ti=i)
+    if cur:
+        cur['rec'] = None; eps.append(cur)
+    out_eps, paths = [], []
+    for e in eps:
+        o = {'peak': e['peak'], 'trough': e['trough'], 'depth': round(e['depth'] * 100, 1), 'days': e['ti'] - e['pi'],
+             'rec': e['rec'], 'rec_days': e.get('rec_days')}
+        out_eps.append(o)
+        if e['peak'] >= '2000' and (e['depth'] <= -0.15 or e['rec'] is None):
+            base = P[e['pi']][1]; end = min(len(P), e['pi'] + 501)
+            paths.append({'peak': e['peak'], 'depth': o['depth'], 'now': e['rec'] is None,
+                          'dd': [round((P[j][1] / base - 1) * 100, 1) for j in range(e['pi'], end, 2)]})
+    # Base rate for "fell 10-20%, then won back half the fall": how often did a new, lower low follow?
+    reb = []
+    for e in eps:
+        lo, half = 0, None
+        for j in range(e['pi'], e['ti'] + 1 if e['rec'] is None else len(P)):
+            dd = P[j][1] / P[e['pi']][1] - 1
+            if e['rec'] and P[j][0] >= e['rec']: break
+            if dd < lo: lo = dd
+            if lo <= -0.10 and lo > -0.20 and dd >= lo / 2:
+                half = (P[j][0], round(lo * 100, 1)); break
+        if half and e['rec'] is not None:  # finished declines only
+            reb.append({'peak': e['peak'], 'first_low': half[1], 'final': round(e['depth'] * 100, 1), 'deeper': e['depth'] * 100 < half[1] - 0.05})
+    uw, mx = [], 0
+    for i, (d, v) in enumerate(P):
+        mx = max(mx, v)
+        if d >= '2000' and (i % 5 == 0 or i == len(P) - 1):
+            uw.append([d, round((v / mx - 1) * 100, 1)])
+    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'paths': paths, 'step': 2, 'underwater': uw},
+              open(os.path.join(ROOT, 'data', 'history.json'), 'w'), separators=(',', ':'))
+    print('history', len(out_eps), 'episodes,', len(paths), 'paths')
 
 
 if __name__ == '__main__':

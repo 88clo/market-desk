@@ -100,7 +100,7 @@
     var gone = Object.keys(prev).filter(function (s) { return !(s in P.weights); });
     return '<h3>Model portfolio · ' + fd(P.date) + '</h3><p class="an-sub">ETFs only. Each change is a dated call, scored below. Change from the previous model in grey.</p><div class="an-mp">' + syms.map(function (s) {
       var w = P.weights[s], o = prev[s] || 0, e = L.etf[s] || {}, d = w - o;
-      return '<div><span class="t"><b>' + esc(s) + '</b> <small>' + esc(e.n || '') + '</small></span><span class="bar"><i style="width:' + (w / max * 100) + '%"></i></span><span class="w">' + w + '%</span><span class="d ' + (d > 0 ? 'up' : d < 0 ? 'dn' : '') + '">' + (d ? (d > 0 ? '+' : '\u2212') + Math.abs(d) : 'same') + '</span><span class="' + cls(live.legs[s]) + '">' + pc(live.legs[s]) + ' since</span></div>';
+      return '<div><span class="t"><b>' + esc(s) + '</b> <small>' + esc(e.n || '') + '</small></span><span class="bar"><i style="width:' + (w / max * 100) + '%"></i></span><span class="w">' + w + '%</span><span class="d ' + (d > 0 ? 'up' : d < 0 ? 'dn' : '') + '">' + (d ? (d > 0 ? '+' : '\u2212') + Math.abs(d) : 'same') + '</span>' + (P.date >= L.date ? '<span>new</span>' : '<span class="' + cls(live.legs[s]) + '">' + pc(live.legs[s]) + ' since</span>') + '</div>';
     }).join('') + (gone.length ? '<div class="gone">Removed: ' + gone.map(function (s) { return '<b>' + esc(s) + '</b> (was ' + prev[s] + '%)'; }).join(', ') + '</div>' : '') + '</div>';
   }
   function thesis(V) {
@@ -109,15 +109,17 @@
       '<div class="an-q"><b>Is Japan (EWJ) still the top idea?</b><p>' + esc(V.ewj) + '</p></div>';
   }
 
-  function render(L, V, C, N) {
+  function sec(t, sub, id) { return '<h3>' + t + '</h3>' + (sub ? '<p class="an-sub">' + sub + '</p>' : '') + '<div id="' + id + '" class="md-box"></div>'; }
+  function render(L, V, C, N, H) {
     var head = '<div class="an-hd"><div><span class="k">Act now · updated ' + fd(V.date) + '</span><h2>' + esc(V.headline) + '</h2></div><span class="asof">Prices as of ' + fd(L.date) + ' close · refresh automatically</span></div>';
     var body = '';
-    if (VIEW === 'spx') body = gauges(L) + stage(V, L) + act(V, L) + score(L, C) + winners(V, L) + allStocks(L, N);
-    else if (VIEW === 'downturn') body = gauges(L) + stage(V, L) + scen(V) + act(V, L) + score(L, C);
-    else body = model(L, C) + act(V, L) + thesis(V) + score(L, C) + '<h3>Every fund we follow (live)</h3><p class="an-sub">Tap a column to sort.</p>' + screen(L, false);
+    if (VIEW === 'spx') body = gauges(L) + sec('The whole market', 'All 500 stocks, so you can see what the highlights below leave out. Pick a period.', 'mdMap') + stage(V, L) + act(V, L) + score(L, C) + winners(V, L) + allStocks(L, N);
+    else if (VIEW === 'downturn') body = gauges(L) + sec('Where this decline sits', 'Today and this decline\u2019s low against every S&amp;P 500 decline of 10% or more since 1950.', 'mdCycle') + stage(V, L) + sec('This decline next to the big ones', '', 'mdPaths') + sec('Where the damage is', 'A broad bear market drags every sector down together; compare how far apart these are.', 'mdDmg') + sec('26 years below the high', '', 'mdUnder') + '<div id="mdEps"></div>' + scen(V) + act(V, L) + score(L, C);
+    else body = model(L, C) + sec('The whole fund universe', 'Every fund we follow, grouped, so the model portfolio can be read against everything it leaves out.', 'mdEtf') + sec('Where money is rotating', 'Each fund\u2019s return relative to the S&amp;P 500: last 3 months across, last month up. Funds tend to move round the chart clockwise as leadership changes: from Turning up to Leading to Fading to Lagging. Tap a group to hide it.', 'mdRot') + act(V, L) + thesis(V) + score(L, C) + '<h3>Every fund we follow (live)</h3><p class="an-sub">Tap a column to sort.</p>' + screen(L, false);
     root.innerHTML = head + body + '<button type="button" id="anFull" class="an-full" aria-expanded="false"><b>Open the full dashboard</b><span>' + esc(root.getAttribute('data-full') || '') + '</span></button>';
     document.getElementById('anFull').addEventListener('click', function () { setFull(!full); if (full) document.getElementById('anFull').scrollIntoView({ behavior: 'smooth' }); });
     setFull(full);
+    if (window.MD) window.MD.mount(root, L, V, C, N, H);
     var f = root.querySelector('.an-find');
     if (f) f.addEventListener('input', function () { var q = f.value.trim().toLowerCase(); root.querySelectorAll('.an-all tbody tr').forEach(function (r) { r.style.display = !q || r.getAttribute('data-q').indexOf(q) >= 0 ? '' : 'none'; }); });
     root.querySelectorAll('table.an-s').forEach(function (tb) {
@@ -133,6 +135,6 @@
     });
   }
   document.body.classList.add('an-lean');
-  Promise.all([get('live.json'), get('views.json'), get('calls.json'), VIEW === 'spx' ? get('spx_names.json').catch(function () { return []; }) : []]).then(function (x) { render(x[0], x[1], x[2], x[3]); })
+  Promise.all([get('live.json'), get('views.json'), get('calls.json'), get('spx_names.json').catch(function () { return null; }), VIEW === 'downturn' ? get('history.json').catch(function () { return null; }) : null]).then(function (x) { render(x[0], x[1], x[2], x[3], x[4]); })
     .catch(function () { root.innerHTML = '<p class="an-sub">Could not load the latest data. Open the full dashboard below.</p><button type="button" id="anFull" class="an-full"><b>Open the full dashboard</b></button>'; document.getElementById('anFull').addEventListener('click', function () { setFull(!full); }); setFull(true); });
 })();

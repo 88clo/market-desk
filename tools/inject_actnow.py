@@ -12,7 +12,7 @@ for view, full in PAGES.items():
     p = os.path.join(ROOT, view, 'index.html'); s = open(p).read()
     s = re.sub(re.escape(START) + '.*?' + re.escape(END), '', s, flags=re.S)
     block = (START + '<link rel="stylesheet" href="../assets/actnow.css"><section id="actnow" data-view="%s" data-full="%s" aria-label="Act now"></section>'
-             '<script src="../assets/actnow.js" defer></script>' + END) % (view, full)
+             '<script src="../assets/market.js" defer></script><script src="../assets/actnow.js" defer></script>' + END) % (view, full)
     i = s.index('class="mdnav"'); j = s.index('</script>', i) + len('</script>')  # after the nav bar and its script
     s = s[:j] + block + s[j:]
     open(p, 'w').write(s); print('ok', view)
