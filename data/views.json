@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-27",
+ "prices": "2026-12-24",
+ "headline": "A bear market in AI hardware, not in stocks",
+ "stage": {
+  "verdict": "Correction, now recovering",
+  "why": "The S&P 500 fell 11.8% from its Oct 6 record to its Dec 15 low, a correction but not a bear market (20%). The average stock never fell that far: equal-weight and value funds are within 3% of their highs. The damage is concentrated in AI hardware, where chips are still about a third below their peak.",
+  "rule": "Treat it as a rotation, not a crash: stay invested, keep the core broad, and don't chase AI hardware back up all at once."
+ },
+ "act": [
+  {
+   "do": "Make the core broad, not cap-weighted",
+   "etf": "RSP",
+   "why": "The average stock is leading the market and is less tied to a handful of AI names. Strategists' 2027 earnings growth leans on Nvidia and Micron for about half of it, which is a concentration risk in SPY."
+  },
+  {
+   "do": "Own the physical bottleneck, in stages",
+   "etf": "GRID",
+   "why": "Transformers, switchgear and power hookups now limit how fast AI data centers can open; about half of planned US builds have been delayed or canceled. Grid-equipment stocks fell with AI anyway, so the bottleneck is on sale."
+  },
+  {
+   "do": "Keep the leaders that are actually leading",
+   "etf": "XLV · MLPX",
+   "why": "Health care and pipelines are near their highs and above their trend. Pipelines carry the gas that new power plants for data centers burn."
+  },
+  {
+   "do": "Shorten bond duration",
+   "etf": "SHY",
+   "why": "The Fed raised rates on Dec 9 and signaled more. Longer bonds and mortgage bonds lost money as the 10-year reached 5%."
+  },
+  {
+   "do": "Shrink what stopped working",
+   "etf": "EWJ · EWZ",
+   "why": "Japan now falls with AI stocks and its central bank is tightening; Brazil is 30% below its high. Our notes said exit when the trend breaks, and it broke."
+  }
+ ],
+ "avoid": "Crypto (IBIT down about 40% in three months) and anything whose case rests on oil staying high: oil fell 7% in a week once war fears eased.",
+ "winners": {
+  "intro": "2026's biggest S&P 500 gainers (returns through Nov 4) mostly fit one of four patterns. Each shows up early, before the big move.",
+  "patterns": [
+   {
+    "name": "A physical shortage",
+    "ex": "Sandisk +337%, Micron +179%, Dell +199%, Seagate +103%, Bloom Energy +131%",
+    "signal": "Prices of an input (memory, storage, power) rising and analysts raising forecasts month after month.",
+    "caution": "Shortages end. Storage and memory stocks fell 37-70% from their June peaks once supply caught up and AI worries hit.",
+    "etf": "SMH (memory and chips), GRID (power)"
+   },
+   {
+    "name": "A shock that tightens supply",
+    "ex": "Marathon Petroleum +144%, Valero +128%, APA +87%",
+    "signal": "A war or outage that removes supply (here, the Hormuz closure) while demand holds.",
+    "caution": "They reverse fast when the shock eases: oil fell 7% in one week of December.",
+    "etf": "XLE, MLPX"
+   },
+   {
+    "name": "A beaten-down stock with a catalyst",
+    "ex": "Moderna +776% (down 29% in 2025), Centene +85% (down 32%)",
+    "signal": "A stock priced for failure with a near, binary event: a trial result, an approval, a margin recovery.",
+    "caution": "Most such bets fail; they only work as small positions in a basket.",
+    "etf": "XBI (small biotech)"
+   },
+   {
+    "name": "A fear that reversed",
+    "ex": "CrowdStrike +106%, Palo Alto +89%",
+    "signal": "A sector sold off on a story ('AI will replace security software') that the next earnings disprove.",
+    "caution": "Needs the earnings to actually disprove the fear.",
+    "etf": "CIBR (cybersecurity, up about 67% this year)"
+   }
+  ],
+  "how": "Look for these each month in the ETF table: themes still well below their high but turning up (the 1-month move positive), and with a concrete shortage, shock or catalyst behind them. Buy in thirds over a few weeks, and set the exit before entering."
+ },
+ "thesis": {
+  "q": "As AI makes software cheap to build, will real assets that AI depends on become the scarce, valuable thing?",
+  "verdict": "Partly right, but pick the expression carefully.",
+  "for": [
+   "2026's biggest winners were physical bottlenecks: memory, storage, power and diesel.",
+   "Power gear is the binding constraint for 2027: hyperscalers plan roughly $1.1-1.2 trillion of capex, and grid hookups can take years.",
+   "Pipelines (MLPX) have quietly done well, up about 25% this year with income."
+  ],
+  "against": [
+   "The market trades these as AI bets, not as scarce assets: grid, nuclear, uranium and copper funds fell 19-50% from their highs in the AI selloff.",
+   "Shortage profits are cyclical; memory showed how fast they reverse.",
+   "Software has not collapsed: the software fund is flat on the year, and cybersecurity (CIBR, up about 67%) was the best stock fund in our list this year."
+  ],
+  "how": "Industrials (XLI) is a weak way to own this: most of it is airlines, rails, defense and machinery, and it has only matched the market. Better: grid equipment (GRID) bought in stages, and pipelines (MLPX). The risk to all of them is the same one: AI capex growth slowing from about 90% this year to about 30% in 2027."
+ },
+ "ewj": "No. Japan was the top idea in November and has gained about 8% since, but it now falls with AI stocks (SoftBank and chip-equipment makers are big in the index), it is below its 200-day average, and the Bank of Japan has raised rates to 1.25%, its highest since 1995. We cut it to 7%.",
+ "scenarios": [
+  {
+   "if": "The S&P 500 makes a new high and equal-weight keeps leading",
+   "then": "Broadening bull market. Keep RSP as the core; add the second third of GRID and SMH.",
+   "odds": "most likely"
+  },
+  {
+   "if": "AI capex guidance is cut in January earnings",
+   "then": "AI hardware and power names fall again. Stop adding GRID and SMH; lean on XLV, MLPX and short bonds.",
+   "odds": "the main risk"
+  },
+  {
+   "if": "The S&P 500 breaks below its Dec 15 low (6,893)",
+   "then": "Correction turning into a bear market. Move 10% from stocks to SHY; keep DBMF.",
+   "odds": "less likely now"
+  }
+ ],
+ "watch": [
+  "Big Tech capex guidance in late-January earnings",
+  "The Fed's late-January meeting: another hike?",
+  "10-year yield above 5.2%",
+  "Whether equal-weight keeps beating the S&P 500"
+ ]
+}

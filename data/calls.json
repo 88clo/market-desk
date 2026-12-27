@@ -1,0 +1,264 @@
+{
+ "note": "Every call we make, dated. Never edit or delete a past call: add a new one (side 'exit' or a changed weight) and write why in reviews.",
+ "calls": [
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "KBE",
+   "side": "add",
+   "what": "Banks",
+   "why": "Strong cash flow, forecasts rising"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "IGV",
+   "side": "add",
+   "what": "Software",
+   "why": "Strong cash flow, forecasts rising, price down"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "SMH",
+   "side": "add",
+   "what": "AI chips (in stages)",
+   "why": "Fast earnings growth, but still sliding"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "MAGS",
+   "side": "cut",
+   "what": "Magnificent Seven",
+   "why": "Pricey for their growth"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "ITB",
+   "side": "cut",
+   "what": "Homebuilders (trim)",
+   "why": "Forecasts being cut"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "IBIT",
+   "side": "cut",
+   "what": "Crypto",
+   "why": "Pricey, momentum weakening"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "AIG",
+   "side": "add",
+   "what": "AIG",
+   "why": "9x earnings, forecasts rising"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "COF",
+   "side": "add",
+   "what": "Capital One",
+   "why": "9x earnings, forecasts rising"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "GDDY",
+   "side": "add",
+   "what": "GoDaddy",
+   "why": "10x earnings, forecasts rising"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "CI",
+   "side": "add",
+   "what": "Cigna",
+   "why": "9x earnings, forecasts rising"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "NXPI",
+   "side": "add",
+   "what": "NXP",
+   "why": "High outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "DVA",
+   "side": "add",
+   "what": "DaVita",
+   "why": "High outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "MOS",
+   "side": "cut",
+   "what": "Mosaic",
+   "why": "Low outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "ROL",
+   "side": "cut",
+   "what": "Rollins",
+   "why": "Low outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "COIN",
+   "side": "cut",
+   "what": "Coinbase",
+   "why": "Low outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "NVR",
+   "side": "cut",
+   "what": "NVR",
+   "why": "Low outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "NKE",
+   "side": "cut",
+   "what": "Nike",
+   "why": "Low outlook score"
+  },
+  {
+   "date": "2026-11-04",
+   "src": "S&P dashboard",
+   "sym": "QCOM",
+   "side": "cut",
+   "what": "Qualcomm",
+   "why": "Low outlook score"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "RSP",
+   "side": "add",
+   "what": "Equal-weight S&P 500",
+   "why": "The average stock is leading; less AI concentration than SPY"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "GRID",
+   "side": "add",
+   "what": "Power grid equipment (in stages)",
+   "why": "Transformers and switchgear are the bottleneck for AI data centers; fund is 19% off its high"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "SMH",
+   "side": "add",
+   "what": "Chips (small, in stages)",
+   "why": "Nvidia and Micron are expected to supply about half of 2027 earnings growth; fund is 33% off its high"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "SHY",
+   "side": "add",
+   "what": "Short Treasuries",
+   "why": "Fed is hiking; short bonds lose less than mortgages when rates rise"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "EWZ",
+   "side": "cut",
+   "what": "Brazil (exit)",
+   "why": "Below its 200-day average, 30% off its high; thesis not working"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "EWJ",
+   "side": "cut",
+   "what": "Japan (20% to 7%)",
+   "why": "Fell with the AI selloff; Bank of Japan at its highest rate since 1995"
+  },
+  {
+   "date": "2026-12-24",
+   "src": "ETF outlook",
+   "sym": "MBB",
+   "side": "cut",
+   "what": "Mortgage bonds (20% to 10%)",
+   "why": "Lost money as 10-year yields reached 5%"
+  }
+ ],
+ "portfolios": [
+  {
+   "id": "model-2026-11-21",
+   "name": "ETF model portfolio",
+   "date": "2026-11-21",
+   "weights": {
+    "EWJ": 20,
+    "XLV": 16,
+    "MLPX": 15,
+    "EWZ": 9,
+    "MBB": 20,
+    "SHY": 5,
+    "DBMF": 15
+   },
+   "bench": {
+    "SPY": 60,
+    "IEF": 40
+   }
+  },
+  {
+   "id": "model-2026-12-24",
+   "name": "ETF model portfolio (Dec 24 update)",
+   "date": "2026-12-24",
+   "weights": {
+    "RSP": 20,
+    "XLV": 12,
+    "MLPX": 10,
+    "GRID": 8,
+    "EWJ": 7,
+    "SMH": 5,
+    "SHY": 13,
+    "MBB": 10,
+    "DBMF": 15
+   },
+   "bench": {
+    "SPY": 60,
+    "IEF": 40
+   }
+  }
+ ],
+ "reviews": [
+  {
+   "date": "2026-12-27",
+   "period": "Nov 4 to Dec 24, 2026",
+   "score": "Cut calls beat the S&P 500 by about 11 points on average; add calls lagged it by about 6. The ETF model portfolio gained 4.0% since Nov 21, level with a 60/40 benchmark.",
+   "learned": [
+    "Avoiding losers worked better than picking cheap winners. Every 'cut' with fading momentum (crypto, Coinbase, homebuilders, NVR, Nike) fell hard.",
+    "Cheap stocks with a named political risk were traps. Capital One (card-rate cap) and Cigna (drug-price reform) were flagged in their own notes and still lost 13-17%. Rule from now on: if the note names a policy risk under the new Congress, don't add it.",
+    "Buying chips in stages limited the damage: SMH fell 11% after the call, and a staged buyer only had part of the position in.",
+    "Bonds did not protect the portfolio while the Fed was hiking: mortgage bonds and short Treasuries both lost a little as the 10-year reached 5%."
+   ],
+   "changed": [
+    "Japan (EWJ) cut from 20% to 7%: it now trades with the AI selloff, and the Bank of Japan is tightening.",
+    "Brazil (EWZ) exited: down 30% from its high and below its 200-day average.",
+    "Added equal-weight S&P 500 (RSP) as the core: the average stock, not the AI leaders, is driving the market.",
+    "Added power-grid equipment (GRID), bought in stages: the physical bottleneck behind AI is on sale after falling with AI stocks."
+   ]
+  }
+ ]
+}

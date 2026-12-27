@@ -66,6 +66,27 @@ Paywalled sites (NYT, WSJ, The Athletic) often can't be read: use the free outle
 can't be read, use another from the same row. Written for a New Yorker who wants things worth talking
 about with people, not just headlines.
 
+## 2b. The dashboards' "Act now" calls (`data/views.json`, `data/calls.json`)
+
+Prices and scores update by themselves (`tools/update_live.py`, run by GitHub Actions).
+You keep the views honest and the record growing:
+
+- **Mondays:** reread `data/views.json` against `data/live.json` and the week's news. Change the
+  headline, stage, actions, scenarios or watch list only when the evidence changed, and say so in
+  one plain sentence. Set `date` and `prices` to today and the last close.
+- **Whenever a view changes** (an ETF added, cut or exited, a weight changed): add a new dated
+  entry to `calls` in `data/calls.json` (`date`, `sym`, `side` add/cut, `what`, `why`), and if the
+  model portfolio changed, add a new entry to `portfolios` (new `id`, `date`, `weights` summing to 100,
+  same benchmark). **Never edit or delete a past call or portfolio**: the record is how we learn.
+- **First Monday of each month:** add an entry to `reviews` in `data/calls.json`: `date`, `score`
+  (one sentence with the numbers from `live.json`: add calls vs S&P, cut calls vs S&P, model vs
+  60/40), `learned` (2–4 lessons, each tied to specific calls, including sizing and changes of
+  mind), and `changed` (what we did differently because of them). Read the previous reviews first
+  and build on them: say when a lesson was confirmed or overturned, rather than starting fresh.
+- Keep it ETF-only for actions (the reader can't trade single stocks). Stock names may appear
+  as evidence. Present information and trade-offs, not confident advice.
+- After editing, run `python3 tools/update_live.py` and validate both JSON files.
+
 ## 3. Rules
 
 - Notes: stories from the past 1–3 days. Weekly log: the week it covers.
