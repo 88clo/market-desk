@@ -81,7 +81,7 @@ You keep the views honest and the record growing:
 - **Mondays, also:** refresh the forward-looking parts of `data/views.json`: `winners.candidates` (stage,
   conviction, setup, proves right/wrong), `winners.not_now`, `groups` (view, best, avoid per ETF group),
   `holdings` (why, risk, add/reduce signals), `sleeves` (stance, why, what would change it), `forward`
-  (latest FactSet Earnings Insight numbers) and `stage_lessons` if the stage table changed. Every number
+  (latest FactSet Earnings Insight numbers), `stage_lessons` if the stage table changed, and on the Downturn page `is_low` (evidence for and against the low, and what would settle it), `different` and `rebound_view` (history vs this time, with fundamental reasons). Signals to add or reduce must be fundamental (estimates, guidance, policy, spreads); price trend is only a risk check. Every number
   must come from a source you read or from `data/live.json` / `data/history.json`; add new sources to `sources`.
 - **Mondays, also:** for the 5 S&P 500 stocks with the biggest 1-month moves (up or down) in `data/live.json`,
   read one news source on why, and add a one-sentence note to `recent` in `data/drivers.json`

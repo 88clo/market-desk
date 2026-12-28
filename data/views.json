@@ -79,7 +79,7 @@
     "stage": "Early",
     "conv": "Medium",
     "setup": "Nvidia and Micron are expected to provide about half of the S&P's 2027 earnings growth, yet the chip fund is a third below its high. In past declines, the hardest-hit area led the first six months after the low every time (see the Downturn Ledger).",
-    "confirm": "Big Tech holds or raises 2027 capex in late January; SMH climbs back above its 200-day average.",
+    "confirm": "Big Tech holds or raises 2027 capex in late January, and memory prices keep rising.",
     "kill": "Capex cuts, or memory prices rolling over."
    },
    {
@@ -90,7 +90,7 @@
     "stage": "Early",
     "conv": "Medium",
     "setup": "Transformers, switchgear and grid hookups limit how fast data centers open; about half of planned US builds have been delayed or canceled. Grid stocks fell with AI anyway.",
-    "confirm": "GRID back above its 200-day; utilities keep raising capex plans.",
+    "confirm": "Utilities raise grid-spending plans and equipment makers report growing backlogs.",
     "kill": "AI capex growth slows faster than the expected drop from about 90% to about 30%."
    },
    {
@@ -100,9 +100,9 @@
     "pattern": "Beaten down + catalyst",
     "stage": "Early",
     "conv": "Watch",
-    "setup": "Down for the year while foreign investors stayed away; Standard Chartered is overweight for improving earnings and little AI exposure. It is above its 200-day and rose about 8% in three months.",
-    "confirm": "Keeps rising while Asian chip markets fall.",
-    "kill": "Falls back below its 200-day."
+    "setup": "Down for the year while foreign investors stayed away; Standard Chartered is overweight India for improving earnings and little AI exposure.",
+    "confirm": "Earnings estimates keep rising and foreign investors return.",
+    "kill": "Earnings downgrades, or a stronger dollar driving foreign investors out."
    },
    {
     "name": "Small biotech, as a basket",
@@ -119,7 +119,7 @@
   "not_now": [
    {
     "sym": "CIBR",
-    "text": "Cybersecurity was 2026's \"fear reversed\" winner (up about 67%). Demand still looks strong (83% of security chiefs in one survey expect bigger 2027 budgets), but the fund is at a record high and far above its trend, and Jefferies expects less room for higher valuations in 2027. A fine holding, no longer an early setup: add only on a pullback toward its 200-day."
+    "text": "Cybersecurity was 2026's \"fear reversed\" winner (up about 67%). Demand still looks strong (83% of security chiefs in one survey expect bigger 2027 budgets), but the fund is at a record high and far above its trend, and Jefferies expects less room for higher valuations in 2027. A fine holding, no longer an early setup: add only if the price falls back while budgets keep growing."
    },
    {
     "sym": "XLE",
@@ -127,14 +127,14 @@
    },
    {
     "sym": "URA",
-    "text": "Uranium and nuclear are down about half from their highs with no catalyst yet. Watch for a move back above the 200-day before treating it as a fear that reversed."
+    "text": "Uranium and nuclear are down about half from their highs. The long-term case (reactor restarts, power for data centers) is intact, but there is no near-term catalyst; watch for new utility contracts or reactor approvals."
    },
    {
     "sym": "KRE",
     "text": "Regional banks and homebuilders (ITB) are falling with rate hikes; wait for the Fed to stop."
    }
   ],
-  "how": "Each month: (1) look for a sector the market still doubts while analysts raise estimates; (2) confirm the fund has turned up (back above its 200-day); (3) buy in thirds; (4) write down the kill condition first. Historical 2026 examples of each pattern are below.",
+  "how": "Each month: (1) look for a group the market still doubts while analysts raise its earnings estimates; (2) check the reason for doubt is fading (a policy fear, a shortage easing, a bad quarter passing); (3) buy in thirds, using price trend only to confirm the market is starting to agree; (4) write down the fundamental kill condition first.",
   "patterns": [
    {
     "name": "A physical shortage",
@@ -259,7 +259,7 @@
    "etf": "SMH",
    "w": 5,
    "why": "A third below its high; history says the hardest-hit area leads the rebound, but capex guidance in late January decides it.",
-   "change": "Add the next third if capex holds and SMH regains its 200-day; stop adding if capex is cut."
+   "change": "Add the next third if late-January reports hold 2027 capex; stop adding if capex is cut."
   },
   {
    "sleeve": "Health care",
@@ -267,7 +267,7 @@
    "etf": "XLV",
    "w": 12,
    "why": "Earnings comeback, held up in the fall (it rose), and leads analysts' 2027 growth list with tech.",
-   "change": "Trim if it falls below its 200-day or drug-pricing laws advance."
+   "change": "Trim if drug-price controls advance or insurers cut guidance."
   },
   {
    "sleeve": "Real assets and infrastructure",
@@ -291,7 +291,7 @@
    "etf": "EWJ · VEA",
    "w": 7,
    "why": "Japan now trades with AI stocks and the Bank of Japan is tightening; Europe lacks earnings momentum.",
-   "change": "Add if VEA regains its 200-day with a weaker dollar."
+   "change": "Add if European and Japanese earnings estimates turn up and the dollar weakens."
   },
   {
    "sleeve": "Emerging markets",
@@ -299,7 +299,7 @@
    "etf": "INDA",
    "w": 0,
    "why": "Taiwan and Korea are AI-hardware markets down 36-42%; India is the exception, above trend.",
-   "change": "A small India position if it keeps leading."
+   "change": "A small India position if earnings estimates keep rising."
   },
   {
    "sleeve": "High-quality bonds",
@@ -323,7 +323,7 @@
    "etf": "GLD · DBC",
    "w": 0,
    "why": "Gold beat the S&P in every fall since 2007 (7 of 7), but it fell 10% in this one and is a third below its high.",
-   "change": "Reconsider gold once it is back above its 200-day."
+   "change": "Reconsider gold once the Fed stops hiking or real interest rates fall."
   },
   {
    "sleeve": "Diversifiers",
@@ -339,7 +339,7 @@
    "etf": "IBIT",
    "w": 0,
    "why": "Down about half from its high and still falling.",
-   "change": "Only after a sustained move back above its 200-day."
+   "change": "No earnings or cash flow to value; revisit only as a small diversifier."
   }
  ],
  "stage_lessons": [
@@ -351,66 +351,66 @@
  "holdings": {
   "RSP": {
    "role": "Core US stocks",
-   "why": "Owns all 500 equally, so it rides the broadening that analysts expect in 2027 rather than a handful of AI giants.",
-   "risk": "Lags badly if mega-cap tech leads again.",
-   "add": "Keeps beating SPY on a 3-month basis.",
-   "trim": "SPY beats it for three straight months."
+   "why": "Owns all 500 stocks equally instead of by size, so the AI giants do not dominate it. Analysts expect the other 493 companies to grow earnings faster than the Magnificent 7 in 2027 (17.3% vs 14.0%), the first time since 2022. Equal weight also fell only about 2% in this decline versus 12% for the S&P.",
+   "risk": "It holds more cyclical, mid-sized companies, so a recession would hurt it more; and it lags whenever a few mega-caps lead.",
+   "add": "Monthly FactSet updates keep showing 2027 estimates for the 493 rising faster than for the Magnificent 7.",
+   "trim": "Estimates for the 493 are cut while mega-cap estimates rise, or signs of recession appear (rising jobless claims, falling orders)."
   },
   "XLV": {
    "role": "Defensive growth",
-   "why": "Earnings are recovering, it rose during the fall, and analysts expect it to co-lead 2027 growth.",
-   "risk": "Drug-pricing legislation; insurers' medical costs.",
-   "add": "Dips toward its 200-day with estimates still rising.",
-   "trim": "Falls below its 200-day."
+   "why": "Health care earnings are recovering after two years of drug-pricing fears, and analysts expect the sector to co-lead 2027 earnings growth. Pricing deals with the government proved milder than feared, insurers are repricing plans, and demand does not depend on the economy. It rose 5% while the S&P fell 12%.",
+   "risk": "Binding drug-price controls from the new Congress, or insurers’ medical costs rising again.",
+   "add": "Fourth-quarter reports in late January beat and 2027 guidance holds, especially at the large insurers and drugmakers.",
+   "trim": "Price-control legislation advances, or insurers cut guidance on medical costs."
   },
   "MLPX": {
    "role": "Real-asset income",
-   "why": "Pipeline fees grow with gas volumes, including gas for power plants feeding data centers; up about 25% this year.",
-   "risk": "A sharp drop in energy volumes or a credit squeeze.",
-   "add": "Pullbacks of 5% or more while above trend.",
-   "trim": "Falls below its 200-day."
+   "why": "Pipelines are paid fees for the volume they carry, not the oil price, which is why the fund rose about 25% this year while oil fell. US gas demand keeps growing from LNG exports and power plants that feed data centers, and the fund yields well above Treasuries.",
+   "risk": "A recession that cuts volumes, or an oil glut that slows drilling and the gas produced alongside it.",
+   "add": "US natural gas output and LNG export volumes keep hitting records (monthly EIA data); companies raise payouts.",
+   "trim": "Volumes fall for two quarters, or companies cut payouts or growth projects."
   },
   "GRID": {
    "role": "AI bottleneck, staged",
-   "why": "Grid equipment limits how fast data centers open, and the fund is about 19% below its high.",
-   "risk": "Trades as an AI bet: falls if capex is cut.",
-   "add": "Next third once it regains its 200-day and capex holds.",
-   "trim": "Capex guidance cut in January."
+   "why": "Data centers cannot open without transformers, switchgear and grid hookups, and shortages have delayed or canceled about half of planned US builds. Grid equipment makers have multi-year order backlogs, yet the fund fell about 19% with AI stocks. We are buying it in thirds.",
+   "risk": "It trades as an AI bet: if Big Tech cuts spending, orders slow and the stock falls further.",
+   "add": "Big Tech holds 2027 capex plans in late January and utilities raise their own grid-spending plans; equipment makers report growing backlogs.",
+   "trim": "Capex guidance is cut or backlogs shrink for two quarters."
   },
   "EWJ": {
-   "role": "Shrinking position",
-   "why": "Kept small after a strong run; Japan is still cheap with improving shareholder returns.",
-   "risk": "Now moves with AI stocks; the Bank of Japan is raising rates.",
-   "add": "Back above its 200-day and decoupling from chips.",
-   "trim": "Exit if it makes a new 3-month low."
+   "role": "Small, shrinking position",
+   "why": "Japanese companies are returning more cash to shareholders under governance reforms and still trade at lower valuations than US stocks. We cut it from 20% to 7% because Japan now moves with AI stocks and the Bank of Japan is raising rates.",
+   "risk": "Faster Bank of Japan hikes and a stronger yen cut exporters’ profits; its chip-equipment makers tie it to the AI cycle.",
+   "add": "Japanese earnings estimates turn up and the Bank of Japan signals a pause.",
+   "trim": "Exporters cut guidance because of the yen, or buybacks slow."
   },
   "SMH": {
    "role": "Rebound candidate, staged",
-   "why": "Nvidia and Micron drive much of 2027 earnings growth, and the fund is a third off its high.",
-   "risk": "Capex cuts or a memory price slump.",
-   "add": "Capex holds in late January and it regains its 200-day.",
-   "trim": "Capex cut; stop at 5%."
+   "why": "Nvidia and Micron are expected to provide about half of the S&P’s 2027 earnings growth, yet the chip fund is a third below its high. Memory prices are rising on AI demand. A small, staged position because the spending debate is unresolved.",
+   "risk": "Big Tech cuts AI spending, new export rules, or memory prices roll over.",
+   "add": "Late-January reports hold or raise 2027 capex, and Micron and others keep reporting rising memory prices.",
+   "trim": "Capex cuts, inventory building at chipmakers, or wider export restrictions. Capped at 5% until the spending question is answered."
   },
   "SHY": {
    "role": "Dry powder",
-   "why": "Holds value while the Fed hikes and funds purchases if stocks fall further.",
-   "risk": "Little upside; lags in rebounds.",
-   "add": "If the S&P breaks below 6,893 (move 10% from stocks).",
-   "trim": "When the Fed stops, extend into longer bonds."
+   "why": "Two-year Treasuries pay about 4.9% with little price risk while the Fed is hiking, and give cash to buy stocks if the decline resumes.",
+   "risk": "Pays less than stocks in a rebound; yields fall when the Fed eventually cuts.",
+   "add": "Keep while the Fed is still hiking.",
+   "trim": "When the Fed signals its last hike, move part into longer bonds to lock in yields; or spend it on stocks if the S&P falls below 6,893."
   },
   "MBB": {
    "role": "Bond income",
-   "why": "Higher yield than Treasuries with government-backed credit; BlackRock is overweight agency MBS.",
-   "risk": "Falls if long rates keep rising.",
-   "add": "If the 10-year yield tops 5.2%.",
-   "trim": "If rates fall fast and prepayments rise."
+   "why": "Government-backed mortgage bonds pay more than Treasuries with almost no default risk, and BlackRock is overweight them for that extra income.",
+   "risk": "Long rates keep rising, or rate swings make homeowners’ refinancing unpredictable.",
+   "add": "Mortgage spreads over Treasuries widen further (more pay for the same risk).",
+   "trim": "Spreads shrink to historic lows, or rate volatility spikes."
   },
   "DBMF": {
    "role": "Diversifier",
-   "why": "Trend-following futures that can profit when stocks and bonds fall together, as in 2022.",
-   "risk": "Choppy, trendless markets.",
-   "add": "Hold at 15%.",
-   "trim": "Hold at 15%."
+   "why": "Managed futures follow trends across stocks, bonds, currencies and commodities, so they can profit when stocks and bonds fall together, as they did in 2022. With the Fed hiking, bonds are not a reliable hedge.",
+   "risk": "Choppy, trendless markets, when it loses slowly.",
+   "add": "Hold at 15% while stocks and bonds keep moving together.",
+   "trim": "If bonds become a dependable hedge again (falling stock-bond correlation once the Fed stops hiking)."
   }
  },
  "groups": {
@@ -589,5 +589,209 @@
    "Shiller S&P 500 data (datasets/s-and-p-500)",
    "https://github.com/datasets/s-and-p-500"
   ]
- ]
+ ],
+ "spx_groups": {
+  "Information Technology": {
+   "Chips & chip equipment": "AI data-center spending",
+   "Software & IT services": "subscriptions, and fear of AI replacing them",
+   "Hardware & networking": "device upgrades and data-center gear"
+  },
+  "Health Care": {
+   "Drugmakers & biotech": "patents, drug prices, trial results",
+   "Insurers, providers & distributors": "medical costs and government payment rates",
+   "Devices & lab tools": "hospital procedures and research budgets"
+  },
+  "Financials": {
+   "Banks & lenders": "interest rates and loan losses",
+   "Insurers & brokers": "premium pricing and catastrophe losses",
+   "Markets, payments & asset managers": "trading volumes, spending and asset prices"
+  },
+  "Industrials": {
+   "Aerospace & defense": "defense budgets and jet demand",
+   "Transport": "freight volumes and fuel costs",
+   "Business services": "corporate outsourcing and hiring",
+   "Machinery, electrical & building": "factory, grid and construction spending"
+  },
+  "Consumer Discretionary": {
+   "Retailers": "household spending on goods",
+   "Travel, dining & leisure": "spending on experiences",
+   "Autos, homebuilders & brands": "borrowing costs and big-ticket purchases"
+  },
+  "Communication Services": {
+   "Internet platforms": "advertising and AI spending",
+   "Telecom & cable": "subscriber growth and network costs",
+   "Media & entertainment": "streaming, ads and box office"
+  },
+  "Consumer Staples": {
+   "Grocers & big-box stores": "shopper traffic and value-seeking",
+   "Household & personal care": "pricing power and input costs",
+   "Food, drinks & tobacco": "volumes, pricing and weight-loss drugs"
+  },
+  "Utilities": {
+   "Power producers": "wholesale power prices and data-center deals",
+   "Regulated utilities": "allowed returns and rate cases"
+  },
+  "Energy": {
+   "Oil & gas producers": "oil and gas prices",
+   "Oilfield services": "drilling budgets",
+   "Pipelines & refiners": "volumes and refining margins"
+  },
+  "Materials": {
+   "Metals & mining": "metal prices and China demand",
+   "Packaging & building materials": "construction and shipping volumes",
+   "Chemicals & gases": "industrial output and farm demand"
+  },
+  "Real Estate": {
+   "Data centers & towers": "AI and wireless demand",
+   "Homes & storage": "rents and housing turnover",
+   "Shops, offices & other property": "interest rates and tenant demand"
+  }
+ },
+ "is_low": {
+  "answer": "Not proven yet. Dec 15 (6,893) is the lowest close so far, so the dashboard treats it as the low provisionally. A decline is only known to be over in hindsight: when the index makes a new record, or at least holds above the low through the next real test.",
+  "settle": [
+   [
+    "Over",
+    "A new record close above 7,819 (Oct 6). Then the fall is officially over."
+   ],
+   [
+    "Not over",
+    "A close below 6,893. Then the fall resumes, and the \"since the low\" column resets."
+   ],
+   [
+    "The next test",
+    "Late-January earnings, when Big Tech gives 2027 spending plans, and the Fed’s late-January meeting."
+   ]
+  ],
+  "for": [
+   [
+    "Half the fall is already won back",
+    "check:recovered",
+    "Of 20 past declines that fell 10–20% and then won back half, 12 never made a lower low."
+   ],
+   [
+    "The hardest-hit area led the bounce",
+    "",
+    "Chip stocks jumped about 11% in three days from the low. Past lows were led by whatever fell most."
+   ],
+   [
+    "The economy is not in recession",
+    "",
+    "The Fed’s Dec 9 statement said activity is expanding at a strong pace, and layoffs have stayed relatively low. Most bear markets came with a recession."
+   ],
+   [
+    "Fear has faded",
+    "check:vix",
+    "A VIX near 15 is calm; lows usually come with fear that then subsides."
+   ]
+  ],
+  "against": [
+   [
+    "The Fed is still raising rates",
+    "check:tnx",
+    "It hiked on Dec 9 and signaled at least two more hikes in 2027. The 10-year yield is back above 5%."
+   ],
+   [
+    "The bounce had mechanical help",
+    "",
+    "Strategists credit part of the 5.9% three-day jump to short covering, an options expiry and year-end rebalancing: buying that does not repeat."
+   ],
+   [
+    "Breadth has not fully healed",
+    "check:breadth",
+    "The share of stocks above their long-term average hit its lowest since spring 2025 at the low and has only partly recovered."
+   ],
+   [
+    "The cause is unresolved",
+    "",
+    "The selloff was about whether AI spending pays off. That will not be answered until companies report and guide in late January."
+   ]
+  ],
+  "src": "Fed statement (Dec 9); TheStreet Pro and InvestingCube on the Dec 16–18 rally."
+ },
+ "different": {
+  "intro": "Most past declines were recessions or credit crises, where almost everything tied to the economy fell. This one was a selloff in AI stocks plus rising interest rates, while the economy kept growing. That explains the unusual pattern in the \"This fall\" column.",
+  "cards": [
+   {
+    "h": "The fall was concentrated in tech",
+    "n": "Tech −25%, S&P −12%",
+    "t": "The decline was concentrated: Nvidia fell about 50% from Oct 6 to Dec 15 as investors questioned whether AI spending would pay off, its CEO briefly resigned, Democrats’ midterm sweep raised doubts about data-center plans, and the 10-year yield topped 5%. Microsoft fell 20%."
+   },
+   {
+    "h": "Consumer discretionary rose",
+    "n": "+2% vs −23% typical",
+    "t": "Its two biggest holdings, Amazon (−2%) and Tesla (−4%), barely fell, and money rotating out of AI went into everyday-spending names: McDonald’s +22%, Lowe’s +18%, Home Depot +15%. Consumers kept spending as layoffs stayed relatively low; in a recession this group usually falls hardest."
+   },
+   {
+    "h": "Energy fell with oil, not with stocks",
+    "n": "−11%",
+    "t": "Brent crude fell about 25% from its October peak as the war premium faded after the midterms and traders priced in a 2027 supply surplus. That is an oil story, separate from the AI selloff."
+   },
+   {
+    "h": "Gold failed as a hedge",
+    "n": "−10% vs +4% typical",
+    "t": "A Fed raising rates and a dollar near a 21-month high work against gold, which pays no interest. In past declines the Fed was usually cutting."
+   },
+   {
+    "h": "Defensives and long bonds did their job",
+    "n": "Staples +8%, health care +5%, long Treasuries +7%",
+    "t": "Long-term yields fell after the Dec 9 hike as investors bet higher short rates would slow the economy, which helped long bonds even with the Fed tightening."
+   }
+  ]
+ },
+ "rebound_view": {
+  "intro": "The \"since the low\" numbers are what actually happened from Dec 15 to Dec 24, seven trading days. They are not forecasts. Below, for the main areas: what usually happens in the first six months after a low, what has happened so far, and what we expect this time, with the reason.",
+  "rows": [
+   {
+    "a": "Tech and chips",
+    "sym": "XLK",
+    "hist": "+32%, beat the S&P 8 of 8",
+    "exp": "Lower than usual, still a leader if AI spending holds",
+    "why": "Past tech surges came after recessions, when the Fed was cutting and earnings had bottomed. Now the Fed is hiking with a 10-year yield above 5%, which caps what investors pay, and AI capex growth is expected to slow from about 90% to about 30%. But tech still carries the biggest 2027 earnings growth (Nvidia and Micron alone are about half of the S&P’s). The 10% so far is mostly the snapback in chips."
+   },
+   {
+    "a": "Energy",
+    "sym": "XLE",
+    "hist": "+19%, beat the S&P 2 of 8",
+    "exp": "Lower; the bounce is about oil, not earnings",
+    "why": "The 9% since the low tracks a 9% rebound in Brent from a four-month low after attacks on Saudi facilities and Gulf tankers. Analysts still expect energy to be the only sector with falling revenue and earnings in 2027, and oil forecasters expect a supply surplus."
+   },
+   {
+    "a": "Small caps",
+    "sym": "IWM",
+    "hist": "+25%, beat the S&P 6 of 8",
+    "exp": "Lower than usual",
+    "why": "Small companies rely on floating-rate borrowing, so they usually rebound when the Fed starts cutting. This Fed is raising rates and plans more."
+   },
+   {
+    "a": "Consumer discretionary",
+    "sym": "XLY",
+    "hist": "+25%, beat the S&P 5 of 8",
+    "exp": "Lower; it never fell, so there is little to recover",
+    "why": "The usual snapback follows a consumer slump. This time spending held up, and rising borrowing costs weigh on autos and housing."
+   },
+   {
+    "a": "Health care and staples",
+    "sym": "XLV",
+    "hist": "+13% and +12%, lagged the S&P 7–8 of 8",
+    "exp": "Likely to lag in a fast rebound, but better than usual over 2027",
+    "why": "Defensives always trail a sharp rebound. Health care differs this time because its earnings are recovering and analysts expect it to co-lead 2027 growth, which is why we hold it through the rebound rather than rotating out."
+   },
+   {
+    "a": "Long Treasuries",
+    "sym": "TLT",
+    "hist": "+3%, lagged every time",
+    "exp": "Lower",
+    "why": "More Fed hikes and heavy government borrowing keep long yields high. Short bonds pay about as much with far less risk."
+   },
+   {
+    "a": "Gold",
+    "sym": "GLD",
+    "hist": "+11%, lagged 7 of 8",
+    "exp": "Uncertain",
+    "why": "Rising real interest rates and a strong dollar hurt gold. Supportive only if the Fed signals it is done."
+   }
+  ]
+ },
+ "holdings_note": "Signals are based on fundamentals: earnings estimates, company guidance, policy and spreads. The live tags show price trend only as a risk check. If a fund falls below its long-term average while our fundamental case says it should be rising, that is a prompt to re-examine the case, not an automatic sell. Trend rules have a decent record as risk control, but they are not a reason to own anything."
 }

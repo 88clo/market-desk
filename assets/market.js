@@ -48,7 +48,7 @@ window.MD = (function () {
   /* ---------- sectors from the 500 stocks ---------- */
   function sectors(L, N) {
     var by = {};
-    (N || []).forEach(function (r) { var s = L.stocks[r[0]]; if (!s) return; (by[r[2]] = by[r[2]] || []).push([r[0], r[1], s, r[3] || 'Other']); });
+    (N || []).forEach(function (r) { var s = L.stocks[r[0]]; if (!s) return; (by[r[2]] = by[r[2]] || []).push([r[0], r[1], s, r[4] || r[3] || 'Other', r[3]]); });
     return Object.keys(by).map(function (k) { return { name: k, list: by[k] }; });
   }
   function industries(list, k) {
@@ -64,22 +64,22 @@ window.MD = (function () {
     var trend = function (l) { return l.filter(function (x) { return x[2].v200 > 0; }).length / l.length * 100; };
     var tr = function (l) { var t = trend(l); return '<span class="md-bar"><i style="width:' + t + '%"></i></span> ' + t.toFixed(0) + '%'; };
     if (mode === 'ind') {
-      var rows = []; S.forEach(function (s) { industries(s.list, k).forEach(function (i) { if (i.list.length >= 3) rows.push([i, s.name]); }); });
+      var rows = []; S.forEach(function (s) { industries(s.list, k).forEach(function (i) { rows.push([i, s.name]); }); });
       rows.sort(function (a, b) { return b[0].m - a[0].m; });
       var mx = Math.max.apply(null, rows.map(function (r) { return Math.abs(r[0].m); })) || 1;
-      return '<div class="md-tw md-tall"><table class="md-sb"><thead><tr><th>Industry <small>(3+ stocks)</small></th><th>Typical stock</th><th>In an uptrend</th><th class="hide-s">Best · worst</th></tr></thead><tbody>' + rows.map(function (r) {
+      return '<div class="md-tw md-tall"><table class="md-sb"><thead><tr><th>Subgroup</th><th>Typical stock</th><th>In an uptrend</th><th class="hide-s">Best · worst</th></tr></thead><tbody>' + rows.map(function (r) {
         return '<tr><td><b>' + esc(r[0].name) + '</b> <small>' + esc(sn(r[1])) + ' · ' + r[0].list.length + '</small></td><td>' + divBar(r[0].m, mx, lim) + '</td><td>' + tr(r[0].list) + '</td><td class="hide-s">' + bw(r[0].list, k) + '</td></tr>';
       }).join('') + '</tbody></table></div>';
     }
-    var R = S.map(function (s) { var I = industries(s.list, k).filter(function (i) { return i.list.length >= 2; }); return { s: s, m: med(s.list.map(function (x) { return x[2][k]; })), I: I }; }).sort(function (a, b) { return b.m - a.m; });
+    var R = S.map(function (s) { var I = industries(s.list, k); return { s: s, m: med(s.list.map(function (x) { return x[2][k]; })), I: I }; }).sort(function (a, b) { return b.m - a.m; });
     var mx2 = Math.max.apply(null, R.map(function (r) { return Math.abs(r.m); })) || 1;
-    return '<div class="md-tw"><table class="md-sb"><thead><tr><th>Sector</th><th>Typical stock</th><th>In an uptrend</th><th class="hide-s">Its industries range from</th><th class="hide-s">Best · worst stock</th></tr></thead><tbody>' + R.map(function (r) {
+    return '<div class="md-tw"><table class="md-sb"><thead><tr><th>Sector</th><th>Typical stock</th><th>In an uptrend</th><th class="hide-s">Its subgroups range from</th><th class="hide-s">Best · worst stock</th></tr></thead><tbody>' + R.map(function (r) {
       var I = r.I, rng = I.length > 1 ? '<small>' + esc(I[I.length - 1].name) + ' ' + pc(I[I.length - 1].m, 0) + ' to ' + esc(I[0].name) + ' ' + pc(I[0].m, 0) + '</small>' : '<small>—</small>';
       return '<tr><td><b>' + esc(sn(r.s.name)) + '</b> <small>' + r.s.list.length + '</small></td><td>' + divBar(r.m, mx2, lim) + '</td><td>' + tr(r.s.list) + '</td><td class="hide-s md-rng">' + rng + '</td><td class="hide-s">' + bw(r.s.list, k) + '</td></tr>';
     }).join('') + '</tbody></table></div>';
   }
 
-  function stockMap(el, L, N, mark, DR) {
+  function stockMap(el, L, N, mark, DR, GRP) {
     var S = sectors(L, N), mode = 'sec', K = 'm3';
     var nm = {}; (N || []).forEach(function (r) { nm[r[0]] = r; });
     function draw(k) {
@@ -88,14 +88,14 @@ window.MD = (function () {
       var all = []; S.forEach(function (s) { s.list.forEach(function (x) { all.push(x[2][k]); }); });
       var up = all.filter(function (v) { return v > 0; }).length, m = med(all);
       var order = S.map(function (s) { return [s, med(s.list.map(function (x) { return x[2][k]; }))]; }).sort(function (a, b) { return b[1] - a[1]; });
-      el.innerHTML = '<div class="md-head">' + tabs('map', k) + '<div class="md-per md-mode"><button type="button" data-m="sec" aria-selected="' + (mode === 'sec') + '">By sector</button><button type="button" data-m="ind" aria-selected="' + (mode === 'ind') + '">By industry</button></div><p class="md-note">' + (k === 'off' ? 'Typical stock is <b>' + pc(m) + '</b> below its 52-week high.' : '<b>' + up + ' of ' + all.length + '</b> stocks rose over this period; the typical stock moved <b>' + pc(m) + '</b>.') + '</p></div>' +
+      el.innerHTML = '<div class="md-head">' + tabs('map', k) + '<div class="md-per md-mode"><button type="button" data-m="sec" aria-selected="' + (mode === 'sec') + '">By sector</button><button type="button" data-m="ind" aria-selected="' + (mode === 'ind') + '">By subgroup</button></div><p class="md-note">' + (k === 'off' ? 'Typical stock is <b>' + pc(m) + '</b> below its 52-week high.' : '<b>' + up + ' of ' + all.length + '</b> stocks rose over this period; the typical stock moved <b>' + pc(m) + '</b>.') + '</p></div>' +
         scoreboard(S, k, lim, mode) +
-        '<details class="md-mapd"' + (window.innerWidth > 640 ? ' open' : '') + '><summary><h4 class="md-h4">Every stock, by sector and industry <small>Outlined: named in our calls. Tap a tile for what drove it.</small></h4></summary>' + legend(lim, k === 'off') +
+        '<details class="md-mapd"' + (window.innerWidth > 640 ? ' open' : '') + '><summary><h4 class="md-h4">Every stock, by sector and subgroup <small>Outlined: named in our calls. Tap a tile for what drove it.</small></h4></summary>' + legend(lim, k === 'off') +
         '<div class="md-map">' + order.map(function (o) {
           var s = o[0];
           return '<section><h5>' + esc(sn(s.name)) + ' <span>' + pc(o[1]) + '</span></h5>' + industries(s.list, k).map(function (ind) {
             var list = ind.list.slice().sort(function (a, b) { return (b[2][k] == null ? -1e9 : b[2][k]) - (a[2][k] == null ? -1e9 : a[2][k]); });
-            return '<div class="md-ind"><span>' + esc(ind.name) + ' <em>' + pc(ind.m, 0) + '</em></span><div class="md-tiles">' + list.map(function (x) {
+            var drv = ((GRP || {})[s.name] || {})[ind.name]; return '<div class="md-ind"><span><b>' + esc(ind.name) + '</b> <em>' + pc(ind.m, 0) + '</em>' + (drv ? ' <i>moves with ' + esc(drv) + '</i>' : '') + '</span><div class="md-tiles">' + list.map(function (x) {
               var c = col(x[2][k], lim);
               return '<button type="button" class="md-t' + (mark[x[0]] ? ' mk' : '') + '" style="background:' + c[0] + ';color:' + c[1] + '" data-s="' + esc(x[0]) + '" title="' + esc(x[0] + ' · ' + x[1] + ' · ' + pc(x[2][k])) + '">' + esc(x[0]) + '</button>';
             }).join('') + '</div></div>';
@@ -106,7 +106,7 @@ window.MD = (function () {
       el.querySelectorAll('.md-t').forEach(function (t) {
         t.addEventListener('click', function () {
           var s = t.getAttribute('data-s'), x = L.stocks[s], r = nm[s] || [], rec = DR && DR.recent && DR.recent[s], d = DR && DR.y2026 && DR.y2026[s];
-          el.querySelector('.md-pick').innerHTML = '<b>' + esc(s) + '</b> ' + esc(r[1] || '') + ' <small>' + esc(r[3] || '') + ' · ' + esc(sn(r[2] || '')) + '</small><br>1 wk ' + pc(x.w1) + ' · 1 mo ' + pc(x.m1) + ' · 3 mo ' + pc(x.m3) + ' · 2026 ' + pc(x.ytd) + ' · ' + pc(x.off) + ' off high · ' + (x.v200 > 0 ? 'above' : 'below') + ' its 200-day' + (mark[s] ? ' · <b>' + esc(mark[s]) + '</b>' : '') +
+          el.querySelector('.md-pick').innerHTML = '<b>' + esc(s) + '</b> ' + esc(r[1] || '') + ' <small>' + esc(r[3] || '') + ' · ' + esc(sn(r[2] || '')) + (r[4] ? ' · ' + esc(r[4]) : '') + '</small><br>1 wk ' + pc(x.w1) + ' · 1 mo ' + pc(x.m1) + ' · 3 mo ' + pc(x.m3) + ' · 2026 ' + pc(x.ytd) + ' · ' + pc(x.off) + ' off high · ' + (x.v200 > 0 ? 'above' : 'below') + ' its 200-day' + (mark[s] ? ' · <b>' + esc(mark[s]) + '</b>' : '') +
             (rec ? '<p><b>Lately (' + esc(rec.date) + '):</b> ' + esc(rec.text) + '</p>' : '') + (d ? '<p><b>2026 through Nov 4:</b> ' + esc(d) + '</p>' : '');
         });
       });
@@ -222,8 +222,8 @@ window.MD = (function () {
         return '<tr><td class="nm">' + esc(a[1]) + ' <small>' + esc(a[0].replace('=F', '').replace('VUSTX', 'TLT-like').replace('VFITX', 'IEF-like').replace('VFISX', 'SHY-like').replace('GC', 'gold')) + '</small></td>' + ST.map(function (s) { return cell(a[0], s[0]); }).join('') + nowCell(a[0], 'fall') + nowCell(a[0], 'rebound') + '</tr>';
       }).join('');
     }).join('');
-    el.innerHTML = '<ol class="md-lessons">' + (V.stage_lessons || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
-      '<div class="md-tw"><table class="md-st"><thead><tr><th></th>' + ST.map(function (s) { return '<th>' + s[1] + '<small>' + s[2] + '</small></th>'; }).join('') + '<th class="nowcol">This fall<small>Oct 6 \u2013 Dec 15</small></th><th class="nowcol">Rebound so far<small>since Dec 15 \u00b7 we are here</small></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+    el.innerHTML = '<p class="md-guide"><b>How to read it:</b> each row is one kind of investment; each column is a stage of a decline. The big number is its typical (median) return in that stage across the 8 declines since 2000; the small number is how many of those times it beat the S&amp;P 500. Green means it usually did better than the S&amp;P in that stage, red worse. Example: tech rose a median 32% in the six months after past lows and beat the S&amp;P all 8 times. The two dashed columns on the right are what actually happened in this decline.</p><ol class="md-lessons">' + (V.stage_lessons || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
+      '<div class="md-tw"><table class="md-st"><thead><tr><th></th>' + ST.map(function (s) { return '<th>' + s[1] + '<small>' + s[2] + '</small></th>'; }).join('') + '<th class="nowcol">This fall<small>actual, Oct 6 \u2013 Dec 15</small></th><th class="nowcol">Since the Dec 15 low<small>actual, 7 days \u00b7 not a forecast</small></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
       '<p class="md-cap">Median return in each stage of the ' + past.length + ' S&amp;P 500 declines of 10%+ since 2000 (total return, dividends in). Small number: how many times it beat the S&amp;P 500 in that stage. Colour: median gap to the S&amp;P (green ahead, red behind). Bond and gold rows use long-running Vanguard Treasury funds and gold futures so 2000 and 2007 count; an asset is skipped in declines before it existed. "Rest of the way back" covers only the declines that took longer than six months to recover.</p>';
   }
 
@@ -353,11 +353,53 @@ window.MD = (function () {
     var P = C.portfolios[C.portfolios.length - 1], Hd = V.holdings || {};
     el.innerHTML = '<div class="md-hold">' + Object.keys(P.weights).map(function (s) {
       var h = Hd[s] || {}, e = L.etf[s] || {};
-      return '<details><summary><span class="t"><b>' + esc(s) + '</b> ' + P.weights[s] + '% <small>' + esc(h.role || e.n || '') + '</small></span>' + live(L, s) + '</summary><dl><dt>Why it\u2019s here</dt><dd>' + esc(h.why || '') + '</dd><dt>Key risk</dt><dd>' + esc(h.risk || '') + '</dd><dt class="ok">Add conviction if</dt><dd>' + esc(h.add || '') + '</dd><dt class="no">Reduce if</dt><dd>' + esc(h.trim || '') + '</dd></dl></details>';
-    }).join('') + '</div><p class="md-cap">Tap a holding. The live tags show whether each signal is being met today.</p>' + (function () {
+      return '<details' + (window.innerWidth > 900 ? ' open' : '') + '><summary><span class="t"><b>' + esc(s) + '</b> ' + P.weights[s] + '% <small>' + esc(h.role || e.n || '') + '</small></span>' + live(L, s) + '</summary><dl><dt>Why it\u2019s here</dt><dd>' + esc(h.why || '') + '</dd><dt>Key risk</dt><dd>' + esc(h.risk || '') + '</dd><dt class="ok">Add if</dt><dd>' + esc(h.add || '') + '</dd><dt class="no">Reduce if</dt><dd>' + esc(h.trim || '') + '</dd></dl></details>';
+    }).join('') + '</div><p class="md-cap">Tap a holding. ' + esc(V.holdings_note || '') + '</p>' + (function () {
       var out = []; Object.keys(V.groups || {}).forEach(function (g) { V.groups[g].best.forEach(function (b) { if (!(b[0] in P.weights)) out.push(b[0]); }); });
       return out.length ? '<p class="md-so"><b>Best ideas not in the model yet:</b> ' + out.join(', ') + '. They are on watch for the next monthly review; adding one is logged as a new dated call so the record stays honest.</p>' : '';
     })();
+  }
+
+  /* ---------- Downturn: is the fall over, why it differed, the rebound ---------- */
+  function isLow(el, V, L, H) {
+    var X = V.is_low; if (!X) return;
+    var g = L.gauges, s = g.spx, ep = H && H.episodes ? H.episodes[H.episodes.length - 1] : null;
+    var rec = ep && ep.rec === null ? (1 - s.off / ep.depth) * 100 : null;
+    var chk = function (k) {
+      if (k === 'check:recovered' && rec != null) return '<span class="md-chk ok">' + rec.toFixed(0) + '% of the fall recovered</span>';
+      if (k === 'check:vix' && g.vix != null) return '<span class="md-chk ' + (g.vix < 20 ? 'ok' : 'no') + '">VIX ' + g.vix.toFixed(1) + '</span>';
+      if (k === 'check:tnx' && g.tnx != null) return '<span class="md-chk ' + (g.tnx >= 5 ? 'no' : 'ok') + '">10-year ' + g.tnx.toFixed(2) + '%</span>';
+      if (k === 'check:breadth') return '<span class="md-chk ' + (g.breadth200 >= 60 ? 'ok' : 'no') + '">' + g.breadth200.toFixed(0) + '% of stocks above their 200-day</span>';
+      return '';
+    };
+    var li = function (a) { return '<li><b>' + esc(a[0]) + '</b> ' + chk(a[1]) + '<p>' + esc(a[2]) + '</p></li>'; };
+    var hi = s.high, lo = s.low_since_high || hi * (1 + (ep ? ep.depth : -10) / 100), now = s.last, w = 1000, hh = 130, pad = 80;
+    var sy = function (v) { return 24 + (hi - v) / (hi - lo) * (hh - 56); };
+    var xL = w * 0.58, xN = w - pad - 90;
+    var tl = '<svg viewBox="0 0 ' + w + ' ' + hh + '" role="img" aria-label="Record, lowest close so far, and today">' +
+      '<line x1="' + pad + '" x2="' + (w - pad) + '" y1="' + sy(hi) + '" y2="' + sy(hi) + '" class="gr"/><line x1="' + pad + '" x2="' + (w - pad) + '" y1="' + sy(lo) + '" y2="' + sy(lo) + '" class="lowl"/>' +
+      '<polyline points="' + pad + ',' + sy(hi) + ' ' + xL + ',' + sy(lo) + ' ' + xN + ',' + sy(now) + '" fill="none" stroke="#0f1a2b" stroke-width="2.5"/>' +
+      '<polyline points="' + xN + ',' + sy(now) + ' ' + (w - pad) + ',' + sy(hi) + '" fill="none" stroke="#12804a" stroke-width="2" stroke-dasharray="5 4"/>' +
+      '<polyline points="' + xN + ',' + sy(now) + ' ' + (w - pad) + ',' + (sy(lo) + 12) + '" fill="none" stroke="#c8342b" stroke-width="2" stroke-dasharray="5 4"/>' +
+      '<circle cx="' + pad + '" cy="' + sy(hi) + '" r="5" fill="#0f1a2b"/><text x="' + pad + '" y="' + (sy(hi) - 9) + '" class="tk">Record ' + Math.round(hi).toLocaleString('en-US') + ' (Oct 6)</text>' +
+      '<circle cx="' + xL + '" cy="' + sy(lo) + '" r="5" fill="#c8342b"/><text x="' + xL + '" y="' + (sy(lo) + 20) + '" text-anchor="middle" class="tk">Lowest close so far ' + Math.round(lo).toLocaleString('en-US') + ' (Dec 15)</text>' +
+      '<circle cx="' + xN + '" cy="' + sy(now) + '" r="6" class="nowc"/><text x="' + (xN - 8) + '" y="' + (sy(now) - 10) + '" text-anchor="end" class="nowt">Today ' + Math.round(now).toLocaleString('en-US') + '</text>' +
+      '<text x="' + (w - pad + 6) + '" y="' + (sy(hi) + 4) + '" class="el2">Over</text><text x="' + (w - pad + 6) + '" y="' + (sy(lo) + 16) + '" class="nl">Not over</text></svg>';
+    el.innerHTML = '<p class="md-ans"><b>Short answer:</b> ' + esc(X.answer) + '</p><div class="md-svg">' + tl + '</div>' +
+      '<div class="md-settle">' + X.settle.map(function (x) { return '<div><span class="k">' + esc(x[0]) + '</span><p>' + esc(x[1]) + '</p></div>'; }).join('') + '</div>' +
+      '<div class="md-evid"><div><h4 class="ok">Evidence the low is in</h4><ul>' + X['for'].map(li).join('') + '</ul></div><div><h4 class="no">Evidence it may not be</h4><ul>' + X.against.map(li).join('') + '</ul></div></div><p class="md-cap">Sources: ' + esc(X.src) + ' Live checks update daily.</p>';
+  }
+  function different(el, V) {
+    var X = V.different; if (!X) return;
+    el.innerHTML = '<p class="md-p" style="margin-top:0">' + esc(X.intro) + '</p><div class="md-diff">' + X.cards.map(function (c) { return '<div><b>' + esc(c.h) + '</b><span>' + esc(c.n) + '</span><p>' + esc(c.t) + '</p></div>'; }).join('') + '</div>';
+  }
+  function reboundView(el, V, H) {
+    var X = V.rebound_view; if (!X) return;
+    var S = H && H.stages, cur = S ? S.episodes.filter(function (e) { return e.now; })[0] : null;
+    var act = function (sym) { var v = S && cur && ((S.r[sym] || {}).rebound || {})[cur.peak]; return v == null ? '—' : pc(v); };
+    var map = { TLT: 'VUSTX', GLD: 'GC=F' };
+    el.innerHTML = '<p class="md-p" style="margin-top:0">' + esc(X.intro) + '</p><div class="md-tw"><table class="md-rb"><thead><tr><th>Area</th><th>Usually, first 6 months after a low</th><th>Actual since Dec 15<small>7 trading days</small></th><th>What we expect this time</th><th class="hide-s">Why</th></tr></thead><tbody>' +
+      X.rows.map(function (r) { return '<tr><td><b>' + esc(r.a) + '</b></td><td>' + esc(r.hist) + '</td><td class="num">' + act(map[r.sym] || r.sym) + '</td><td><b>' + esc(r.exp) + '</b><p class="show-s">' + esc(r.why) + '</p></td><td class="hide-s">' + esc(r.why) + '</td></tr>'; }).join('') + '</tbody></table></div>';
   }
 
   function mount(root, L, V, C, N, H, DR) {
@@ -365,7 +407,7 @@ window.MD = (function () {
     (L.track || []).forEach(function (t) { mark[t.sym] = (t.side === 'cut' ? 'Cut ' : 'Added ') + new Date(t.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); });
     var P = C.portfolios[C.portfolios.length - 1].weights;
     var q = function (id) { return root.querySelector('#' + id); };
-    try { if (q('mdMap') && N) stockMap(q('mdMap'), L, N, mark, DR); } catch (e) { console.error(e); }
+    try { if (q('mdMap') && N) stockMap(q('mdMap'), L, N, mark, DR, V.spx_groups); } catch (e) { console.error(e); }
     try { if (q('mdEtf')) etfBoard(q('mdEtf'), L, P, V); } catch (e) { console.error(e); }
     try { if (q('mdRot')) rotation(q('mdRot'), L, P); } catch (e) { console.error(e); }
     try { if (q('mdCycle') && H) cycle(q('mdCycle'), L, H); } catch (e) { console.error(e); }
@@ -378,6 +420,9 @@ window.MD = (function () {
     try { if (q('mdFwd')) forward(q('mdFwd'), V); } catch (e) { console.error(e); }
     try { if (q('mdCand')) candidates(q('mdCand'), V, L); } catch (e) { console.error(e); }
     try { if (q('mdSleeves')) sleeves(q('mdSleeves'), V, L); } catch (e) { console.error(e); }
+    try { if (q('mdIsLow')) isLow(q('mdIsLow'), V, L, H); } catch (e) { console.error(e); }
+    try { if (q('mdDiff')) different(q('mdDiff'), V); } catch (e) { console.error(e); }
+    try { if (q('mdReb')) reboundView(q('mdReb'), V, H); } catch (e) { console.error(e); }
     try { if (q('mdHold')) holdings(q('mdHold'), V, L, C); } catch (e) { console.error(e); }
   }
   return { mount: mount };
