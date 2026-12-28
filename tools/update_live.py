@@ -83,7 +83,7 @@ def stats(p):
 
 def main():
     D = json.load(open(os.path.join(ROOT, 'data', 'spx_names.json')))  # [[sym, name, sector], ...]
-    stocks = [s for s, _, _ in D]
+    stocks = [r[0] for r in D]
     syms = stocks + list(ETF) + EXTRA
     with ThreadPoolExecutor(8) as ex:
         hist = dict(zip(syms, ex.map(fetch, syms)))
@@ -200,9 +200,78 @@ def history():
         mx = max(mx, v)
         if d >= '2000' and (i % 5 == 0 or i == len(P) - 1):
             uw.append([d, round((v / mx - 1) * 100, 1)])
-    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'paths': paths, 'step': 2, 'underwater': uw},
+    try:
+        stg = stages(P, out_eps)
+    except Exception as ex:
+        print('stages fail', ex, file=sys.stderr); stg = None
+    val = []
+    try:  # Shiller's monthly price, earnings and CAPE (via the datasets/s-and-p-500 repo on GitHub)
+        import csv, io
+        raw = urllib.request.urlopen(urllib.request.Request('https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv', headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read().decode()
+        for row in csv.DictReader(io.StringIO(raw)):
+            if row['Date'] >= '1950':
+                val.append([row['Date'][:7], round(float(row['SP500']), 1), round(float(row['Earnings']), 2) if row['Earnings'] else None, round(float(row['PE10']), 1) if row['PE10'] else None])
+    except Exception as ex:
+        print('valuation fail', ex, file=sys.stderr)
+    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'stages': stg, 'val': val, 'paths': paths, 'step': 2, 'underwater': uw},
               open(os.path.join(ROOT, 'data', 'history.json'), 'w'), separators=(',', ':'))
     print('history', len(out_eps), 'episodes,', len(paths), 'paths')
+
+
+# What did each kind of investment do in each stage of the big declines since 2000?
+STAGE_ASSETS = [
+ ('US stocks', [('SPY', 'S&P 500'), ('RSP', 'S&P 500 equal weight'), ('QQQ', 'Nasdaq 100'), ('IWM', 'Small caps'), ('IVE', 'Value'), ('IVW', 'Growth')]),
+ ('Sectors', [('XLK', 'Tech'), ('XLY', 'Consumer discretionary'), ('XLF', 'Financials'), ('XLI', 'Industrials'), ('XLB', 'Materials'), ('XLE', 'Energy'), ('XLV', 'Health care'), ('XLP', 'Consumer staples'), ('XLU', 'Utilities')]),
+ ('Abroad', [('EFA', 'Developed ex-US'), ('EEM', 'Emerging markets')]),
+ ('Safety', [('VUSTX', 'Long Treasuries'), ('VFITX', '5-10y Treasuries'), ('VFISX', 'Short Treasuries'), ('GC=F', 'Gold')]),
+ ('Other', [('VNQ', 'REITs'), ('HYG', 'High-yield bonds'), ('DBC', 'Commodities')]),
+]
+
+
+def fetch_adj(sym):
+    url = 'https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=915148800&period2=9999999999&interval=1d' % urllib.parse.quote(sym)
+    for k in range(3):
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60))['chart']['result'][0]
+            a = (r['indicators'].get('adjclose') or [{}])[0].get('adjclose') or r['indicators']['quote'][0]['close']
+            return {dt.datetime.fromtimestamp(t, dt.timezone.utc).astimezone(NY).date().isoformat(): v for t, v in zip(r['timestamp'], a) if v}
+        except Exception as e:
+            time.sleep(1 + k)
+    return {}
+
+
+def stages(P, eps):
+    """Returns per asset and stage: the return in each decline since 2000 (10%+), relative to the S&P 500 too.
+    Stages: late rally (6 months before the record), the fall (record to low), the rebound (first 6 months
+    after the low), and the rest of the way back to the record."""
+    dates = [d for d, _ in P]; idx = {d: i for i, d in enumerate(dates)}
+    E = [e for e in eps if e['peak'] >= '2000']
+    def at(h, d):  # last price on or before d
+        i = idx.get(d)
+        while i is not None and i >= 0 and dates[i] not in h: i -= 1
+        return h.get(dates[i]) if i is not None and i >= 0 else None
+    syms = [s for _, g in STAGE_ASSETS for s, _ in g]
+    with ThreadPoolExecutor(8) as ex:
+        H = dict(zip(syms, ex.map(fetch_adj, syms)))
+    out = {'groups': [[g, [[s, n] for s, n in a]] for g, a in STAGE_ASSETS], 'episodes': [], 'r': {}}
+    for e in E:
+        pi, ti = idx[e['peak']], idx[e['trough']]
+        st = {'rally': (dates[max(0, pi - 126)], e['peak']), 'fall': (e['peak'], e['trough']),
+              'rebound': (e['trough'], dates[min(len(dates) - 1, ti + 126)]) if e['rec'] or len(dates) - 1 - ti >= 126 else None,
+              'rest': (dates[min(len(dates) - 1, ti + 126)], e['rec']) if e['rec'] and idx[e['rec']] > ti + 126 else None}
+        if e['rec'] is None:  # the current decline: the fall so far, and the rebound so far
+            st['rebound'] = (e['trough'], dates[-1]); st['rest'] = None
+        out['episodes'].append({'peak': e['peak'], 'depth': e['depth'], 'now': e['rec'] is None,
+                                'spans': {k: v for k, v in st.items() if v}})
+        for s in syms:
+            h = H.get(s) or {}
+            for k, v in st.items():
+                if not v: continue
+                a, b = at(h, v[0]), at(h, v[1])
+                first = min(h) if h else '9999'
+                if a and b and first <= v[0]:
+                    out['r'].setdefault(s, {}).setdefault(k, {})[e['peak']] = round((b / a - 1) * 100, 1)
+    return out
 
 
 if __name__ == '__main__':

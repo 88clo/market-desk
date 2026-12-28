@@ -36,7 +36,105 @@
  ],
  "avoid": "Crypto (IBIT down about 40% in three months) and anything whose case rests on oil staying high: oil fell 7% in a week once war fears eased.",
  "winners": {
-  "intro": "2026's biggest S&P 500 gainers (returns through Nov 4) mostly fit one of four patterns. Each shows up early, before the big move.",
+  "intro": "Forward-looking: the setups we think could produce 2027's biggest gains, each with an ETF, what is already true, and what would prove it right or wrong. Live columns update every day.",
+  "candidates": [
+   {
+    "name": "Health care's earnings comeback",
+    "etf": "XLV",
+    "alt": "IHI · IBB",
+    "pattern": "A fear that reversed + earnings",
+    "stage": "Underway",
+    "conv": "High",
+    "setup": "Drug-pricing fears pushed health care to long-term lows against the S&P in 2025. Pricing deals proved milder than feared, insurers are repricing, and analysts expect health care to co-lead 2027 earnings growth with tech.",
+    "confirm": "Fourth-quarter reports in late January keep beating; insurers hold 2027 guidance.",
+    "kill": "New drug-pricing laws from the new Congress, or Medicare Advantage rates that disappoint."
+   },
+   {
+    "name": "Software after the AI-disruption scare",
+    "etf": "IGV",
+    "alt": "",
+    "pattern": "A fear that reversed",
+    "stage": "Underway",
+    "conv": "Medium",
+    "setup": "Software had its worst quarter against the S&P on record in early 2026 (IGV fell about 24%) on fears that AI agents would replace it. Analysts still expected software earnings to grow about 16.5% in 2027 (as of April), and the fund has climbed back near its high. This is 2027's version of 2026's cybersecurity trade, but further along.",
+    "confirm": "Renewals and AI add-on revenue hold up in February reports.",
+    "kill": "Big vendors cut seat counts or guidance; a new AI product sets off another selloff."
+   },
+   {
+    "name": "The other 493 catch up",
+    "etf": "RSP",
+    "alt": "",
+    "pattern": "Broadening",
+    "stage": "Underway",
+    "conv": "High",
+    "setup": "Analysts expect the other 493 stocks to grow earnings faster than the Magnificent 7 in 2027 for the first time since 2022, and the average stock already leads the index.",
+    "confirm": "Equal weight keeps beating the S&P on the gauge at the top.",
+    "kill": "AI leaders take back leadership with another leg of capex."
+   },
+   {
+    "name": "AI chips after a one-third fall",
+    "etf": "SMH",
+    "alt": "",
+    "pattern": "Shortage + beaten down",
+    "stage": "Early",
+    "conv": "Medium",
+    "setup": "Nvidia and Micron are expected to provide about half of the S&P's 2027 earnings growth, yet the chip fund is a third below its high. In past declines, the hardest-hit area led the first six months after the low every time (see the Downturn Ledger).",
+    "confirm": "Big Tech holds or raises 2027 capex in late January; SMH climbs back above its 200-day average.",
+    "kill": "Capex cuts, or memory prices rolling over."
+   },
+   {
+    "name": "The power bottleneck",
+    "etf": "GRID",
+    "alt": "MLPX",
+    "pattern": "A physical shortage",
+    "stage": "Early",
+    "conv": "Medium",
+    "setup": "Transformers, switchgear and grid hookups limit how fast data centers open; about half of planned US builds have been delayed or canceled. Grid stocks fell with AI anyway.",
+    "confirm": "GRID back above its 200-day; utilities keep raising capex plans.",
+    "kill": "AI capex growth slows faster than the expected drop from about 90% to about 30%."
+   },
+   {
+    "name": "India, outside the AI trade",
+    "etf": "INDA",
+    "alt": "",
+    "pattern": "Beaten down + catalyst",
+    "stage": "Early",
+    "conv": "Watch",
+    "setup": "Down for the year while foreign investors stayed away; Standard Chartered is overweight for improving earnings and little AI exposure. It is above its 200-day and rose about 8% in three months.",
+    "confirm": "Keeps rising while Asian chip markets fall.",
+    "kill": "Falls back below its 200-day."
+   },
+   {
+    "name": "Small biotech, as a basket",
+    "etf": "XBI",
+    "alt": "",
+    "pattern": "Beaten down + catalyst",
+    "stage": "Underway",
+    "conv": "Watch",
+    "setup": "2026's Moderna-style winners came from trial results and deals; XBI holds dozens of such bets, so one success matters without one failure sinking it.",
+    "confirm": "Deal activity and approvals stay strong.",
+    "kill": "Funding dries up as rates rise."
+   }
+  ],
+  "not_now": [
+   {
+    "sym": "CIBR",
+    "text": "Cybersecurity was 2026's \"fear reversed\" winner (up about 67%). Demand still looks strong (83% of security chiefs in one survey expect bigger 2027 budgets), but the fund is at a record high and far above its trend, and Jefferies expects less room for higher valuations in 2027. A fine holding, no longer an early setup: add only on a pullback toward its 200-day."
+   },
+   {
+    "sym": "XLE",
+    "text": "Cheapest sector at 12x earnings, but energy is the one sector where analysts expect both revenue and earnings to fall in 2027 as the oil shock fades."
+   },
+   {
+    "sym": "URA",
+    "text": "Uranium and nuclear are down about half from their highs with no catalyst yet. Watch for a move back above the 200-day before treating it as a fear that reversed."
+   },
+   {
+    "sym": "KRE",
+    "text": "Regional banks and homebuilders (ITB) are falling with rate hikes; wait for the Fed to stop."
+   }
+  ],
+  "how": "Each month: (1) look for a sector the market still doubts while analysts raise estimates; (2) confirm the fund has turned up (back above its 200-day); (3) buy in thirds; (4) write down the kill condition first. Historical 2026 examples of each pattern are below.",
   "patterns": [
    {
     "name": "A physical shortage",
@@ -66,8 +164,7 @@
     "caution": "Needs the earnings to actually disprove the fear.",
     "etf": "CIBR (cybersecurity, up about 67% this year)"
    }
-  ],
-  "how": "Look for these each month in the ETF table: themes still well below their high but turning up (the 1-month move positive), and with a concrete shortage, shock or catalyst behind them. Buy in thirds over a few weeks, and set the exit before entering."
+  ]
  },
  "thesis": {
   "q": "As AI makes software cheap to build, will real assets that AI depends on become the scarce, valuable thing?",
@@ -107,5 +204,390 @@
   "The Fed's late-January meeting: another hike?",
   "10-year yield above 5.2%",
   "Whether equal-weight keeps beating the S&P 500"
+ ],
+ "lesson": {
+  "title": "Why IDEXX rose and Illumina fell on the same kind of news",
+  "cases": [
+   {
+    "sym": "IDXX",
+    "head": "IDEXX: good news nobody expected",
+    "text": "Its Nov 2 third-quarter report beat forecasts and raised the 2026 outlook, with record placements of its new inVue Dx analyzer. The stock had fallen about 24% over the prior year on worries about fewer vet visits, so the beat was a surprise: it jumped about 22% that day."
+   },
+   {
+    "sym": "ILMN",
+    "head": "Illumina: good news everyone expected",
+    "text": "Its Oct 29 report also beat and raised the outlook, yet it fell 18.6% the next day. The stock had risen about 148% from its low a year earlier and sat near its high, so the price already assumed great results."
+   }
+  ],
+  "rule": "A stock moves on results compared with what its price already assumed, not on whether results are good. So the early signs of a big winner are rising estimates on a stock the market still doubts (low price, low expectations), and the warning sign is a great story already in the price. Sector averages hide this: health care holds pet diagnostics, gene sequencing, insurers and drugmakers, which answer to different news. That is why the map below groups stocks by industry inside each sector."
+ },
+ "forward": {
+  "intro": "Where 2027 earnings growth is expected to come from (FactSet analyst consensus, Dec 18, 2026).",
+  "facts": [
+   [
+    "+16.4%",
+    "S&P 500 earnings growth expected for 2027, on revenue growth of 9.9%, after about 34% in 2026."
+   ],
+   [
+    "9.5%",
+    "The same growth without Nvidia and Micron, the two largest contributors. Most of the rest of the market is growing at a normal pace."
+   ],
+   [
+    "17.3% vs 14.0%",
+    "The other 493 companies are expected to grow faster than the Magnificent 7, the first time since 2022. That is the case for equal weight (RSP)."
+   ],
+   [
+    "16.6x",
+    "Forward price-to-earnings ratio (Dec 11), below its 5-year (19.7) and 10-year (19.1) averages, because earnings jumped. It is only cheap if those AI-driven forecasts hold."
+   ]
+  ],
+  "sectors": "Tech and health care are expected to lead 2027 earnings growth; three sectors are expected to shrink, led by energy, the only sector where revenue is also expected to fall. Forward P/Es (Dec 11): consumer discretionary 23.7, consumer staples 23.1, industrials 21.3, financials 14.1, energy 12.0.",
+  "street": "Strategists lean to a barbell: growth sectors (tech, industrials, health care) with hedges (energy, financials). Edward Jones is overweight communications, health care and industrials; BlackRock favors financials, industrials, health care and infrastructure; Morgan Stanley is maximum overweight stocks; the bearish minority (BCA) prefers health care, staples and utilities."
+ },
+ "sleeves": [
+  {
+   "sleeve": "US stocks, core",
+   "stance": "Overweight",
+   "etf": "RSP",
+   "w": 20,
+   "why": "Broadening earnings and a correction that spared the average stock. Most strategists are overweight US stocks for 2027.",
+   "change": "Cut toward neutral if the S&P closes below the Dec 15 low (6,893)."
+  },
+  {
+   "sleeve": "AI hardware and tech",
+   "stance": "Underweight, building",
+   "etf": "SMH",
+   "w": 5,
+   "why": "A third below its high; history says the hardest-hit area leads the rebound, but capex guidance in late January decides it.",
+   "change": "Add the next third if capex holds and SMH regains its 200-day; stop adding if capex is cut."
+  },
+  {
+   "sleeve": "Health care",
+   "stance": "Overweight",
+   "etf": "XLV",
+   "w": 12,
+   "why": "Earnings comeback, held up in the fall (it rose), and leads analysts' 2027 growth list with tech.",
+   "change": "Trim if it falls below its 200-day or drug-pricing laws advance."
+  },
+  {
+   "sleeve": "Real assets and infrastructure",
+   "stance": "Overweight",
+   "etf": "MLPX · GRID",
+   "w": 18,
+   "why": "Pipelines are steady earners near their high; grid equipment is the power bottleneck, bought in stages.",
+   "change": "Pause GRID if AI capex is cut; trim MLPX if oil and gas volumes fall."
+  },
+  {
+   "sleeve": "Rate-sensitive stocks",
+   "stance": "Underweight",
+   "etf": "KRE · ITB · IWM",
+   "w": 0,
+   "why": "The Fed is still hiking; regional banks, homebuilders and small caps are all below trend.",
+   "change": "Revisit when the Fed signals its last hike; small caps beat the S&P in 6 of 8 past rebounds."
+  },
+  {
+   "sleeve": "International developed",
+   "stance": "Underweight",
+   "etf": "EWJ · VEA",
+   "w": 7,
+   "why": "Japan now trades with AI stocks and the Bank of Japan is tightening; Europe lacks earnings momentum.",
+   "change": "Add if VEA regains its 200-day with a weaker dollar."
+  },
+  {
+   "sleeve": "Emerging markets",
+   "stance": "Underweight, selective",
+   "etf": "INDA",
+   "w": 0,
+   "why": "Taiwan and Korea are AI-hardware markets down 36-42%; India is the exception, above trend.",
+   "change": "A small India position if it keeps leading."
+  },
+  {
+   "sleeve": "High-quality bonds",
+   "stance": "Short duration",
+   "etf": "SHY · MBB",
+   "w": 23,
+   "why": "With the Fed hiking, short bonds hold value; Treasuries beat the S&P in 7-8 of 8 past falls, but long bonds failed in 2022's rate-hike decline.",
+   "change": "Extend into IEF or TLT once the Fed stops hiking."
+  },
+  {
+   "sleeve": "Corporate and high-yield credit",
+   "stance": "Underweight",
+   "etf": "LQD · HYG",
+   "w": 0,
+   "why": "Little extra pay for the risk: high yield fell a median 13% in past declines and lagged the S&P in every rebound (0 of 7).",
+   "change": "Consider HYG after a credit scare widens spreads."
+  },
+  {
+   "sleeve": "Gold and commodities",
+   "stance": "None",
+   "etf": "GLD · DBC",
+   "w": 0,
+   "why": "Gold beat the S&P in every fall since 2007 (7 of 7), but it fell 10% in this one and is a third below its high.",
+   "change": "Reconsider gold once it is back above its 200-day."
+  },
+  {
+   "sleeve": "Diversifiers",
+   "stance": "Hold",
+   "etf": "DBMF",
+   "w": 15,
+   "why": "Managed futures follow trends in any market and worked in 2022, when stocks and bonds fell together.",
+   "change": "Keep at 15% while stock-bond correlation stays positive."
+  },
+  {
+   "sleeve": "Crypto",
+   "stance": "None",
+   "etf": "IBIT",
+   "w": 0,
+   "why": "Down about half from its high and still falling.",
+   "change": "Only after a sustained move back above its 200-day."
+  }
+ ],
+ "stage_lessons": [
+  "While stocks fall, consumer staples, utilities, Treasuries and gold beat the S&P in nearly every one of the 8 declines since 2000. Health care did in 6.",
+  "In the first six months after the low, the order flips: tech beat the S&P every time (by about 11 points at the median) and small caps 6 of 8 times, while staples and Treasuries lagged every time.",
+  "So the defenses that protect you in the fall cost you in the rebound. Realized returns depend on moving back toward what fell hardest, in stages, once the low looks in.",
+  "Long Treasuries failed in 2022, when the Fed was raising rates fast. With the Fed hiking now, short bonds are the safer defense. Gold failed this time too: it fell about 10%."
+ ],
+ "holdings": {
+  "RSP": {
+   "role": "Core US stocks",
+   "why": "Owns all 500 equally, so it rides the broadening that analysts expect in 2027 rather than a handful of AI giants.",
+   "risk": "Lags badly if mega-cap tech leads again.",
+   "add": "Keeps beating SPY on a 3-month basis.",
+   "trim": "SPY beats it for three straight months."
+  },
+  "XLV": {
+   "role": "Defensive growth",
+   "why": "Earnings are recovering, it rose during the fall, and analysts expect it to co-lead 2027 growth.",
+   "risk": "Drug-pricing legislation; insurers' medical costs.",
+   "add": "Dips toward its 200-day with estimates still rising.",
+   "trim": "Falls below its 200-day."
+  },
+  "MLPX": {
+   "role": "Real-asset income",
+   "why": "Pipeline fees grow with gas volumes, including gas for power plants feeding data centers; up about 25% this year.",
+   "risk": "A sharp drop in energy volumes or a credit squeeze.",
+   "add": "Pullbacks of 5% or more while above trend.",
+   "trim": "Falls below its 200-day."
+  },
+  "GRID": {
+   "role": "AI bottleneck, staged",
+   "why": "Grid equipment limits how fast data centers open, and the fund is about 19% below its high.",
+   "risk": "Trades as an AI bet: falls if capex is cut.",
+   "add": "Next third once it regains its 200-day and capex holds.",
+   "trim": "Capex guidance cut in January."
+  },
+  "EWJ": {
+   "role": "Shrinking position",
+   "why": "Kept small after a strong run; Japan is still cheap with improving shareholder returns.",
+   "risk": "Now moves with AI stocks; the Bank of Japan is raising rates.",
+   "add": "Back above its 200-day and decoupling from chips.",
+   "trim": "Exit if it makes a new 3-month low."
+  },
+  "SMH": {
+   "role": "Rebound candidate, staged",
+   "why": "Nvidia and Micron drive much of 2027 earnings growth, and the fund is a third off its high.",
+   "risk": "Capex cuts or a memory price slump.",
+   "add": "Capex holds in late January and it regains its 200-day.",
+   "trim": "Capex cut; stop at 5%."
+  },
+  "SHY": {
+   "role": "Dry powder",
+   "why": "Holds value while the Fed hikes and funds purchases if stocks fall further.",
+   "risk": "Little upside; lags in rebounds.",
+   "add": "If the S&P breaks below 6,893 (move 10% from stocks).",
+   "trim": "When the Fed stops, extend into longer bonds."
+  },
+  "MBB": {
+   "role": "Bond income",
+   "why": "Higher yield than Treasuries with government-backed credit; BlackRock is overweight agency MBS.",
+   "risk": "Falls if long rates keep rising.",
+   "add": "If the 10-year yield tops 5.2%.",
+   "trim": "If rates fall fast and prepayments rise."
+  },
+  "DBMF": {
+   "role": "Diversifier",
+   "why": "Trend-following futures that can profit when stocks and bonds fall together, as in 2022.",
+   "risk": "Choppy, trendless markets.",
+   "add": "Hold at 15%.",
+   "trim": "Hold at 15%."
+  }
+ },
+ "groups": {
+  "US market & style": {
+   "view": "The average stock, value and low volatility lead; growth and momentum, crowded in AI, lag.",
+   "best": [
+    [
+     "RSP",
+     "The broadening play, near its high"
+    ],
+    [
+     "USMV",
+     "Steadiest leader if the rebound fails"
+    ]
+   ],
+   "avoid": [
+    [
+     "MTUM",
+     "Momentum is 22% off its high and still below trend"
+    ]
+   ]
+  },
+  "US sectors": {
+   "view": "Defensives and communications lead; tech is still a third of the way back.",
+   "best": [
+    [
+     "XLV",
+     "Earnings comeback, top of 2027 growth estimates"
+    ],
+    [
+     "XLC",
+     "Revenue growth leader, 6% above trend"
+    ]
+   ],
+   "avoid": [
+    [
+     "XLE",
+     "Only sector expected to lose revenue and earnings in 2027"
+    ]
+   ]
+  },
+  "Industries & themes": {
+   "view": "A sharp split: health care and software recovering; anything tied to AI hardware, metals or rates still falling.",
+   "best": [
+    [
+     "IGV",
+     "Fear reversed, still below its high"
+    ],
+    [
+     "GRID",
+     "Bottleneck on sale, buy in stages"
+    ],
+    [
+     "MLPX",
+     "Steady, near its high"
+    ]
+   ],
+   "avoid": [
+    [
+     "KRE",
+     "Rate hikes, 21% off high"
+    ],
+    [
+     "CIBR",
+     "Great run, now extended: don't chase"
+    ]
+   ]
+  },
+  "Countries": {
+   "view": "Markets tied to AI hardware (Taiwan, Korea) fell hardest; India and the UK held up.",
+   "best": [
+    [
+     "INDA",
+     "Above trend, outside the AI trade"
+    ]
+   ],
+   "avoid": [
+    [
+     "EWT",
+     "Chip-heavy, 36% off high"
+    ],
+    [
+     "MCHI",
+     "Below trend, down for the year"
+    ]
+   ]
+  },
+  "Real assets": {
+   "view": "Everything here is falling, gold included. No buy for now.",
+   "best": [],
+   "avoid": [
+    [
+     "IBIT",
+     "Half off its high"
+    ],
+    [
+     "SLV",
+     "64% off its high"
+    ]
+   ]
+  },
+  "Bonds & diversifiers": {
+   "view": "With the Fed hiking, short and government-backed bonds beat long and corporate ones.",
+   "best": [
+    [
+     "SHY",
+     "Holds value, funds future buys"
+    ],
+    [
+     "MBB",
+     "Extra yield, government-backed"
+    ]
+   ],
+   "avoid": [
+    [
+     "TLT",
+     "Long bonds fall if hikes continue"
+    ],
+    [
+     "HYG",
+     "Little pay for the credit risk"
+    ]
+   ]
+  }
+ },
+ "sources": [
+  [
+   "FactSet: S&P 500 CY 2027 earnings preview (Dec 18, 2026)",
+   "https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4"
+  ],
+  [
+   "FactSet Earnings Insight (Dec 11, 2026)",
+   "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
+  ],
+  [
+   "IDEXX third-quarter results (Business Wire, Nov 2, 2026)",
+   "https://finviz.com/news/412969/idexx-laboratories-announces-third-quarter-results"
+  ],
+  [
+   "Trefis: What sent Illumina stock lower? (Nov 1, 2026)",
+   "https://www.trefis.com/stock/ilmn/articles2/621870/what-sent-illumina-stock-lower/2026-11-01"
+  ],
+  [
+   "Investing.com: sectors best positioned for 2027 (Dec 2026)",
+   "https://finance.yahoo.com/markets/stocks/articles/equity-sectors-look-best-positioned-144042994.html"
+  ],
+  [
+   "Edward Jones 2027 outlook",
+   "https://www.edwardjones.com/us-en/market-news-insights/stock-market-news/annual-market-outlook"
+  ],
+  [
+   "BlackRock weekly commentary (Dec 2026)",
+   "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary"
+  ],
+  [
+   "Morgan Stanley 2027 outlook",
+   "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027"
+  ],
+  [
+   "Standard Chartered Outlook 2027",
+   "https://www.sc.com/en/uploads/sites/66/content/docs/wm-outlook-2027-rebalancing-for-mid-cycle-11-december-2026.pdf"
+  ],
+  [
+   "Jefferies on cybersecurity in 2027 (Stocktwits)",
+   "https://stocktwits.com/news/equity/markets/cybersecurity-stocks-face-less-multiple-expansion-in-2027-jefferies-says-agentic-ai-offers-estimate-upside/cN589tsR9y0"
+  ],
+  [
+   "Benzinga: CIBR up 64% in 2026, security budget survey",
+   "https://www.benzinga.com/node/64302068"
+  ],
+  [
+   "Advisor Perspectives/Bloomberg: software estimates for 2027",
+   "https://www.advisorperspectives.com/articles/2026/04/15/wall-street-bottom-fishing-beaten-down-software-stocks?firm=bloomberg-news"
+  ],
+  [
+   "Shiller S&P 500 data (datasets/s-and-p-500)",
+   "https://github.com/datasets/s-and-p-500"
+  ]
  ]
 }

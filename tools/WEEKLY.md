@@ -78,6 +78,14 @@ You keep the views honest and the record growing:
   entry to `calls` in `data/calls.json` (`date`, `sym`, `side` add/cut, `what`, `why`), and if the
   model portfolio changed, add a new entry to `portfolios` (new `id`, `date`, `weights` summing to 100,
   same benchmark). **Never edit or delete a past call or portfolio**: the record is how we learn.
+- **Mondays, also:** refresh the forward-looking parts of `data/views.json`: `winners.candidates` (stage,
+  conviction, setup, proves right/wrong), `winners.not_now`, `groups` (view, best, avoid per ETF group),
+  `holdings` (why, risk, add/reduce signals), `sleeves` (stance, why, what would change it), `forward`
+  (latest FactSet Earnings Insight numbers) and `stage_lessons` if the stage table changed. Every number
+  must come from a source you read or from `data/live.json` / `data/history.json`; add new sources to `sources`.
+- **Mondays, also:** for the 5 S&P 500 stocks with the biggest 1-month moves (up or down) in `data/live.json`,
+  read one news source on why, and add a one-sentence note to `recent` in `data/drivers.json`
+  (`{"SYM": {"date": "Mon D", "text": "..."}}`). Say what was expected as well as what happened.
 - **First Monday of each month:** add an entry to `reviews` in `data/calls.json`: `date`, `score`
   (one sentence with the numbers from `live.json`: add calls vs S&P, cut calls vs S&P, model vs
   60/40), `learned` (2–4 lessons, each tied to specific calls, including sizing and changes of
