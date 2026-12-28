@@ -430,6 +430,52 @@
      ]
     ]
    }
+  },
+  {
+   "week": "2026-12-21",
+   "spx_wk": 1.8,
+   "news": {
+    "head": "Congress passes China chip curbs; Trump says he'll sign",
+    "why": "The House passed the Export Controls Modernization Act 331-0 on Dec 21 to limit China's access to advanced AI chips. Trump said on Dec 24 it \"can cause lots of problems\" but that he would not veto it, and Reuters reported Beijing was weighing retaliation.",
+    "src": [
+     [
+      "FinanceFeeds, Dec 25",
+      "https://financefeeds.com/amd-stock-481-friday-chip-bill-week-erases-third-of-rally-bull-620-bear-463/"
+     ],
+     [
+      "Kalkine, Dec 24",
+      "https://kalkine.com/news/general-news/president-says-he-will-sign-chip-export-bill-as-nvidia-nasdaqnvda-gains-and-broadcom-nasdaqavgo-slips"
+     ]
+    ]
+   },
+   "market": {
+    "sym": "SMH",
+    "name": "Chip stocks (SMH)",
+    "head": "Gave back the prior week's rally on the China chip bill",
+    "why": "Chip stocks fell while the S&P 500 rose, as Congress passed curbs on AI chip sales to China. AMD lost 6.2% and Micron 5.7%, undoing much of the previous week's rebound on hopes of more China sales.",
+    "close": 448.65,
+    "close_date": "2026-12-24",
+    "wk": -4.7
+   },
+   "verdict": null,
+   "surprise": {
+    "sym": "NFLX",
+    "name": "Netflix",
+    "wk": 6.6,
+    "tag": "Rose as tech stood still",
+    "head": "Netflix rose 6.6% in a week when the Nasdaq 100 barely moved",
+    "summary": "Netflix rose 6.6% to $65.59 for the holiday week, its seventh straight daily gain, while the Nasdaq 100 fund (QQQ) rose just 0.4% and chip stocks fell. No single piece of news drove it: the move lines up with bargain hunting after a long slide, as a Barron's piece called the stock's plunge a buying opportunity and Evercore reiterated its Outperform rating, citing Netflix's deal for US rights to the 2030 and 2034 World Cups. It tells us investors were willing to buy a beaten-down name with a clear growth story, since even after the run the stock is about 39% below its 52-week high and down about 30% for the year.",
+    "src": [
+     [
+      "Trefis, Dec 25",
+      "https://www.trefis.com/stock/nflx/articles/638609/netflix-stock-rides-a-7-day-winning-streak-to-a-12-gain/2026-12-25"
+     ],
+     [
+      "Finviz, Dec 21",
+      "https://finviz.com/news/435450/netflix-shares-edge-higher-as-barrons-highlights-valuation-and-evercore-assesses-fifa-world-cup-rights-agreement"
+     ]
+    ]
+   }
   }
  ]
 }
