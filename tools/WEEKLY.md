@@ -17,7 +17,7 @@ Otherwise append one object for the week that just ended (Monday's date as `week
  "news": {"head": "≤ 60 chars", "why": "1–2 sentences, facts only", "src": [["Outlet, date", "https://real-url"]]},
  "market": {"sym": "NVDA", "name": "Nvidia", "head": "≤ 55 chars, don't repeat name or %",
             "why": "1–2 sentences", "close": 123.45, "close_date": "YYYY-MM-DD", "wk": -12.3},
- "surprise": {"sym": "USO", "name": "US oil (USO)", "wk": -7.0, "tag": "≤ 28 chars, e.g. Fell as war fears eased",
+ "surprise": {"sym": "USO", "name": "US oil (USO)", "wk": -7.0, "close": 128.87, "close_date": "2026-12-11", "tag": "≤ 28 chars, e.g. Fell as war fears eased",
               "head": "one line",
               "summary": "one concise paragraph (2–4 sentences): what moved, why it was surprising, the main reason, and what it tells us",
               "src": [["Outlet, date", "https://real-url"]]},
@@ -107,3 +107,11 @@ You keep the views honest and the record growing:
 - Commit as `88clo <88clo@users.noreply.github.com>`, message "Daily update: <date>" (add "+ weekly log" on Mondays),
   ending with the attribution lines, and push to `main`.
 - Never commit `sources/`. Never add other claude.ai chat links.
+
+## Last step, every day: refresh the claude.ai copy of the hub
+
+The claude.ai copy can't load live data, so it shows what is built in. After committing:
+1. `python3 tools/build_hub.py /tmp/market-desk-hub.html` (also refreshes the built-in data in index.html; commit that too).
+2. Get the current version of artifact `0ffde6da-7b36-47d7-a975-440140c8b050` (get_artifact), then upload
+   `/tmp/market-desk-hub.html` as `index.html` with publish_files, passing that version as base_version.
+   If the tool isn't available in the run, skip this step and say so in the summary.
