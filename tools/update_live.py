@@ -160,7 +160,17 @@ def checkpoints(ok, fetch):
         if not all(s in ok for s in X['weights']): continue
         xr = sum(w / 100 * (1 + since(s, X['date']) / 100) for s, w in X['weights'].items())
         sh.append(dict(id=X['id'], name=X['name'], why=X['why'], ret=round((xr - 1) * 100, 1), vs_model=round((xr - pr) * 100, 1)))
-    out = dict(portfolio=P['id'], start=P['date'], bench=bm, today=today, days=n, next=nxt, next_days=N, port=port, rows=rows, shadows=sh)
+    others = {}
+    for r in V.get('scorecard', {}).get('rows', []):
+        t = r['etf']
+        if t in P['weights']: continue
+        if t not in ok or len(ok[t]) < 300:
+            h = fetch(t, '2y')
+            if h: ok[t] = h
+        if t in ok:
+            rel = since(t, P['date']) - b0; sd = _sd(_rel_series(ok, t, bm, max(n, 3)).values())
+            others[t] = dict(rel=round(rel, 1), price=price_sig(rel, sd))
+    out = dict(portfolio=P['id'], start=P['date'], bench=bm, today=today, days=n, next=nxt, next_days=N, port=port, rows=rows, shadows=sh, others=others)
     # Freeze a snapshot the first time each checkpoint date is reached, so grades can't be rewritten later.
     path = os.path.join(ROOT, 'data', 'checkpoints.json')
     snaps = json.load(open(path)) if os.path.exists(path) else []

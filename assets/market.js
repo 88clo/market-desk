@@ -349,6 +349,17 @@ window.MD = (function () {
   }
 
   /* ---------- ETF: why each holding, and best ideas inside each group ---------- */
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function sd(d) { return MON[+d.slice(5, 7) - 1] + ' ' + (+d.slice(8, 10)); }
+  function card(h, L, s) {
+    var mk = { met: '<i class="ok">\u2713</i>', missed: '<i class="no">\u2717</i>', pending: '' };
+    return '<div class="hc"><p class="hc-case">' + esc(h.case || h.why || '') + '</p>' +
+      (h.priced ? '<p class="hc-l"><b>Priced in</b>' + esc(h.priced) + '</p>' : '') +
+      (h.signposts ? '<table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
+        return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
+      '<p class="hc-l"><b class="no">Wrong if</b>' + esc(h.wrong || '') + '</p><p class="hc-l"><b>Why this fund</b>' + esc(h.vs || '') + '</p><p class="hc-l"><b>Today</b>' + live(L, s) + '</p></div>';
+  }
+
   function holdings(el, V, L, C) {
     var PS = C.portfolios, P = PS[PS.length - 1], prev = PS.length > 1 ? PS[PS.length - 2].weights : {}, Hd = V.holdings || {};
     var lp = (L.portfolios || []).filter(function (x) { return x.id === P.id; })[0];
@@ -362,12 +373,12 @@ window.MD = (function () {
       var h = Hd[s] || {}, e = L.etf[s] || {}, w = P.weights[s], d = w - (prev[s] || 0);
       var chg = !(s in prev) ? '<em class="new">new</em>' : d ? '<em class="' + (d > 0 ? 'up' : 'dn') + '">' + (d > 0 ? '+' : '\u2212') + Math.abs(d) + '</em>' : '';
       return '<details class="mh"><summary><span class="w">' + w + '%</span><span class="bar"><i style="width:' + (w / max * 100) + '%"></i></span><span class="t"><b>' + esc(s) + '</b> ' + esc(e.n || '') + ' ' + chg + '<small>' + esc(h.role || '') + '</small></span><span class="one">' + esc(first(h.why)) + '</span></summary>' +
-        '<dl>' + (h.priced ? '<dt>Priced in</dt><dd>' + esc(h.priced) + '</dd><dt>Our edge</dt><dd>' + esc(h.edge || '') + '</dd>' : '') + '<dt>Why it\u2019s here</dt><dd>' + esc(h.why || '') + '</dd><dt>Why this fund</dt><dd>' + esc(h.vs || '') + '</dd>' + (h.signposts ? '<dt>Signposts</dt><dd><ul class="sp">' + h.signposts.map(function (x) { return '<li class="' + x.status + '"><b>' + esc(x.what) + '</b> <small>by ' + esc(x.by) + '</small><br><span class="ok">Good: ' + esc(x.good) + '</span> \u00b7 <span class="no">Bad: ' + esc(x.bad) + '</span>' + (x.note ? '<br><i>' + esc(x.note) + '</i>' : '') + '</li>'; }).join('') + '</ul></dd>' : '') + '<dt>Main risk</dt><dd>' + esc(h.risk || '') + '</dd><dt class="ok">Add if</dt><dd>' + esc(h.add || '') + '</dd><dt class="no">Wrong if</dt><dd>' + esc(h.trim || '') + '</dd><dt>Today</dt><dd>' + live(L, s) + '</dd></dl></details>';
+        card(h, L, s) + '</details>';
     };
     el.innerHTML = '<p class="mh-sum">' + esc(P.why || '') + (gone.length ? ' Removed: ' + gone.map(function (s) { return esc(s) + ' (was ' + prev[s] + '%)'; }).join(', ') + '.' : '') +
       (lp && P.date < L.date ? ' Since ' + esc(P.date) + ': <b class="' + (lp.ret >= lp.bench ? 'up' : 'dn') + '">' + pc(lp.ret) + '</b> vs ' + pc(lp.bench) + ' for 60/40.' : '') + '</p>' +
       order.map(function (g) { var xs = syms.filter(function (s) { return (Hd[s] || {}).sleeve === g; }); return xs.length ? '<div class="mh-g"><h4>' + g + ' <span>' + tot(g) + '%</span></h4>' + xs.map(row).join('') + '</div>' : ''; }).join('') +
-      '<p class="md-cap">Tap a holding for the full reasoning, why this fund rather than a rival in its theme, and the fundamental signals to add or reduce. ' + esc(V.holdings_note || '') + '</p>';
+      '<p class="md-cap">Tap a holding for its 2027 case, what the price assumes, and the dated signposts we grade it on. ' + esc(V.holdings_note || '') + '</p>';
   }
 
 
@@ -534,21 +545,33 @@ window.MD = (function () {
   }
 
   function checks(el, V, L) {
-    var K = L.checks, X = V.checkpoints; if (!K || !X) return;
+    var K = L.checks, X = V.checkpoints, S = V.scorecard; if (!K || !X || !S) return;
     var cls = function (v) { return /Right|good|intact/.test(v) ? 'ok' : /Wrong|slipping/.test(v) ? 'no' : 'mid'; };
-    var pts = function (x) { return (x > 0 ? '+' : x < 0 ? '\u2212' : '') + Math.abs(x).toFixed(1); };
-    var p = K.port, dleft = Math.max(0, Math.round((new Date(K.next[0]) - new Date(K.today)) / 864e5));
-    var sig = function (r) { return '<span class="sgc">' + (r.met ? '<i class="ok">\u2713' + r.met + '</i>' : '') + (r.missed ? '<i class="no">\u2717' + r.missed + '</i>' : '') + (r.pending ? '<i>' + r.pending + ' due</i>' : '') + (r.overdue ? '<i class="no">' + r.overdue + ' overdue</i>' : '') + '</span>'; };
-    el.innerHTML = '<div class="ck-top"><div><small>Model vs ' + esc(K.bench) + ' since ' + esc(K.start) + '</small><b class="' + (p.rel >= 0 ? 'up' : 'dn') + '">' + pts(p.rel) + ' pts</b></div>' +
-      '<div><small>Noise by ' + esc(K.next[0]) + '</small><b>\u00b1' + (p.band != null ? p.band.toFixed(1) : '?') + ' pts</b></div>' +
+    var pts = function (x) { return x == null ? '\u2014' : (x > 0 ? '+' : x < 0 ? '\u2212' : '') + Math.abs(x).toFixed(1); };
+    var dot = function (n) { return n > 0 ? '<i class="sc-p">+</i>' : n < 0 ? '<i class="sc-m">\u2212</i>' : '<i class="sc-z">0</i>'; };
+    var vc = { 'Own': 'ow', 'Watch': 'nt', 'Avoid': 'uw', 'Hold elsewhere': 'nt' };
+    var byS = {}; K.rows.forEach(function (r) { byS[r.sym] = r; });
+    var p = K.port, dleft = Math.max(0, Math.round((new Date(K.next[0]) - new Date(K.today)) / 864e5)), band = p.band != null ? p.band.toFixed(1) : '?';
+    var nextOf = function (sym) { var h = (V.holdings || {})[sym] || {}; var d = (h.signposts || []).filter(function (x) { return x.status === 'pending'; }).sort(function (a, b) { return a.by < b.by ? -1 : 1; })[0]; return d ? sd(d.by) + ' \u00b7 ' + esc(d.what) : ''; };
+    var row = function (r) {
+      var c = byS[r.etf], o = (K.others || {})[r.etf], rel = c ? c.rel : o ? o.rel : null, pr = c ? c.price : o ? o.price : 'noise';
+      var sig = c ? '<span class="sgc">' + (c.met ? '<i class="ok">\u2713' + c.met + '</i>' : '') + (c.missed ? '<i class="no">\u2717' + c.missed + '</i>' : '') + '<small>' + nextOf(r.etf) + '</small></span>' : '';
+      return '<tr class="v-' + (vc[r.v] || 'nt') + '"><td><b>' + esc(r.t) + '</b><small>' + esc(r.etf) + (r.alt ? ' (or ' + esc(r.alt) + ')' : '') + '</small><p class="hide-s">' + esc(r.why.replace(/^(.*?[.!?])\s.*$/, '$1')) + '</p></td>' +
+        '<td class="dots hide-s">' + dot(r.e) + dot(r.x) + dot(r.p) + dot(r.c) + '</td>' +
+        '<td><span class="stn ' + (vc[r.v] || 'nt') + '">' + esc(r.v) + (r.w ? ' ' + r.w + '%' : '') + '</span></td>' +
+        '<td class="' + (pr === 'ahead' ? 'up' : pr === 'behind' ? 'dn' : 'mut') + '">' + pts(rel) + '</td>' +
+        '<td>' + (c ? '<span class="ck ' + cls(c.verdict) + '">' + esc(c.verdict) + '</span>' + sig : '<small class="mut">tracked only</small>') + '</td></tr>';
+    };
+    el.innerHTML = '<div class="ck-top"><div><small>Model vs ' + esc(K.bench) + ' since ' + sd(K.start) + '</small><b class="' + (p.rel >= 0 ? 'up' : 'dn') + '">' + pts(p.rel) + ' pts</b></div>' +
+      '<div><small>Noise band by ' + sd(K.next[0]) + '</small><b>\u00b1' + band + ' pts</b></div>' +
       '<div><small>Signposts</small><b>' + p.met + ' met \u00b7 ' + p.missed + ' missed</b></div>' +
-      '<div><small>Verdict today</small><b class="ck ' + cls(p.verdict) + '">' + esc(p.verdict) + '</b></div></div>' +
-      '<p class="an-sub">' + esc(X.intro) + ' Next checkpoint: <b>' + esc(K.next[1]) + ', ' + esc(K.next[0]) + '</b> (' + dleft + ' days). By then, a gap under \u00b1' + (p.band != null ? p.band.toFixed(1) : '?') + ' points against VOO is noise.</p>' +
-      '<div class="md-tw"><table class="md-ck"><thead><tr><th>Holding</th><th>vs VOO</th><th class="hide-s">Noise by ' + esc(K.next[0].slice(5)) + '</th><th>Signposts</th><th class="hide-s">Next signpost</th><th>Verdict</th></tr></thead><tbody>' +
-      K.rows.map(function (r) { return '<tr><td><b>' + esc(r.sym) + '</b> <small>' + r.w + '%</small></td><td class="' + (r.price === 'ahead' ? 'up' : r.price === 'behind' ? 'dn' : 'mut') + '">' + pts(r.rel) + '</td><td class="hide-s mut">\u00b1' + (r.band != null ? r.band.toFixed(1) : '?') + '</td><td>' + sig(r) + '</td><td class="hide-s"><small>' + esc(r.next || '\u2014') + '</small></td><td><span class="ck ' + cls(r.verdict) + '">' + esc(r.verdict) + '</span></td></tr>'; }).join('') +
-      '</tbody></table></div>' +
-      '<h4 class="ck-h">Did we pick the right funds and themes?</h4><ul class="ck-sh">' + (K.shadows || []).map(function (x) { return '<li><b>' + esc(x.name) + '</b> <span class="' + (x.vs_model > p.band ? 'dn' : x.vs_model < -p.band ? 'up' : 'mut') + '">' + pts(x.vs_model) + ' pts vs our model</span><small>' + esc(x.why) + '</small></li>'; }).join('') + '</ul>' +
-      '<details class="ck-rule"><summary>How a verdict is reached</summary><p><b>Price</b> counts only when the gap against VOO is bigger than one standard deviation of the fund\u2019s own gaps over the same number of days in the past year; otherwise it is noise. <b>Signposts</b> are the dated events on each holding, marked met or missed at the monthly review. Both good: right direction. Both bad: wrong direction. Price up but signposts missed: up, but thesis slipping (luck, not skill). Price down but signposts met: lagging, thesis intact (hold). Under two weeks in, or nothing decided yet: too early. Wrong direction at two checkpoints in a row, or a \u201cwrong if\u201d result, means the position is cut.</p></details>';
+      '<div><small>Verdict \u00b7 next check ' + sd(K.next[0]) + ' (' + dleft + 'd)</small><b class="ck ' + cls(p.verdict) + '">' + esc(p.verdict) + '</b></div></div>' +
+      '<p class="an-sub">' + esc(S.intro) + ' ' + esc(X.intro) + ' By ' + sd(K.next[0]) + ', a model gap under \u00b1' + band + ' points is noise.</p>' +
+      '<div class="md-tw"><table class="md-sc md-one"><thead><tr><th>Theme</th><th class="hide-s" title="Earnings \u00b7 Price \u00b7 Policy \u00b7 Crowding">E P Po C</th><th>Verdict</th><th title="Points vs VOO since the model started; coloured only beyond noise">vs VOO</th><th>Grade \u00b7 next signpost</th></tr></thead><tbody>' +
+      S.rows.map(row).join('') + '</tbody></table></div>' +
+      '<p class="ck-sh">' + (K.shadows || []).map(function (x) { return '<span><b>' + esc(x.name) + ':</b> <span class="' + (x.vs_model > (p.band || 0) ? 'dn' : x.vs_model < -(p.band || 0) ? 'up' : 'mut') + '">' + pts(x.vs_model) + ' pts vs our model</span></span>'; }).join(' \u00b7 ') + ' \u2014 if either leads by more than noise at two checkpoints, our fund or theme choices are off.</p>' +
+      '<details class="ck-rule"><summary>How views are built and graded</summary><ol class="fw6">' + (V.framework ? V.framework.steps.map(function (x) { return '<li><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('') : '') + '</ol>' +
+      '<p><b>Scores:</b> E earnings, P price (what is assumed), Po policy, C crowding; + helps, 0 neutral, \u2212 hurts. <b>Price grade</b> counts only beyond one standard deviation of the fund\u2019s own gaps against VOO over the same span in the past year. <b>Signposts</b> are marked met or missed on their date, with the number and source. Both good: right direction. Both bad: wrong direction. Price up but signposts missed: up, thesis slipping. Price down but signposts met: lagging, thesis intact. Wrong direction at two checkpoints in a row, or a \u201cwrong if\u201d result, cuts the position.</p></details>';
   }
 
   function mount(root, L, V, C, N, H, DR, LG) {
@@ -575,8 +598,6 @@ window.MD = (function () {
     try { if (q('mdLessons')) lessonsPageWired(q('mdLessons'), LG, L, H, C); } catch (e) { console.error(e); }
     try { if (q('mdStrip')) lessonStrip(q('mdStrip'), LG, root.getAttribute('data-view')); } catch (e) { console.error(e); }
     try { if (q('mdHold')) holdings(q('mdHold'), V, L, C); } catch (e) { console.error(e); }
-    try { if (q('mdScore')) scorecard(q('mdScore'), V, L); } catch (e) { console.error(e); }
-    try { if (q('mdFw')) framework(q('mdFw'), V); } catch (e) { console.error(e); }
     try { if (q('mdCheck')) checks(q('mdCheck'), V, L); } catch (e) { console.error(e); }
   }
   return { mount: mount };
