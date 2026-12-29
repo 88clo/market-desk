@@ -180,3 +180,13 @@ The claude.ai copy can't load live data, so it shows what is built in. After com
    version: spx.html -> 8ca3e439-4c17-4710-8066-5a2718dcdb9b, downturn.html -> 6fd802f2-e051-4fb3-8c6e-8a6976d20952,
    etf.html -> cb4d69ad-3ec2-4ac8-a8e1-2249d63e52b0, lessons.html -> 09692fd4-743a-4649-993f-ea765482d345, each as `index.html`. If a copy's current version was not
    made by this daily update (someone edited it in claude.ai), skip that copy and say so in the summary.
+
+### 2d. The view framework and monthly checkpoints
+
+Every holding in the growth model answers six questions in data/views.json `holdings`: `priced` (what the price assumes, in numbers), `edge` (where we differ and why; no edge, no position), `signposts` (2+ dated, checkable events, each with `good` and `bad`), `trim` (wrong if), `vs` (why this fund beats its rival), and the checkpoint grade, which update_live.py computes into live.json `checks`.
+
+- **Daily:** run `python3 tools/check_views.py`. It fails on a missing field, an overdue signpost, a met/missed mark without a note, or a holding with no signpost due in the next 90 days. Fix before committing.
+- **When a signpost's date passes:** set `status` to `met` or `missed` and write a one-line `note` with the number and its source (for example "TSMC guided 2027 capex $52bn vs $48bn in 2026 (Reuters, Jan 15)"). Never change `good`/`bad` after the fact.
+- **Each new signpost** replaces a resolved one so every holding keeps one due within 90 days. Signposts are forward events (results, data releases, policy decisions), never past returns.
+- **Checkpoints** (views.json `checkpoints.dates`): update_live.py freezes a snapshot into data/checkpoints.json the first run on or after each date. Never edit snapshots. Wrong direction at two checkpoints in a row, or a "wrong if" result, means a new dated portfolio that cuts the position.
+- **Shadows** (calls.json `shadows`): rival funds and the watch list, tracked from the same date. If either beats the model by more than the noise band for two checkpoints, say so in the review and re-score the scorecard.

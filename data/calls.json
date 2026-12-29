@@ -430,5 +430,43 @@
     "Added power-grid equipment (GRID), bought in stages: the physical bottleneck behind AI is on sale after falling with AI stocks."
    ]
   }
+ ],
+ "shadows": [
+  {
+   "id": "rivals-2026-12-29",
+   "name": "Same model, rival funds",
+   "date": "2026-12-29",
+   "weights": {
+    "SOXX": 18,
+    "SKYY": 12,
+    "PAVE": 12,
+    "EWJ": 12,
+    "IHI": 12,
+    "AMLP": 10,
+    "EWY": 8,
+    "XBI": 8,
+    "CPER": 8
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "Tests fund choice: the same themes and weights, each through its closest rival."
+  },
+  {
+   "id": "watch-2026-12-29",
+   "name": "Watch list, equal weight",
+   "date": "2026-12-29",
+   "weights": {
+    "WTAI": 20,
+    "CIBR": 20,
+    "URA": 20,
+    "SHLD": 20,
+    "INDA": 20
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "Tests theme choice: the themes we passed on. If these win by more than noise for two checkpoints, our selection is off."
+  }
  ]
 }

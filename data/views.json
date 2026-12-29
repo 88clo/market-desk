@@ -364,7 +364,27 @@
    "vs": "Not biotech (IBB), 2026’s best health fund at +30%: it rides on trial results. XLV also owns the insurers and drugmakers where the earnings recovery is happening.",
    "risk": "Binding drug-price controls, or insurers’ medical costs rising again.",
    "add": "Late-January reports beat and 2027 guidance holds at the big insurers and drugmakers.",
-   "trim": "Price-control legislation advances, or insurers cut guidance."
+   "trim": "Price-control legislation advances, or insurers cut guidance.",
+   "priced": "Under-owned after two years of drug-pricing fear; the sector lagged the S&P for most of that time.",
+   "edge": "Earnings are recovering and expected to co-lead 2027 growth, while the policy fear is already in the price.",
+   "signposts": [
+    {
+     "what": "Company guidance at the J.P. Morgan Healthcare Conference",
+     "by": "2027-01-20",
+     "good": "2027 guidance at or above estimates",
+     "bad": "Guidance cut",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Drug-pricing policy news",
+     "by": "2027-02-28",
+     "good": "No new broad price rule",
+     "bad": "New broad price controls",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "MLPX": {
    "sleeve": "Real assets",
@@ -373,7 +393,27 @@
    "vs": "Not energy producers (XLE): they live on the oil price, and energy is the one sector expected to see earnings fall in 2027. Not AMLP: it is taxed as a corporation, which drags returns.",
    "risk": "A recession that cuts volumes, or an oil glut that slows drilling.",
    "add": "US gas output and LNG exports keep setting records; companies raise payouts.",
-   "trim": "Volumes fall for two quarters, or payouts are cut."
+   "trim": "Volumes fall for two quarters, or payouts are cut.",
+   "priced": "Priced partly as an oil play, though fees on volume, not oil prices, drive profits.",
+   "edge": "Gas volumes for LNG exports and data-center power grow whatever oil does.",
+   "signposts": [
+    {
+     "what": "Pipeline Q4 results",
+     "by": "2027-02-28",
+     "good": "Volumes up; payouts raised",
+     "bad": "Volume guidance cut",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "US LNG export volumes",
+     "by": "2027-03-31",
+     "good": "New records as terminals ramp up",
+     "bad": "Start-up delays",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "GRID": {
    "sleeve": "AI build-out",
@@ -382,7 +422,27 @@
    "vs": "Not broad infrastructure (PAVE) or industrials (XLI): they mix in construction, airlines and defense. GRID is the pure electrification bet.",
    "risk": "It trades as an AI bet: if Big Tech cuts spending, orders slow.",
    "add": "Big Tech holds 2027 capex in late January; utilities raise grid budgets; backlogs keep growing.",
-   "trim": "Capex guidance cut, or backlogs shrink for two quarters."
+   "trim": "Capex guidance cut, or backlogs shrink for two quarters.",
+   "priced": "About 26× earnings and about 20% below its high: priced for a pause in data-center building.",
+   "edge": "Grid backlogs run for years and utilities are still raising spending; the shortage is physical, not a mood.",
+   "signposts": [
+    {
+     "what": "Eaton, GE Vernova and Quanta Q4 results",
+     "by": "2027-02-15",
+     "good": "Orders and backlog at records",
+     "bad": "Orders fall from a year earlier",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Utility 2027 spending plans on Q4 calls",
+     "by": "2027-02-28",
+     "good": "Plans raised",
+     "bad": "Plans cut",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "IGV": {
    "sleeve": "AI build-out",
@@ -391,7 +451,27 @@
    "vs": "Not cybersecurity (CIBR), 2026’s best theme at +69%: that fear has already reversed, and the fund sits at a record high far above its trend.",
    "risk": "Big vendors cut seats or guidance, or a new AI product restarts the selloff.",
    "add": "February reports show steady renewals and AI add-on revenue.",
-   "trim": "Seat cuts or guidance cuts at the large vendors."
+   "trim": "Seat cuts or guidance cuts at the large vendors.",
+   "priced": "About 35× earnings and flat in 2026 after its worst quarter against the S&P on record: priced for AI to replace software seats.",
+   "edge": "Estimates held through the fear. If AI adds revenue rather than replacing it, earnings keep compounding and the discount closes.",
+   "signposts": [
+    {
+     "what": "Microsoft, ServiceNow and SAP Q4 results",
+     "by": "2027-02-05",
+     "good": "Subscription growth steady or faster; AI products adding revenue",
+     "bad": "Guidance cut citing AI replacing seats",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Salesforce and Workday Q4 results",
+     "by": "2027-03-10",
+     "good": "Bookings hold up",
+     "bad": "Bookings slow again",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "SMH": {
    "sleeve": "AI build-out",
@@ -400,7 +480,35 @@
    "vs": "Not Korea or Taiwan funds: the same chip bet with more currency and political risk.",
    "risk": "Big Tech cuts AI spending, new export rules, or memory prices roll over.",
    "add": "Late-January reports hold or raise 2027 capex, and memory prices keep rising.",
-   "trim": "Big Tech cuts 2027 capex, chipmakers build inventory, or export rules widen. Also cap AI-linked holdings at half the portfolio."
+   "trim": "Big Tech cuts 2027 capex, chipmakers build inventory, or export rules widen. Also cap AI-linked holdings at half the portfolio.",
+   "priced": "About 21× earnings and a third below its high: the price assumes AI spending slows in 2027.",
+   "edge": "Hyperscalers still plan more capex in 2027, and Nvidia and Micron carry about half of the S&P’s expected 2027 earnings growth.",
+   "signposts": [
+    {
+     "what": "TSMC Q4 results and 2027 capex plan",
+     "by": "2027-01-20",
+     "good": "Capex guided at or above 2026",
+     "bad": "Capex cut, or weaker AI demand comments",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Microsoft, Alphabet, Amazon and Meta Q4 results",
+     "by": "2027-02-10",
+     "good": "2027 capex plans held or raised",
+     "bad": "Any of the four cuts 2027 capex",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Nvidia Q4 results",
+     "by": "2027-03-05",
+     "good": "Guidance above estimates",
+     "bad": "Guidance below estimates",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "DXJ": {
    "sleeve": "Growth beyond AI",
@@ -409,16 +517,80 @@
    "vs": "Not EWJ: in 2026 the weak yen took about 13 points off an unhedged holder (EWJ +12%, DXJ +25%). Hedging also earns roughly the 3-point gap between US and Japanese interest rates. If the yen strengthens sharply, EWJ would do better.",
    "risk": "A sharp yen rally (it hurts exporters, which DXJ leans toward) or faster Bank of Japan hikes.",
    "add": "2027 estimates keep rising and buybacks keep growing.",
-   "trim": "Estimates are cut for two quarters, or the Bank of Japan tightens faster than wages grow."
+   "trim": "Estimates are cut for two quarters, or the Bank of Japan tightens faster than wages grow.",
+   "priced": "About 15× earnings against 22× for VOO, with global funds underweight Japan.",
+   "edge": "Analysts expect Japanese earnings to keep rising in 2027 as governance reform pushes record buybacks, and JPMorgan expects a stable to modestly stronger yen; the hedge removes the currency either way.",
+   "signposts": [
+    {
+     "what": "Bank of Japan January meeting",
+     "by": "2027-01-31",
+     "good": "Gradual path; yen steady",
+     "bad": "Surprise move that sends the yen sharply higher",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Japan Oct–Dec earnings season",
+     "by": "2027-02-20",
+     "good": "Full-year guidance raised; buybacks at records",
+     "bad": "Guidance cut",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Spring wage talks, first tally",
+     "by": "2027-03-20",
+     "good": "Wage gains at least as big as last year",
+     "bad": "Smaller gains",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "EWY": {
    "sleeve": "AI build-out",
    "role": "Memory, at a low price",
-   "why": "SK hynix and Samsung make up about 42% of the fund, and memory is the tightest part of the AI supply chain. It trades near 7× trailing earnings after falling about 24% since October.",
+   "why": "SK hynix and Samsung make up about 42% of the fund, and memory is the tightest part of the AI supply chain. The fund is about 40% below its June high, near 4× forward earnings.",
    "vs": "Not Taiwan (EWT): that is a bet on one company, TSMC, which SMH already holds. EWY adds memory exposure SMH holds little of.",
-   "risk": "Memory is cyclical: a low P/E at peak earnings can be a trap if prices turn. Also currency and North Korea risk.",
-   "add": "Memory contract prices keep rising into 2027.",
-   "trim": "Memory prices fall for a quarter, or hyperscalers cut orders."
+   "risk": "Memory is cyclical: a low P/E on peak earnings is the classic trap, and memory stocks usually fall before prices do. Also export rules, currency and North Korea.",
+   "add": "Q1 contract prices rise and Samsung’s Q4 memory profit beats.",
+   "trim": "Falling spot prices spread to contract prices, or AI memory orders are delayed.",
+   "priced": "About 4× forward earnings, with Samsung and SK hynix down 50–60% from June: priced for 2027 to be the earnings peak, with a sharp fall after.",
+   "edge": "JPMorgan expects DRAM prices up 38% in 2027 and Omdia 41%, with AI memory sold out for the year. If the peak comes late in 2027 rather than early, earnings beat what the price implies.",
+   "signposts": [
+    {
+     "what": "Samsung Q4 preliminary results",
+     "by": "2027-01-10",
+     "good": "Memory profit at or above estimates",
+     "bad": "Miss on weaker memory prices",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Q1 DRAM contract prices",
+     "by": "2027-01-31",
+     "good": "Up from Q4",
+     "bad": "Flat or down",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "SK hynix Q4 results and AI memory orders",
+     "by": "2027-01-31",
+     "good": "2027 AI memory output sold, prices firm",
+     "bad": "Customers delay or cut orders",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "US chip export rule, final text",
+     "by": "2027-03-31",
+     "good": "AI memory sales to China not covered",
+     "bad": "AI memory sales to China banned",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "IBB": {
    "sleeve": "Growth beyond AI",
@@ -427,7 +599,27 @@
    "vs": "Not small biotech (XBI): IBB’s companies already earn money, so one failed trial matters less.",
    "risk": "Drug-price controls, or a rate rise that hits funding.",
    "add": "Deal announcements and FDA approvals keep coming.",
-   "trim": "Price-control legislation advances."
+   "trim": "Price-control legislation advances.",
+   "priced": "Up about 30% in 2026: priced for takeovers to keep coming.",
+   "edge": "Big drugmakers lose patents on major drugs later this decade and must buy growth, so deal volume should rise, not fall.",
+   "signposts": [
+    {
+     "what": "Takeovers around the J.P. Morgan conference",
+     "by": "2027-01-31",
+     "good": "Several deals of $1bn or more",
+     "bad": "Few or none",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "FDA approval pace",
+     "by": "2027-03-31",
+     "good": "Approvals on schedule",
+     "bad": "Delays from staffing or policy",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   },
   "COPX": {
    "sleeve": "Real assets",
@@ -436,7 +628,35 @@
    "vs": "Not physical copper (CPER): the miners add operating leverage, so they rise more when the copper price does.",
    "risk": "A China slowdown or a global recession drops the copper price, and miners fall harder.",
    "add": "Copper inventories keep falling and the price holds above its 2026 lows.",
-   "trim": "China demand weakens or the copper price breaks lower."
+   "trim": "China demand weakens or the copper price breaks lower.",
+   "priced": "About 11× earnings after falling about 30% since October: priced for a demand slowdown.",
+   "edge": "New mines take a decade to build, and grid and data-center demand keeps the market tight.",
+   "signposts": [
+    {
+     "what": "Copper price",
+     "by": "2027-01-29",
+     "good": "Holds above its December low",
+     "bad": "Breaks to a new low",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "Miners’ 2027 output guidance",
+     "by": "2027-02-28",
+     "good": "Flat or lower output: supply stays tight",
+     "bad": "Sharply higher output",
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "what": "China Jan–Feb demand data",
+     "by": "2027-03-20",
+     "good": "Imports and grid spending steady",
+     "bad": "Clear drop",
+     "status": "pending",
+     "note": ""
+    }
+   ]
   }
  },
  "groups": {
@@ -909,7 +1129,7 @@
     "c": 0,
     "v": "Own",
     "w": 8,
-    "why": "SK hynix and Samsung are 42% of the fund, and memory is the tightest part of the AI supply chain. About 7× trailing earnings, but those are boom-time earnings: sized small for that reason."
+    "why": "Cheap, not distressed: about 4× forward earnings with net-cash balance sheets and rising profits. The price already assumes the memory cycle peaks in 2027; forecasters see 2027 prices up about 40%. Sized small because cycles turn fast."
    },
    {
     "t": "Large biotech",
@@ -1045,5 +1265,62 @@
    }
   ]
  },
- "sleeves_note": "Model weights are for the growth portfolio (beat VOO), which holds no bonds; the stances for bonds, cash and hedges apply to your safer money."
+ "sleeves_note": "Model weights are for the growth portfolio (beat VOO), which holds no bonds; the stances for bonds, cash and hedges apply to your safer money.",
+ "framework": {
+  "title": "Every view answers six questions",
+  "steps": [
+   [
+    "Priced in",
+    "What the price already assumes, in numbers."
+   ],
+   [
+    "Our edge",
+    "Where we differ, and why. No difference, no position: just own VOO."
+   ],
+   [
+    "Signposts",
+    "Two or more dated, checkable events in the next 90 days."
+   ],
+   [
+    "Wrong if",
+    "The result that ends the case, set before we know it."
+   ],
+   [
+    "Best fund",
+    "Why this fund beats its closest rival; the rival is tracked."
+   ],
+   [
+    "Checkpoint",
+    "Each month: price vs VOO beyond noise, plus signposts met or missed."
+   ]
+  ],
+  "rules": [
+   "Reasons look forward: last year’s return is context, never the case.",
+   "A view with no signpost due in the next 90 days is stale: rewrite it or drop it.",
+   "Changes are new dated portfolios, never edits, so the record stays honest."
+  ]
+ },
+ "checkpoints": {
+  "portfolio": "model-2026-12-29b",
+  "bench": "VOO",
+  "dates": [
+   [
+    "2027-01-29",
+    "1 month"
+   ],
+   [
+    "2027-03-31",
+    "Q1"
+   ],
+   [
+    "2027-06-30",
+    "Half year"
+   ],
+   [
+    "2027-12-31",
+    "Full year"
+   ]
+  ],
+  "intro": "Each month we grade every holding two ways: its return against VOO, counted only when it is bigger than the fund’s normal noise, and whether its dated signposts went our way. Price alone after a few weeks is mostly noise; signposts are the early read."
+ }
 }

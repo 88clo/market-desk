@@ -83,6 +83,94 @@ def stats(p):
             'up': 1 if last > ma200 and ma50 > ma200 else 0}
 
 
+def _rel_series(ok, a, b, n):
+    """n-trading-day returns of a minus b, in points, over the stored history (overlapping windows, step n//3)."""
+    A = dict(ok[a]); B = dict(ok[b]); ds = [d for d, _ in ok[a] if d in B]
+    return {ds[i]: ((A[ds[i]] / A[ds[i - n]]) - (B[ds[i]] / B[ds[i - n]])) * 100 for i in range(n, len(ds), max(1, n // 3))}
+
+
+def _sd(xs):
+    xs = list(xs)
+    if len(xs) < 4: return None
+    m = sum(xs) / len(xs)
+    return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5
+
+
+def _verdict(price, met, missed, n):
+    f = met - missed
+    if n < 10 and f >= 0 and price != 'behind':
+        return 'Too early' if f == 0 else 'Early signs good'
+    if price == 'ahead' and f >= 0: return 'Right direction'
+    if price == 'behind' and f <= 0: return 'Wrong direction'
+    if price == 'ahead' and f < 0: return 'Up, but thesis slipping'
+    if price == 'behind' and f > 0: return 'Lagging, thesis intact'
+    if f > 0: return 'Early signs good'
+    if f < 0: return 'Thesis slipping'
+    return 'Too early'
+
+
+def checkpoints(ok, fetch):
+    """Grade the growth model each month: price vs the benchmark beyond its own noise, plus dated signposts."""
+    V = json.load(open(os.path.join(ROOT, 'data', 'views.json'))); C = json.load(open(os.path.join(ROOT, 'data', 'calls.json')))
+    K = V.get('checkpoints')
+    if not K: return None
+    P = [x for x in C['portfolios'] if x['id'] == K['portfolio']][0]; bm = K['bench']
+    for s in list(P['weights']) + [bm] + [t for sh in C.get('shadows', []) for t in sh['weights']]:
+        if s not in ok or len(ok[s]) < 300:
+            h = fetch(s, '2y')
+            if h: ok[s] = h
+    today = ok[bm][-1][0]
+    n = sum(1 for d, _ in ok[bm] if d > P['date'])
+    nxt = next((c for c in K['dates'] if c[0] >= today), K['dates'][-1])
+    import datetime as _d
+    bd = lambda a, b: sum(1 for k in range((_d.date.fromisoformat(b) - _d.date.fromisoformat(a)).days) if (_d.date.fromisoformat(a) + _d.timedelta(k + 1)).weekday() < 5)
+    N = max(5, int(bd(P['date'], nxt[0]) * 0.96))
+    def since(s, start):
+        h = ok[s]; at = [x for x in h if x[0] <= start]
+        return (h[-1][1] / at[-1][1] - 1) * 100
+    def price_sig(rel, sd):
+        if sd is None or n < 3: return 'noise'
+        return 'ahead' if rel >= sd else 'behind' if rel <= -sd else 'noise'
+    b0 = since(bm, P['date']); rows = []; win_n = {}; win_N = {}
+    for s, w in sorted(P['weights'].items(), key=lambda x: -x[1]):
+        if s not in ok: continue
+        r = since(s, P['date']); rel = r - b0
+        sn = _rel_series(ok, s, bm, max(n, 3)); sN = _rel_series(ok, s, bm, N); win_n[s] = sn; win_N[s] = sN
+        sd = _sd(sn.values()); sdN = _sd(sN.values())
+        sp = (V['holdings'].get(s) or {}).get('signposts', [])
+        met = sum(1 for x in sp if x['status'] == 'met'); missed = sum(1 for x in sp if x['status'] == 'missed')
+        due = sorted([x for x in sp if x['status'] == 'pending'], key=lambda x: x['by'])
+        ps = price_sig(rel, sd)
+        rows.append(dict(sym=s, w=w, ret=round(r, 1), rel=round(rel, 1), sd=round(sd, 1) if sd else None, band=round(sdN, 1) if sdN else None,
+                         price=ps, met=met, missed=missed, pending=len(due), next=(due[0]['what'] + ' (by ' + due[0]['by'] + ')') if due else None,
+                         overdue=sum(1 for x in due if x['by'] < today), verdict=_verdict(ps, met, missed, n)))
+    def combo(series_by_sym, weights):
+        common = set.intersection(*[set(v) for v in series_by_sym.values()]) if series_by_sym else set()
+        tw = sum(weights.get(s, 0) for s in series_by_sym)
+        return _sd(sum(series_by_sym[s][d] * weights[s] / tw for s in series_by_sym) for d in sorted(common))
+    pr = sum(w / 100 * (1 + since(s, P['date']) / 100) for s, w in P['weights'].items() if s in ok)
+    prel = (pr - 1) * 100 - b0
+    psd = combo(win_n, P['weights']); psdN = combo(win_N, P['weights'])
+    met = sum(x['met'] for x in rows); missed = sum(x['missed'] for x in rows)
+    pp = price_sig(prel, psd)
+    port = dict(ret=round((pr - 1) * 100, 1), bench=round(b0, 1), rel=round(prel, 1), sd=round(psd, 1) if psd else None, band=round(psdN, 1) if psdN else None,
+                price=pp, met=met, missed=missed, verdict=_verdict(pp, met, missed, n))
+    sh = []
+    for X in C.get('shadows', []):
+        if not all(s in ok for s in X['weights']): continue
+        xr = sum(w / 100 * (1 + since(s, X['date']) / 100) for s, w in X['weights'].items())
+        sh.append(dict(id=X['id'], name=X['name'], why=X['why'], ret=round((xr - 1) * 100, 1), vs_model=round((xr - pr) * 100, 1)))
+    out = dict(portfolio=P['id'], start=P['date'], bench=bm, today=today, days=n, next=nxt, next_days=N, port=port, rows=rows, shadows=sh)
+    # Freeze a snapshot the first time each checkpoint date is reached, so grades can't be rewritten later.
+    path = os.path.join(ROOT, 'data', 'checkpoints.json')
+    snaps = json.load(open(path)) if os.path.exists(path) else []
+    for d, lab in K['dates']:
+        if today >= d and not any(x['date'] == d and x['portfolio'] == P['id'] for x in snaps):
+            snaps.append(dict(date=d, label=lab, portfolio=P['id'], taken=today, port=port, rows=[{k: r[k] for k in ('sym', 'rel', 'price', 'met', 'missed', 'verdict')} for r in rows], shadows=sh))
+    json.dump(snaps, open(path, 'w'), indent=1)
+    return out
+
+
 def main():
     D = json.load(open(os.path.join(ROOT, 'data', 'spx_names.json')))  # [[sym, name, sector], ...]
     stocks = [r[0] for r in D]
@@ -143,9 +231,10 @@ def main():
             legs = {s: round((ok[s][-1][1] / [x for x in ok[s] if x[0] <= P['date']][-1][1] - 1) * 100, 1) for s in P['weights'] if s in ok}
             bl = ' / '.join(('%d%% %s' % (w, k)) if w != 100 else k for k, w in P['bench'].items())
             port.append(dict(id=P['id'], name=P['name'], date=P['date'], ret=pr, bench=br, bench_label=bl, legs=legs))
+    chk = checkpoints(ok, fetch)
     history()
     out = {'asof': dt.datetime.now(NY).isoformat(timespec='minutes'), 'date': spx[-1][0], 'gauges': g,
-           'etf': E, 'stocks': S, 'track': track, 'portfolios': port}
+           'etf': E, 'stocks': S, 'track': track, 'portfolios': port, 'checks': chk}
     json.dump(out, open(os.path.join(ROOT, 'data', 'live.json'), 'w'), separators=(',', ':'))
     print('wrote live.json', g['spx'], 'breadth', breadth, 'track', len(track))
 
