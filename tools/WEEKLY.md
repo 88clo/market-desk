@@ -36,35 +36,53 @@ Otherwise append one object for the week that just ended (Monday's date as `week
   Universe to scan: NVDA MSFT AAPL GOOGL AMZN META AVGO TSLA BRK-B JPM LLY V WMT ORCL XOM MA NFLX COST UNH PLTR AMD JNJ HD BAC ABBV MU, and QQQ IWM SMH XBI XLP XLE XLF XLV TLT GLD USO EWJ EEM BTC-USD.
 - Leave `verdict` null. Verdicts are filled at year-end with the owner ({"call": "Mattered"|"Faded"|"Mixed", "note": "..."}).
 
-## 2. Every day: refresh 3–4 notes in `data/brief.json` (Worth knowing)
+## 2. Every day: refresh exactly 3–4 notes in `data/brief.json` (Worth knowing)
 
-Keep the file's shape and keep about 12–14 `items` in all. Each item has `cat`, `g`, `head` (≤ 60 chars),
-`hook` (1–2 sentences), `deep` (one paragraph on the surprising, human angle), `ask` (a question that
-starts a real conversation), `src` ([name, url] pairs) and `updated` (the date it was written, YYYY-MM-DD).
+**Who it's for:** a CEO. Each note should be the story a chief executive would bring up with a board,
+a peer CEO or an investor this week: it changes the business, policy, market, geopolitical or technology
+picture, or it is the conversation everyone in senior business circles is having. Prefer consequence over
+charm. Skip local color, festivals, quirky studies, minor sports results and small human-interest items
+unless they carry a big business or policy point. Inside each section, ask "what here would a CEO be
+expected to know about?" (for Sports: the business of sport, a major deal, a league-wide change, or a
+genuinely historic result; for Film/Stage/Books: the industry, a big deal or a cultural moment everyone
+is discussing; for New York: city economy, policy, real estate, big employers, the mayor).
 
-- Pick 3–4 sections to refresh: those whose item has the oldest `updated` date first (rotation),
-  but jump the queue for a section with major news since yesterday. Replace those items (one per section);
-  leave every other item exactly as it is. Set each new item's `updated` to today, and set the file's
-  `date` to today and `label` (e.g. "Mon, Dec 21").
-- The page marks items with the newest `updated` date as New, so only today's items may carry today's date.
-- Save effort: start from the section's usual outlet below (one page read), pick its most talk-worthy story
-  from the last 1–3 days, then read at most one or two more pages for the human angle. About 3 page reads
-  per note; never broad searching across the web.
+Each item has `cat`, `g`, `head` (≤ 60 chars), `hook` (1–2 sentences), `deep` (one paragraph: why it
+matters, the non-obvious angle, what to watch), `ask` (a question that starts a real conversation),
+`src` ([name, url] pairs) and `updated` (YYYY-MM-DD). Keep the file's shape and every section in it.
 
-| Section (`cat`, `g`) | Start here |
+**Follow these steps in order. Do not skip the check.**
+
+1. Run `python3 tools/check_brief.py plan`. It prints the 4 oldest sections (the default picks) and the
+   date of every note. You may swap at most one pick for a section with truly major news since yesterday.
+   Write down your 3–4 picks before reading any news.
+2. For each pick only: read the section's usual outlet below (one page), choose its most consequential
+   story from the last 1–3 days, then read at most two more pages (the original source, a second outlet).
+   About 3 page reads per note. No broad web searching. Never research a section you did not pick.
+3. Replace only those 3–4 items, one per section, with `updated` set to today. Leave every other item
+   byte-for-byte unchanged, including its `updated` date. Set the file's `date` and `label` to today.
+4. Run `python3 tools/check_brief.py verify`. It compares with the last committed version and fails if
+   more than 4 notes changed, if an unchanged note's date moved, or if a section disappeared. If it fails,
+   fix the file; do not commit until it passes.
+
+| Section (`cat`, `g`) | Start here (free to read) |
 |---|---|
-| Money (money), Energy (world) | Reuters, AP business |
-| World (world) | BBC News, Reuters world |
-| Politics (pol) | AP politics, Politico |
-| New York (city) | Gothamist, THE CITY |
-| Tech, Science, Health, Climate (sci) | The Verge or Ars Technica; Quanta or Science News; STAT; Inside Climate News or Carbon Brief |
-| Books, Film, Stage, other culture (cult) | Lit Hub; Variety; Playbill |
-| Sports (sport) | AP sports |
+| Money (money) | Reuters business, AP business, CNBC |
+| Energy (world) | Reuters energy, AP business |
+| World (world) | Reuters world, AP world, BBC News |
+| Politics (pol) | AP politics, Politico, Axios |
+| New York (city) | THE CITY, Gothamist (city economy, policy, real estate) |
+| Tech (sci) | Reuters technology, The Verge, Ars Technica |
+| Science, Health (sci) | STAT, Science News, Quanta |
+| Climate (sci) | Inside Climate News, Carbon Brief, Reuters sustainability |
+| Books, Film, Stage, other culture (cult) | Variety, The Hollywood Reporter, Playbill, Lit Hub |
+| Sports (sport) | AP sports, ESPN, Sportico (business of sport) |
 | Lives (life) | AP obituaries |
 
-Paywalled sites (NYT, WSJ, The Athletic) often can't be read: use the free outlets. If an outlet
-can't be read, use another from the same row. Written for a New Yorker who wants things worth talking
-about with people, not just headlines.
+Use the outlets in the table. If an outlet can't be read, use another from the same row; only then a
+different well-known news outlet, and say which in `src`. Paywalled sites (NYT, WSJ, FT, Bloomberg,
+The Athletic) usually can't be read. Wikipedia, press-release reposts and aggregator sites are not
+sources; link the original reporting or the primary document instead.
 
 ## 2b. The dashboards' "Act now" calls (`data/views.json`, `data/calls.json`)
 
