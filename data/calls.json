@@ -232,6 +232,102 @@
    "side": "cut",
    "what": "Mortgage bonds (10% to 8%)",
    "why": "Long-rate risk while the Fed plans more hikes; funds the new positions"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "DXJ",
+   "side": "add",
+   "what": "Japan, yen-hedged (new, 12%)",
+   "why": "Rising estimates, 15x earnings, hedging earns the rate gap; reverses this morning’s exit from Japan"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "EWY",
+   "side": "add",
+   "what": "Korea / memory (new, 8%)",
+   "why": "Memory is the tightest link in AI supply at about 7x earnings"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "IBB",
+   "side": "add",
+   "what": "Large biotech (new, 8%)",
+   "why": "Launches and takeovers; growth that does not depend on AI"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "COPX",
+   "side": "add",
+   "what": "Copper miners (new, 8%)",
+   "why": "Scarce supply for electrification at about 11x earnings"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "SMH",
+   "side": "add",
+   "what": "Chips (5% to 18%)",
+   "why": "Where 2027 earnings growth is concentrated, a third off its high"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "IGV",
+   "side": "add",
+   "what": "Software (5% to 12%)",
+   "why": "Fear reversal with estimates intact"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "GRID",
+   "side": "add",
+   "what": "Power grid (8% to 12%)",
+   "why": "Bottleneck with growing backlogs"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "RSP",
+   "side": "cut",
+   "what": "Equal weight (20% to 0%)",
+   "why": "Goal changed to beating VOO; ballast belongs in the owner’s safer money"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "DBMF",
+   "side": "cut",
+   "what": "Managed futures (15% to 0%)",
+   "why": "Goal changed to beating VOO; ballast belongs in the owner’s safer money"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "SHY",
+   "side": "cut",
+   "what": "Short Treasuries (13% to 0%)",
+   "why": "Goal changed to beating VOO; ballast belongs in the owner’s safer money"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "MBB",
+   "side": "cut",
+   "what": "Mortgage bonds (8% to 0%)",
+   "why": "Goal changed to beating VOO; ballast belongs in the owner’s safer money"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (beat-VOO rebuild)",
+   "sym": "INDA",
+   "side": "cut",
+   "what": "India (4% to 0%)",
+   "why": "Goal changed to beating VOO; ballast belongs in the owner’s safer money"
   }
  ],
  "portfolios": [
@@ -294,6 +390,26 @@
     "IEF": 40
    },
    "why": "Applies the Dec 29 lessons review: exit Japan (same trade as AI chips), add India and a first step into software, trim mortgage bonds."
+  },
+  {
+   "id": "model-2026-12-29b",
+   "name": "Growth model: beat VOO (Dec 29)",
+   "date": "2026-12-29",
+   "weights": {
+    "SMH": 18,
+    "IGV": 12,
+    "GRID": 12,
+    "DXJ": 12,
+    "XLV": 12,
+    "MLPX": 10,
+    "EWY": 8,
+    "IBB": 8,
+    "COPX": 8
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "Rebuilt for the owner’s goal of beating VOO: nine high-conviction themes chosen by the scorecard below, AI-linked holdings capped at half, no bonds. Japan returns, yen-hedged: the earlier exit rested on a wrong reading."
   }
  ],
  "reviews": [

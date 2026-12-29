@@ -247,17 +247,17 @@
  "sleeves": [
   {
    "sleeve": "US stocks, core",
-   "stance": "Overweight",
-   "etf": "RSP",
-   "w": 20,
-   "why": "Broadening earnings and a correction that spared the average stock. Most strategists are overweight US stocks for 2027.",
-   "change": "Cut toward neutral if the S&P closes below the Dec 15 low (6,893)."
+   "stance": "Held elsewhere",
+   "etf": "VOO",
+   "w": 0,
+   "why": "Your VOO is the core; this portfolio is the bet against it.",
+   "change": "—"
   },
   {
    "sleeve": "AI hardware and tech",
    "stance": "Underweight, building",
    "etf": "SMH",
-   "w": 5,
+   "w": 18,
    "why": "A third below its high; history says the hardest-hit area leads the rebound, but capex guidance in late January decides it.",
    "change": "Add the next third if late-January reports hold 2027 capex; stop adding if capex is cut."
   },
@@ -265,23 +265,23 @@
    "sleeve": "Software",
    "stance": "Building",
    "etf": "IGV",
-   "w": 5,
+   "w": 12,
    "why": "The fear that AI replaces software is fading while 2027 estimates hold; a first 5% step.",
    "change": "Add a second step if February reports show steady renewals; stop if large vendors cut guidance."
   },
   {
    "sleeve": "Health care",
    "stance": "Overweight",
-   "etf": "XLV",
-   "w": 12,
+   "etf": "XLV · IBB",
+   "w": 20,
    "why": "Earnings comeback, held up in the fall (it rose), and leads analysts' 2027 growth list with tech.",
    "change": "Trim if drug-price controls advance or insurers cut guidance."
   },
   {
    "sleeve": "Real assets and infrastructure",
    "stance": "Overweight",
-   "etf": "MLPX · GRID",
-   "w": 18,
+   "etf": "MLPX · GRID · COPX",
+   "w": 30,
    "why": "Pipelines are steady earners near their high; grid equipment is the power bottleneck, bought in stages.",
    "change": "Pause GRID if AI capex is cut; trim MLPX if oil and gas volumes fall."
   },
@@ -295,25 +295,25 @@
   },
   {
    "sleeve": "International developed",
-   "stance": "Underweight",
-   "etf": "EWJ · VEA",
-   "w": 0,
-   "why": "Japan now moves with AI chips, so we exited it on Dec 29; Europe lacks earnings momentum.",
-   "change": "Add if European and Japanese earnings estimates turn up and the dollar weakens."
+   "stance": "Overweight Japan",
+   "etf": "DXJ",
+   "w": 12,
+   "why": "Rising earnings at 15×, governance reform, and hedging earns the rate gap; Europe still lacks momentum.",
+   "change": "Trim if 2027 estimates are cut or the yen surges."
   },
   {
    "sleeve": "Emerging markets",
-   "stance": "Selective",
-   "etf": "INDA",
-   "w": 4,
-   "why": "Taiwan and Korea are the AI-hardware trade; India is driven by domestic growth, so it diversifies.",
-   "change": "A small India position if earnings estimates keep rising."
+   "stance": "Korea memory only",
+   "etf": "EWY",
+   "w": 8,
+   "why": "Memory is the tightest link in AI supply at about 7× earnings; India and China lack earnings momentum.",
+   "change": "Exit if memory prices fall for a quarter."
   },
   {
    "sleeve": "High-quality bonds",
    "stance": "Short duration",
    "etf": "SHY · MBB",
-   "w": 21,
+   "w": 0,
    "why": "With the Fed hiking, short bonds hold value; Treasuries beat the S&P in 7-8 of 8 past falls, but long bonds failed in 2022's rate-hike decline.",
    "change": "Extend into IEF or TLT once the Fed stops hiking."
   },
@@ -337,7 +337,7 @@
    "sleeve": "Diversifiers",
    "stance": "Hold",
    "etf": "DBMF",
-   "w": 15,
+   "w": 0,
    "why": "Managed futures follow trends in any market and worked in 2022, when stocks and bonds fell together.",
    "change": "Keep at 15% while stock-bond correlation stays positive."
   },
@@ -357,35 +357,8 @@
   "Long Treasuries failed in 2022, when the Fed was raising rates fast. With the Fed hiking now, short bonds are the safer defense. Gold failed this time too: it fell about 10%."
  ],
  "holdings": {
-  "RSP": {
-   "sleeve": "Stocks",
-   "role": "Core US stocks",
-   "why": "Owns all 500 stocks equally, so the AI giants can’t dominate it. Analysts expect the other 493 companies to grow earnings faster than the Magnificent 7 in 2027 (17.3% vs 14.0%), and equal weight fell only about 2% in the autumn decline versus 12% for the S&P.",
-   "vs": "Not SPY: much of the S&P sits in a handful of AI-driven giants, the source of 2026’s biggest shocks. Not small caps (IWM): they suffer most from rate hikes.",
-   "risk": "A recession hits its mid-sized, more cyclical companies harder; it lags when mega-caps lead.",
-   "add": "Monthly estimates keep showing the 493 growing faster than the Magnificent 7.",
-   "trim": "The 493’s estimates are cut while mega-cap estimates rise, or recession signs appear."
-  },
-  "DBMF": {
-   "sleeve": "Protection",
-   "role": "Diversifier",
-   "why": "Managed futures follow trends in stocks, bonds, currencies and commodities, so they can make money when stocks and bonds fall together. That happened in 2022 and nearly again this autumn, and the fund is up about 15% in 2026 while bonds lost money.",
-   "vs": "Not gold (GLD): gold fell about 10% in the decline because the Fed was hiking. Not long Treasuries: they fail when rate hikes cause the fall.",
-   "risk": "Choppy, trendless markets, when it loses slowly for months.",
-   "add": "Hold at 15% while stocks and bonds keep moving together.",
-   "trim": "Bonds become a dependable hedge again, once the Fed stops hiking."
-  },
-  "SHY": {
-   "sleeve": "Protection",
-   "role": "Dry powder",
-   "why": "Two-year Treasuries pay about 4.9% with little price risk, and keep cash ready to buy if the decline resumes.",
-   "vs": "Not 7–10 year Treasuries (IEF): with the Fed hiking, IEF’s price fell about 6% this year, against about 2% for SHY.",
-   "risk": "Lags in a rebound; yields fall when the Fed eventually cuts.",
-   "add": "Keep while the Fed is hiking.",
-   "trim": "When the Fed signals its last hike, move part into longer bonds; or spend it on stocks if the S&P falls below 6,893."
-  },
   "XLV": {
-   "sleeve": "Stocks",
+   "sleeve": "Growth beyond AI",
    "role": "Defensive growth",
    "why": "Health care earnings are recovering after two years of drug-pricing fear, and analysts expect the sector to co-lead 2027 earnings growth. Demand doesn’t depend on the economy, and it rose 5% while the S&P fell 12%.",
    "vs": "Not biotech (IBB), 2026’s best health fund at +30%: it rides on trial results. XLV also owns the insurers and drugmakers where the earnings recovery is happening.",
@@ -403,7 +376,7 @@
    "trim": "Volumes fall for two quarters, or payouts are cut."
   },
   "GRID": {
-   "sleeve": "Real assets",
+   "sleeve": "AI build-out",
    "role": "AI bottleneck, staged",
    "why": "Data centers can’t open without transformers, switchgear and grid hookups; shortages have delayed or canceled about half of planned US builds. Equipment makers have multi-year backlogs, yet the fund is about 20% below its high.",
    "vs": "Not broad infrastructure (PAVE) or industrials (XLI): they mix in construction, airlines and defense. GRID is the pure electrification bet.",
@@ -411,41 +384,59 @@
    "add": "Big Tech holds 2027 capex in late January; utilities raise grid budgets; backlogs keep growing.",
    "trim": "Capex guidance cut, or backlogs shrink for two quarters."
   },
-  "MBB": {
-   "sleeve": "Protection",
-   "role": "Bond income",
-   "why": "Government-backed mortgage bonds pay more than Treasuries with almost no default risk. Trimmed to 8% because long rates can keep rising while the Fed hikes.",
-   "vs": "Not corporate bonds (LQD): little extra pay for credit risk. Not long Treasuries: more rate risk for less income.",
-   "risk": "Long rates keep rising, or rate swings make refinancing unpredictable.",
-   "add": "The Fed signals its last hike.",
-   "trim": "The 10-year yield keeps climbing with inflation."
-  },
   "IGV": {
-   "sleeve": "Stocks",
-   "role": "Fear reversal, staged",
-   "why": "Software had its worst quarter against the S&P on record in early 2026 on fears that AI would replace it, yet analysts still expect solid 2027 earnings growth. Renewals have held, and the fund is still about 7% below its high. A first 5% step; the second waits for February reports.",
+   "sleeve": "AI build-out",
+   "role": "Fear reversal",
+   "why": "Software had its worst quarter against the S&P on record in early 2026 on fears that AI would replace it, yet estimates held and renewals have stayed steady. Investors are still underweight, and the fund is about 7% below its high.",
    "vs": "Not cybersecurity (CIBR), 2026’s best theme at +69%: that fear has already reversed, and the fund sits at a record high far above its trend.",
    "risk": "Big vendors cut seats or guidance, or a new AI product restarts the selloff.",
    "add": "February reports show steady renewals and AI add-on revenue.",
    "trim": "Seat cuts or guidance cuts at the large vendors."
   },
   "SMH": {
-   "sleeve": "Stocks",
-   "role": "Rebound candidate, staged",
-   "why": "Nvidia and Micron are expected to provide about half of the S&P’s 2027 earnings growth, yet the chip fund is a third below its high. Small and staged, because the AI-spending question is unresolved.",
+   "sleeve": "AI build-out",
+   "role": "Core AI engine",
+   "why": "Nvidia and Micron are expected to provide about half of the S&P’s 2027 earnings growth, yet the chip fund is a third below its high at about 21× earnings, below VOO’s 22×. The largest position because it is where 2027’s earnings growth is concentrated.",
    "vs": "Not Korea or Taiwan funds: the same chip bet with more currency and political risk.",
    "risk": "Big Tech cuts AI spending, new export rules, or memory prices roll over.",
    "add": "Late-January reports hold or raise 2027 capex, and memory prices keep rising.",
-   "trim": "Capex cuts or inventory building; capped at 5% until the spending question is answered."
+   "trim": "Big Tech cuts 2027 capex, chipmakers build inventory, or export rules widen. Also cap AI-linked holdings at half the portfolio."
   },
-  "INDA": {
-   "sleeve": "Stocks",
-   "role": "Diversifying country",
-   "why": "India’s market is driven by domestic growth, not AI hardware, so it can hold up when chips sell off. It fell this year as foreign investors left, which leaves room to recover; Standard Chartered is overweight.",
-   "vs": "Not Japan, Korea or Taiwan: in 2026 they moved with US AI chips, so they no longer diversify (we exited Japan for this reason).",
-   "risk": "Earnings downgrades, high valuations, or a stronger dollar driving foreign money out.",
-   "add": "Earnings estimates keep rising and foreign investors return.",
-   "trim": "Earnings are cut for two quarters."
+  "DXJ": {
+   "sleeve": "Growth beyond AI",
+   "role": "Japan reflation",
+   "why": "Japanese companies are earning and returning more than ever: analysts raised 2027 estimates about 14% this year, and the fund trades near 15× earnings versus 22× for VOO. Global funds are underweight it, and JPMorgan and Morgan Stanley both favour Japan for 2027.",
+   "vs": "Not EWJ: in 2026 the weak yen took about 13 points off an unhedged holder (EWJ +12%, DXJ +25%). Hedging also earns roughly the 3-point gap between US and Japanese interest rates. If the yen strengthens sharply, EWJ would do better.",
+   "risk": "A sharp yen rally (it hurts exporters, which DXJ leans toward) or faster Bank of Japan hikes.",
+   "add": "2027 estimates keep rising and buybacks keep growing.",
+   "trim": "Estimates are cut for two quarters, or the Bank of Japan tightens faster than wages grow."
+  },
+  "EWY": {
+   "sleeve": "AI build-out",
+   "role": "Memory, at a low price",
+   "why": "SK hynix and Samsung make up about 42% of the fund, and memory is the tightest part of the AI supply chain. It trades near 7× trailing earnings after falling about 24% since October.",
+   "vs": "Not Taiwan (EWT): that is a bet on one company, TSMC, which SMH already holds. EWY adds memory exposure SMH holds little of.",
+   "risk": "Memory is cyclical: a low P/E at peak earnings can be a trap if prices turn. Also currency and North Korea risk.",
+   "add": "Memory contract prices keep rising into 2027.",
+   "trim": "Memory prices fall for a quarter, or hyperscalers cut orders."
+  },
+  "IBB": {
+   "sleeve": "Growth beyond AI",
+   "role": "Biotech earnings and deals",
+   "why": "Large biotech rose about 30% in 2026 on new launches and takeovers, and big drugmakers need acquisitions to replace drugs losing patents later this decade. Its returns do not depend on AI.",
+   "vs": "Not small biotech (XBI): IBB’s companies already earn money, so one failed trial matters less.",
+   "risk": "Drug-price controls, or a rate rise that hits funding.",
+   "add": "Deal announcements and FDA approvals keep coming.",
+   "trim": "Price-control legislation advances."
+  },
+  "COPX": {
+   "sleeve": "Real assets",
+   "role": "The metal AI needs",
+   "why": "Grids, data centers and electric vehicles all need copper, and new mines take a decade to build. The miners trade near 11× earnings after falling about 30% since October.",
+   "vs": "Not physical copper (CPER): the miners add operating leverage, so they rise more when the copper price does.",
+   "risk": "A China slowdown or a global recession drops the copper price, and miners fall harder.",
+   "add": "Copper inventories keep falling and the price holds above its 2026 lows.",
+   "trim": "China demand weakens or the copper price breaks lower."
   }
  },
  "groups": {
@@ -515,21 +506,25 @@
    ]
   },
   "Countries": {
-   "view": "Markets tied to AI hardware (Taiwan, Korea) fell hardest; India and the UK held up.",
+   "view": "Korea and Taiwan are the AI-hardware trade; Japan is a separate story of earnings and reform, held back in 2026 by the yen.",
    "best": [
     [
-     "INDA",
-     "Above trend, outside the AI trade"
+     "DXJ",
+     "Japan without the yen risk, 15× earnings"
+    ],
+    [
+     "EWY",
+     "Memory makers near 7× earnings"
     ]
    ],
    "avoid": [
     [
-     "EWT",
-     "Chip-heavy, 36% off high"
-    ],
-    [
      "MCHI",
      "Below trend, down for the year"
+    ],
+    [
+     "INDA",
+     "No earnings turn yet"
     ]
    ]
   },
@@ -828,5 +823,227 @@
    }
   ]
  },
- "holdings_note": "Signals are fundamental (estimates, guidance, policy, spreads). Price trend is shown only as a risk check."
+ "holdings_note": "This is a growth portfolio built to beat VOO, not a whole-portfolio allocation. It has no bonds or cash: keep those in your safer money. Expect bigger swings than VOO in both directions.",
+ "scorecard": {
+  "intro": "Every theme we follow, scored on the four things that move returns. + helps, 0 neutral, − hurts. Own = in the model; Watch = needs one more thing to go right; Avoid = the odds are against it. The goal is to beat VOO, so steady funds that would roughly match it are not enough to earn a place.",
+  "rows": [
+   {
+    "t": "AI chips and compute",
+    "etf": "SMH",
+    "alt": "SOXX",
+    "e": 1,
+    "x": 1,
+    "p": -1,
+    "c": 0,
+    "v": "Own",
+    "w": 18,
+    "why": "Nvidia and Micron supply about half of the S&P’s 2027 earnings growth, yet the fund is a third below its high at about 21× earnings, below VOO’s 22×. Export rules are the policy risk."
+   },
+   {
+    "t": "Software",
+    "etf": "IGV",
+    "alt": "SKYY",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "v": "Own",
+    "w": 12,
+    "why": "Estimates held through the fear that AI would replace it; investors are still underweight after its worst quarter on record. Pricey at about 35×, so it needs the earnings to keep coming."
+   },
+   {
+    "t": "Power grid",
+    "etf": "GRID",
+    "alt": "PAVE",
+    "e": 1,
+    "x": 1,
+    "p": 1,
+    "c": 0,
+    "v": "Own",
+    "w": 12,
+    "why": "Multi-year backlogs for transformers and switchgear, utilities raising capex, and about 20% below its high."
+   },
+   {
+    "t": "Japan, yen-hedged",
+    "etf": "DXJ",
+    "alt": "EWJ",
+    "e": 1,
+    "x": 1,
+    "p": 1,
+    "c": 1,
+    "v": "Own",
+    "w": 12,
+    "why": "Analysts raised 2027 estimates about 14% this year, the fund trades near 15× versus 22× for VOO, governance reform is returning cash, and global funds are underweight. Hedging the yen also earns the gap between US and Japanese rates."
+   },
+   {
+    "t": "Health care",
+    "etf": "XLV",
+    "alt": "IHI",
+    "e": 1,
+    "x": 0,
+    "p": 0,
+    "c": 1,
+    "v": "Own",
+    "w": 12,
+    "why": "Earnings recovering and expected to co-lead 2027 growth; still under-owned after two years of drug-pricing fear."
+   },
+   {
+    "t": "Pipelines",
+    "etf": "MLPX",
+    "alt": "AMLP",
+    "e": 1,
+    "x": 0,
+    "p": 0,
+    "c": 0,
+    "v": "Own",
+    "w": 10,
+    "why": "Fees on growing gas volumes for LNG and data-center power; rose about 25% in 2026 while oil fell."
+   },
+   {
+    "t": "Memory makers (Korea)",
+    "etf": "EWY",
+    "alt": "",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": 0,
+    "v": "Own",
+    "w": 8,
+    "why": "SK hynix and Samsung are 42% of the fund, and memory is the tightest part of the AI supply chain. About 7× trailing earnings, but those are boom-time earnings: sized small for that reason."
+   },
+   {
+    "t": "Large biotech",
+    "etf": "IBB",
+    "alt": "XBI",
+    "e": 1,
+    "x": 0,
+    "p": 0,
+    "c": 0,
+    "v": "Own",
+    "w": 8,
+    "why": "Up about 30% in 2026 on launches and takeovers, and big drugmakers need deals to replace drugs losing patents."
+   },
+   {
+    "t": "Copper miners",
+    "etf": "COPX",
+    "alt": "CPER",
+    "e": 0,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "v": "Own",
+    "w": 8,
+    "why": "Electrification and data centers need copper and new mines are scarce; the miners trade near 11× earnings after falling 30% since October. Profits swing with the copper price."
+   },
+   {
+    "t": "AI & innovation",
+    "etf": "WTAI",
+    "alt": "AIQ",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": 0,
+    "v": "Watch",
+    "w": 0,
+    "why": "A reasonable one-fund way to own AI across chips, software and platforms (Meta, Amazon, Nvidia are its top holdings), about 27% below its October level. It overlaps SMH and IGV, which let us size compute and software separately. It holds shares of Anthropic, which makes Claude."
+   },
+   {
+    "t": "Cybersecurity",
+    "etf": "CIBR",
+    "alt": "BUG",
+    "e": 1,
+    "x": -1,
+    "p": 0,
+    "c": -1,
+    "v": "Watch",
+    "w": 0,
+    "why": "2026’s best theme (+69%), now about 38× earnings at a record high and widely owned. Buy on a pullback while budgets keep growing."
+   },
+   {
+    "t": "Nuclear and uranium",
+    "etf": "URA",
+    "alt": "NLR",
+    "e": 0,
+    "x": 1,
+    "p": 1,
+    "c": 0,
+    "v": "Watch",
+    "w": 0,
+    "why": "Down about 30% in 2026 with policy support intact; waiting for new utility contracts or reactor approvals."
+   },
+   {
+    "t": "Defense tech",
+    "etf": "SHLD",
+    "alt": "ITA",
+    "e": 1,
+    "x": -1,
+    "p": 1,
+    "c": 0,
+    "v": "Watch",
+    "w": 0,
+    "why": "Rising budgets, but about 30× earnings and only +3% in 2026."
+   },
+   {
+    "t": "Water",
+    "etf": "PHO",
+    "alt": "FIW",
+    "e": 0,
+    "x": -1,
+    "p": 1,
+    "c": 0,
+    "v": "Hold elsewhere",
+    "w": 0,
+    "why": "A steady compounder (Ecolab, Waters, Agilent) at about 27× earnings with infrastructure-spending support. Good to own for steadiness; unlikely to beat VOO by much."
+   },
+   {
+    "t": "India",
+    "etf": "INDA",
+    "alt": "",
+    "e": 0,
+    "x": 0,
+    "p": 0,
+    "c": 1,
+    "v": "Watch",
+    "w": 0,
+    "why": "Diversifies away from AI, but it fell about 5% in 2026 as foreign investors left, at about 22× earnings, with no sign yet of a turn."
+   },
+   {
+    "t": "Energy producers",
+    "etf": "XLE",
+    "alt": "",
+    "e": -1,
+    "x": 1,
+    "p": 0,
+    "c": 0,
+    "v": "Avoid",
+    "w": 0,
+    "why": "Cheap, but the only sector where analysts expect revenue and earnings to fall in 2027."
+   },
+   {
+    "t": "Bitcoin",
+    "etf": "IBIT",
+    "alt": "",
+    "e": 0,
+    "x": 0,
+    "p": 0,
+    "c": -1,
+    "v": "Avoid",
+    "w": 0,
+    "why": "Down about 45% in 2026 with no earnings to anchor a value."
+   },
+   {
+    "t": "Bonds and managed futures",
+    "etf": "SHY",
+    "alt": "DBMF",
+    "e": 0,
+    "x": 0,
+    "p": -1,
+    "c": 0,
+    "v": "Hold elsewhere",
+    "w": 0,
+    "why": "Useful ballast, but they lower the odds of beating VOO. Keep them in your safer money, outside this growth portfolio."
+   }
+  ]
+ },
+ "sleeves_note": "Model weights are for the growth portfolio (beat VOO), which holds no bonds; the stances for bonds, cash and hedges apply to your safer money."
 }

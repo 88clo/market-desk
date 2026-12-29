@@ -353,7 +353,7 @@ window.MD = (function () {
     var PS = C.portfolios, P = PS[PS.length - 1], prev = PS.length > 1 ? PS[PS.length - 2].weights : {}, Hd = V.holdings || {};
     var lp = (L.portfolios || []).filter(function (x) { return x.id === P.id; })[0];
     var first = function (t) { var m = String(t || '').match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : t; };
-    var order = ['Stocks', 'Real assets', 'Protection'];
+    var order = ['AI build-out', 'Growth beyond AI', 'Real assets', 'Stocks', 'Protection'];
     var syms = Object.keys(P.weights).sort(function (a, b) { return P.weights[b] - P.weights[a]; });
     var max = P.weights[syms[0]];
     var gone = Object.keys(prev).filter(function (s) { return !(s in P.weights); });
@@ -519,6 +519,14 @@ window.MD = (function () {
     el.innerHTML = '<div class="md-strip"><span class="k">What we\u2019ve learned so far</span><ul>' + xs.map(function (x) { return '<li><b>' + esc(x.text) + '</b> <small>' + esc(x.status) + ' since ' + esc(x.first) + '</small></li>'; }).join('') + '</ul><a href="' + url + '">The full record: lessons, forecasts and how they turned out \u2192</a></div>';
   }
 
+  function scorecard(el, V, L) {
+    var S = V.scorecard; if (!S) return;
+    var sym = function (n) { return n > 0 ? '<i class="sc-p">+</i>' : n < 0 ? '<i class="sc-m">\u2212</i>' : '<i class="sc-z">0</i>'; };
+    var vc = { 'Own': 'ow', 'Watch': 'nt', 'Avoid': 'uw', 'Hold elsewhere': 'nt' };
+    el.innerHTML = '<p class="an-sub">' + esc(S.intro) + '</p><div class="md-tw"><table class="md-sc"><thead><tr><th>Theme</th><th title="Are profits growing faster than expected?">Earnings</th><th title="What does the price already assume?">Price</th><th title="Rates, policy and politics">Policy</th><th title="Who is already in?">Crowding</th><th>Verdict</th><th class="hide-s">Why</th></tr></thead><tbody>' +
+      S.rows.map(function (r) { var e = L.etf[r.etf] || {}; return '<tr class="v-' + (vc[r.v] || 'nt') + '"><td><b>' + esc(r.t) + '</b><small>' + esc(r.etf) + (r.alt ? ' (or ' + esc(r.alt) + ')' : '') + (e.ytd != null ? ' · 2026 ' + pc(e.ytd, 0) : '') + '</small><p class="show-s">' + esc(r.why) + '</p></td><td>' + sym(r.e) + '</td><td>' + sym(r.x) + '</td><td>' + sym(r.p) + '</td><td>' + sym(r.c) + '</td><td><span class="stn ' + (vc[r.v] || 'nt') + '">' + esc(r.v) + (r.w ? ' ' + r.w + '%' : '') + '</span></td><td class="hide-s">' + esc(r.why) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+  }
+
   function mount(root, L, V, C, N, H, DR, LG) {
     var mark = {};
     (L.track || []).forEach(function (t) { mark[t.sym] = (t.side === 'cut' ? 'Cut ' : 'Added ') + new Date(t.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); });
@@ -543,6 +551,7 @@ window.MD = (function () {
     try { if (q('mdLessons')) lessonsPageWired(q('mdLessons'), LG, L, H, C); } catch (e) { console.error(e); }
     try { if (q('mdStrip')) lessonStrip(q('mdStrip'), LG, root.getAttribute('data-view')); } catch (e) { console.error(e); }
     try { if (q('mdHold')) holdings(q('mdHold'), V, L, C); } catch (e) { console.error(e); }
+    try { if (q('mdScore')) scorecard(q('mdScore'), V, L); } catch (e) { console.error(e); }
   }
   return { mount: mount };
 })();

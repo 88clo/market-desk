@@ -13,7 +13,7 @@ ROOT = os.path.dirname(HERE)
 
 ETF = {
  # broad and style
- 'SPY': 'S&P 500', 'RSP': 'S&P 500 equal weight', 'QQQ': 'Nasdaq 100', 'IWM': 'Small caps', 'MDY': 'Mid caps',
+ 'SPY': 'S&P 500', 'VOO': 'S&P 500 (Vanguard)', 'RSP': 'S&P 500 equal weight', 'QQQ': 'Nasdaq 100', 'IWM': 'Small caps', 'MDY': 'Mid caps',
  'IVE': 'S&P 500 value', 'IVW': 'S&P 500 growth', 'MTUM': 'Momentum', 'QUAL': 'Quality', 'USMV': 'Low volatility',
  # sectors
  'XLK': 'Tech', 'XLF': 'Financials', 'XLV': 'Health care', 'XLE': 'Energy', 'XLI': 'Industrials',
@@ -26,8 +26,10 @@ ETF = {
  'COPX': 'Copper miners', 'URA': 'Uranium', 'NLR': 'Nuclear power', 'GDX': 'Gold miners',
  'TOLZ': 'Global infrastructure', 'MLPX': 'Pipelines', 'VNQ': 'REITs', 'SRVR': 'Data-center & tower REITs',
  'XAR': 'Aerospace (equal weight)', 'BOTZ': 'Robotics & AI', 'CIBR': 'Cybersecurity',
+ 'SOXX': 'Chips (iShares)', 'WTAI': 'AI & innovation', 'AIQ': 'AI & tech', 'SKYY': 'Cloud computing', 'QTUM': 'Quantum & AI',
+ 'DTCR': 'Data centers & towers', 'SHLD': 'Defense tech', 'UFO': 'Space', 'IYZ': 'Telecom & space', 'PHO': 'Water',
  # countries
- 'EWJ': 'Japan', 'EWG': 'Germany', 'EWU': 'UK', 'EWZ': 'Brazil', 'INDA': 'India', 'MCHI': 'China',
+ 'EWJ': 'Japan', 'DXJ': 'Japan (yen-hedged)', 'EWJV': 'Japan value', 'EPOL': 'Poland', 'EWG': 'Germany', 'EWU': 'UK', 'EWZ': 'Brazil', 'INDA': 'India', 'MCHI': 'China',
  'EWT': 'Taiwan', 'EWY': 'South Korea', 'EWW': 'Mexico', 'EWC': 'Canada', 'VEA': 'Developed ex-US', 'VWO': 'Emerging markets',
  # real assets, bonds, diversifiers
  'GLD': 'Gold', 'SLV': 'Silver', 'USO': 'US oil', 'DBC': 'Commodities', 'CPER': 'Copper',
@@ -36,10 +38,10 @@ ETF = {
 }
 EXTRA = ['^VIX', '^TNX', '^GSPC']
 GROUPS = [  # how the ETF page groups the universe, in order
- ('US market & style', 'SPY RSP QQQ IWM MDY IVE IVW MTUM QUAL USMV'),
+ ('US market & style', 'SPY VOO RSP QQQ IWM MDY IVE IVW MTUM QUAL USMV'),
  ('US sectors', 'XLK XLC XLY XLF XLI XLB XLE XLU XLRE XLV XLP'),
- ('Industries & themes', 'SMH IGV CIBR BOTZ XBI IBB IHI ITA XAR PAVE GRID IFRA TOLZ IYT KRE ITB XME COPX URA NLR GDX MLPX VNQ SRVR'),
- ('Countries', 'VEA VWO EWJ EWG EWU EWC EWT EWY INDA MCHI EWW EWZ'),
+ ('Industries & themes', 'SMH IGV CIBR BOTZ XBI IBB IHI ITA XAR PAVE GRID IFRA TOLZ IYT KRE ITB XME COPX URA NLR GDX MLPX VNQ SRVR SOXX WTAI AIQ SKYY QTUM DTCR SHLD UFO IYZ PHO'),
+ ('Countries', 'VEA VWO EWJ DXJ EWJV EPOL EWG EWU EWC EWT EWY INDA MCHI EWW EWZ'),
  ('Real assets', 'GLD SLV CPER USO DBC IBIT'),
  ('Bonds & diversifiers', 'SHY IEF TLT TIP MBB LQD HYG DBMF'),
 ]
@@ -139,7 +141,8 @@ def main():
                 return round((tot - 1) * 100, 2)
             pr = grow(P['weights']); br = grow(P['bench'])
             legs = {s: round((ok[s][-1][1] / [x for x in ok[s] if x[0] <= P['date']][-1][1] - 1) * 100, 1) for s in P['weights'] if s in ok}
-            port.append(dict(id=P['id'], name=P['name'], date=P['date'], ret=pr, bench=br, legs=legs))
+            bl = ' / '.join(('%d%% %s' % (w, k)) if w != 100 else k for k, w in P['bench'].items())
+            port.append(dict(id=P['id'], name=P['name'], date=P['date'], ret=pr, bench=br, bench_label=bl, legs=legs))
     history()
     out = {'asof': dt.datetime.now(NY).isoformat(timespec='minutes'), 'date': spx[-1][0], 'gauges': g,
            'etf': E, 'stocks': S, 'track': track, 'portfolios': port}

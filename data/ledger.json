@@ -574,6 +574,19 @@
    "status": "open",
    "area": "sectors",
    "driver": "earnings"
+  },
+  {
+   "id": "beat-voo-2027",
+   "date": "2026-12-29",
+   "src": "ETF outlook",
+   "claim": "The beat-VOO growth model returns more than VOO in 2027.",
+   "resolve": "2027-12-31",
+   "check": {
+    "type": "manual"
+   },
+   "status": "open",
+   "area": "market",
+   "driver": "earnings"
   }
  ],
  "lessons": [
@@ -692,7 +705,12 @@
    "text": "A foreign market only diversifies if it is not the same trade. Japan, Korea and Taiwan moved with US AI chips.",
    "evidence": "Korea and Taiwan fell 36–42% from their highs in the AI selloff; Japan stopped protecting, so EWJ was cut from 20% to 7%.",
    "status": "holding",
-   "log": [],
+   "log": [
+    {
+     "date": "2026-12-29",
+     "note": "Partly overturned for Japan. Since July, Japan (EWJ) moved with chips about as much as the S&P did (correlation 0.78 vs 0.82), while Korea did far more (0.86). Japan’s 2026 problem was the weak yen, not chips. Still true for Korea and Taiwan."
+    }
+   ],
    "area": "world",
    "driver": "shock",
    "process": "hedge"
@@ -719,6 +737,18 @@
    "log": [],
    "area": "real",
    "driver": "shock",
+   "process": "select"
+  },
+  {
+   "id": "currency-matters",
+   "first": "2026-12-29",
+   "short": "Abroad, the currency can decide",
+   "text": "In foreign markets, the currency can matter as much as the stocks. Check the hedged and unhedged versions before judging a country.",
+   "evidence": "Yen-hedged Japan (DXJ) returned about 25% in 2026; unhedged Japan (EWJ) about 12%. We nearly exited Japan for the wrong reason.",
+   "status": "holding",
+   "log": [],
+   "area": "world",
+   "driver": "policy",
    "process": "select"
   }
  ],

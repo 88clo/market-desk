@@ -378,3 +378,11 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
 #actnow .tl button { flex: 1 0 80px; }
 #actnow .fw-grid.q0 { grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); max-width: 720px; } #actnow .fw-grid.q0 .fw-c { min-height: 0; flex-direction: row; flex-wrap: wrap; }
 #actnow .fw-grid.q0 .fw-a { justify-content: flex-start; align-items: center; }
+#actnow table.md-sc { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+#actnow .md-sc th { text-align: left; font: 600 11px "IBM Plex Mono", monospace; text-transform: uppercase; color: var(--an-mut); padding: 6px 8px; border-bottom: 2px solid var(--an-ink); white-space: nowrap; }
+#actnow .md-sc td { padding: 8px; border-bottom: 1px solid var(--an-line); vertical-align: top; color: var(--an-ink2); }
+#actnow .md-sc td:first-child { color: var(--an-ink); min-width: 12em; } #actnow .md-sc td:first-child small { display: block; color: var(--an-mut); font: 11.5px "IBM Plex Mono", monospace; }
+#actnow .md-sc td:nth-child(n+2):nth-child(-n+5) { text-align: center; font: 700 15px "IBM Plex Mono", monospace; }
+#actnow .md-sc i { font-style: normal; } #actnow .sc-p { color: var(--an-up); } #actnow .sc-m { color: var(--an-dn); } #actnow .sc-z { color: #b5bbc4; }
+#actnow .md-sc tr.v-ow td:first-child b { color: var(--an-ink); } #actnow .md-sc tr.v-uw td, #actnow .md-sc tr.v-nt td { opacity: .85; }
+#actnow .md-sc td .stn { white-space: nowrap; }
