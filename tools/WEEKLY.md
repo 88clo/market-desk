@@ -147,6 +147,9 @@ A new lesson that restates an existing one in the same cell is not new: log it a
 - **Quarter and year scorecards** ("What worked, period by period" on the Lessons page) are computed by
   tools/update_live.py with a noise filter; nothing to write by hand. In the monthly review, when a
   lesson's evidence comes from that table, cite the period and fund (e.g. "Q4 2026: CIBR +20 vs S&P").
+- **Each January (and once a year ends):** add the year to `years` in data/ledger.json: `head` (a few words)
+  and 4-5 `points`, each one plain sentence with the numbers from the year's "clear moves" (history.json
+  periods.y), ending with one "Takeaway: ..." line. Keep earlier years unchanged.
 - **Each January:** add a `reviews` entry for the year just ended (`year`, `date`, `covers`, `start` = what
   we expected, `right`, `surprised`, `carry` = what we take forward), from the forecasts and lessons.
 

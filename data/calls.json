@@ -200,6 +200,38 @@
    "side": "cut",
    "what": "Mortgage bonds (20% to 10%)",
    "why": "Lost money as 10-year yields reached 5%"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook",
+   "sym": "IGV",
+   "side": "add",
+   "what": "Software (new, 5%, first of two steps)",
+   "why": "Fear that AI replaces software is fading while 2027 estimates hold; still 7% below its high"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook",
+   "sym": "INDA",
+   "side": "add",
+   "what": "India (new, 4%)",
+   "why": "A foreign market that is not the AI-hardware trade, unlike Japan, Korea and Taiwan"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook",
+   "sym": "EWJ",
+   "side": "cut",
+   "what": "Japan (7% to 0%)",
+   "why": "Japan now moves with AI chips, so it no longer diversifies (lesson: some countries are the same trade)"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook",
+   "sym": "MBB",
+   "side": "cut",
+   "what": "Mortgage bonds (10% to 8%)",
+   "why": "Long-rate risk while the Fed plans more hikes; funds the new positions"
   }
  ],
  "portfolios": [
@@ -240,6 +272,28 @@
     "SPY": 60,
     "IEF": 40
    }
+  },
+  {
+   "id": "model-2026-12-29",
+   "name": "ETF model portfolio (Dec 29 review)",
+   "date": "2026-12-29",
+   "weights": {
+    "RSP": 20,
+    "DBMF": 15,
+    "SHY": 13,
+    "XLV": 12,
+    "MLPX": 10,
+    "GRID": 8,
+    "MBB": 8,
+    "IGV": 5,
+    "SMH": 5,
+    "INDA": 4
+   },
+   "bench": {
+    "SPY": 60,
+    "IEF": 40
+   },
+   "why": "Applies the Dec 29 lessons review: exit Japan (same trade as AI chips), add India and a first step into software, trim mortgage bonds."
   }
  ],
  "reviews": [

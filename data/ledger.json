@@ -836,5 +836,47 @@
     "q": "Confidence"
    }
   ]
+ },
+ "years": {
+  "2023": {
+   "head": "AI arrives; banks wobble",
+   "points": [
+    "The AI boom began: chips beat the S&P by 47 points and software by 32 as ChatGPT set off a race to build AI.",
+    "A bank scare: regional banks lagged by 34 points after Silicon Valley Bank failed in March.",
+    "Safety cost money in a strong market: utilities lagged by 33 points and consumer staples by 27.",
+    "China disappointed, lagging by 38 points as its reopening faded.",
+    "Takeaway: early in a new technology cycle, the companies selling the tools win first."
+   ]
+  },
+  "2024": {
+   "head": "The index was hard to beat",
+   "points": [
+    "The S&P rose 25%, carried by a handful of AI giants. After the noise filter, no fund we follow clearly beat it.",
+    "Latin America collapsed: Brazil lagged by 55 points and Mexico by 53 as fiscal worries and Mexico’s judicial overhaul hit their currencies.",
+    "Long Treasuries lagged by 33 points as hopes for fast rate cuts faded.",
+    "Large biotech lagged by 27 points.",
+    "Takeaway: in a concentrated bull market, simply owning the index beat almost every bet against it."
+   ]
+  },
+  "2025": {
+   "head": "Gold and metals take the lead",
+   "points": [
+    "Precious metals boomed: gold miners beat the S&P by 137 points and silver by 127; copper miners by 76.",
+    "Korea led all countries, beating the S&P by 78 points on surging memory-chip demand and shareholder reforms.",
+    "A tariff shock in the spring sent stocks down, and buyers came back within months.",
+    "Laggards: data-center and tower REITs (−20 points), India (−15), mid caps (−11).",
+    "Takeaway: a weaker dollar and steady central-bank gold buying let real assets lead for a whole year."
+   ]
+  },
+  "2026": {
+   "head": "Oil shock, AI boom and bust, a hiking Fed",
+   "points": [
+    "Oil spiked on the Gulf supply shock in the first quarter and still beat the S&P by 84 points for the year.",
+    "AI chips rose and crashed: they led by 56 points in the second quarter, then fell a third from October as Nvidia’s CEO resigned and returned.",
+    "Cybersecurity beat the S&P by 60 points as the fear that AI would replace it reversed; nuclear power lagged by 42.",
+    "The Fed raised rates into a falling market, so bonds lost money and gold failed as a hedge.",
+    "Our record: cut calls beat add calls; 24 of 30 scheduled events went as expected, but 10 shocks nobody forecast moved markets most."
+   ]
+  }
  }
 }

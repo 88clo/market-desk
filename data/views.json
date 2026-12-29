@@ -29,9 +29,9 @@
    "why": "The Fed raised rates on Dec 9 and signaled more. Longer bonds and mortgage bonds lost money as the 10-year reached 5%."
   },
   {
-   "do": "Shrink what stopped working",
-   "etf": "EWJ · EWZ",
-   "why": "Japan now falls with AI stocks and its central bank is tightening; Brazil is 30% below its high. Our notes said exit when the trend breaks, and it broke."
+   "do": "Exit what stopped diversifying",
+   "etf": "INDA",
+   "why": "Brazil was sold on Dec 24 and Japan on Dec 29: both now move with the trades they were meant to offset. India replaces them as the non-AI country."
   }
  ],
  "avoid": "Crypto (IBIT down about 40% in three months) and anything whose case rests on oil staying high: oil fell 7% in a week once war fears eased.",
@@ -262,6 +262,14 @@
    "change": "Add the next third if late-January reports hold 2027 capex; stop adding if capex is cut."
   },
   {
+   "sleeve": "Software",
+   "stance": "Building",
+   "etf": "IGV",
+   "w": 5,
+   "why": "The fear that AI replaces software is fading while 2027 estimates hold; a first 5% step.",
+   "change": "Add a second step if February reports show steady renewals; stop if large vendors cut guidance."
+  },
+  {
    "sleeve": "Health care",
    "stance": "Overweight",
    "etf": "XLV",
@@ -289,23 +297,23 @@
    "sleeve": "International developed",
    "stance": "Underweight",
    "etf": "EWJ · VEA",
-   "w": 7,
-   "why": "Japan now trades with AI stocks and the Bank of Japan is tightening; Europe lacks earnings momentum.",
+   "w": 0,
+   "why": "Japan now moves with AI chips, so we exited it on Dec 29; Europe lacks earnings momentum.",
    "change": "Add if European and Japanese earnings estimates turn up and the dollar weakens."
   },
   {
    "sleeve": "Emerging markets",
-   "stance": "Underweight, selective",
+   "stance": "Selective",
    "etf": "INDA",
-   "w": 0,
-   "why": "Taiwan and Korea are AI-hardware markets down 36-42%; India is the exception, above trend.",
+   "w": 4,
+   "why": "Taiwan and Korea are the AI-hardware trade; India is driven by domestic growth, so it diversifies.",
    "change": "A small India position if earnings estimates keep rising."
   },
   {
    "sleeve": "High-quality bonds",
    "stance": "Short duration",
    "etf": "SHY · MBB",
-   "w": 23,
+   "w": 21,
    "why": "With the Fed hiking, short bonds hold value; Treasuries beat the S&P in 7-8 of 8 past falls, but long bonds failed in 2022's rate-hike decline.",
    "change": "Extend into IEF or TLT once the Fed stops hiking."
   },
@@ -350,67 +358,94 @@
  ],
  "holdings": {
   "RSP": {
+   "sleeve": "Stocks",
    "role": "Core US stocks",
-   "why": "Owns all 500 stocks equally instead of by size, so the AI giants do not dominate it. Analysts expect the other 493 companies to grow earnings faster than the Magnificent 7 in 2027 (17.3% vs 14.0%), the first time since 2022. Equal weight also fell only about 2% in this decline versus 12% for the S&P.",
-   "risk": "It holds more cyclical, mid-sized companies, so a recession would hurt it more; and it lags whenever a few mega-caps lead.",
-   "add": "Monthly FactSet updates keep showing 2027 estimates for the 493 rising faster than for the Magnificent 7.",
-   "trim": "Estimates for the 493 are cut while mega-cap estimates rise, or signs of recession appear (rising jobless claims, falling orders)."
-  },
-  "XLV": {
-   "role": "Defensive growth",
-   "why": "Health care earnings are recovering after two years of drug-pricing fears, and analysts expect the sector to co-lead 2027 earnings growth. Pricing deals with the government proved milder than feared, insurers are repricing plans, and demand does not depend on the economy. It rose 5% while the S&P fell 12%.",
-   "risk": "Binding drug-price controls from the new Congress, or insurers’ medical costs rising again.",
-   "add": "Fourth-quarter reports in late January beat and 2027 guidance holds, especially at the large insurers and drugmakers.",
-   "trim": "Price-control legislation advances, or insurers cut guidance on medical costs."
-  },
-  "MLPX": {
-   "role": "Real-asset income",
-   "why": "Pipelines are paid fees for the volume they carry, not the oil price, which is why the fund rose about 25% this year while oil fell. US gas demand keeps growing from LNG exports and power plants that feed data centers, and the fund yields well above Treasuries.",
-   "risk": "A recession that cuts volumes, or an oil glut that slows drilling and the gas produced alongside it.",
-   "add": "US natural gas output and LNG export volumes keep hitting records (monthly EIA data); companies raise payouts.",
-   "trim": "Volumes fall for two quarters, or companies cut payouts or growth projects."
-  },
-  "GRID": {
-   "role": "AI bottleneck, staged",
-   "why": "Data centers cannot open without transformers, switchgear and grid hookups, and shortages have delayed or canceled about half of planned US builds. Grid equipment makers have multi-year order backlogs, yet the fund fell about 19% with AI stocks. We are buying it in thirds.",
-   "risk": "It trades as an AI bet: if Big Tech cuts spending, orders slow and the stock falls further.",
-   "add": "Big Tech holds 2027 capex plans in late January and utilities raise their own grid-spending plans; equipment makers report growing backlogs.",
-   "trim": "Capex guidance is cut or backlogs shrink for two quarters."
-  },
-  "EWJ": {
-   "role": "Small, shrinking position",
-   "why": "Japanese companies are returning more cash to shareholders under governance reforms and still trade at lower valuations than US stocks. We cut it from 20% to 7% because Japan now moves with AI stocks and the Bank of Japan is raising rates.",
-   "risk": "Faster Bank of Japan hikes and a stronger yen cut exporters’ profits; its chip-equipment makers tie it to the AI cycle.",
-   "add": "Japanese earnings estimates turn up and the Bank of Japan signals a pause.",
-   "trim": "Exporters cut guidance because of the yen, or buybacks slow."
-  },
-  "SMH": {
-   "role": "Rebound candidate, staged",
-   "why": "Nvidia and Micron are expected to provide about half of the S&P’s 2027 earnings growth, yet the chip fund is a third below its high. Memory prices are rising on AI demand. A small, staged position because the spending debate is unresolved.",
-   "risk": "Big Tech cuts AI spending, new export rules, or memory prices roll over.",
-   "add": "Late-January reports hold or raise 2027 capex, and Micron and others keep reporting rising memory prices.",
-   "trim": "Capex cuts, inventory building at chipmakers, or wider export restrictions. Capped at 5% until the spending question is answered."
-  },
-  "SHY": {
-   "role": "Dry powder",
-   "why": "Two-year Treasuries pay about 4.9% with little price risk while the Fed is hiking, and give cash to buy stocks if the decline resumes.",
-   "risk": "Pays less than stocks in a rebound; yields fall when the Fed eventually cuts.",
-   "add": "Keep while the Fed is still hiking.",
-   "trim": "When the Fed signals its last hike, move part into longer bonds to lock in yields; or spend it on stocks if the S&P falls below 6,893."
-  },
-  "MBB": {
-   "role": "Bond income",
-   "why": "Government-backed mortgage bonds pay more than Treasuries with almost no default risk, and BlackRock is overweight them for that extra income.",
-   "risk": "Long rates keep rising, or rate swings make homeowners’ refinancing unpredictable.",
-   "add": "Mortgage spreads over Treasuries widen further (more pay for the same risk).",
-   "trim": "Spreads shrink to historic lows, or rate volatility spikes."
+   "why": "Owns all 500 stocks equally, so the AI giants can’t dominate it. Analysts expect the other 493 companies to grow earnings faster than the Magnificent 7 in 2027 (17.3% vs 14.0%), and equal weight fell only about 2% in the autumn decline versus 12% for the S&P.",
+   "vs": "Not SPY: much of the S&P sits in a handful of AI-driven giants, the source of 2026’s biggest shocks. Not small caps (IWM): they suffer most from rate hikes.",
+   "risk": "A recession hits its mid-sized, more cyclical companies harder; it lags when mega-caps lead.",
+   "add": "Monthly estimates keep showing the 493 growing faster than the Magnificent 7.",
+   "trim": "The 493’s estimates are cut while mega-cap estimates rise, or recession signs appear."
   },
   "DBMF": {
+   "sleeve": "Protection",
    "role": "Diversifier",
-   "why": "Managed futures follow trends across stocks, bonds, currencies and commodities, so they can profit when stocks and bonds fall together, as they did in 2022. With the Fed hiking, bonds are not a reliable hedge.",
-   "risk": "Choppy, trendless markets, when it loses slowly.",
+   "why": "Managed futures follow trends in stocks, bonds, currencies and commodities, so they can make money when stocks and bonds fall together. That happened in 2022 and nearly again this autumn, and the fund is up about 15% in 2026 while bonds lost money.",
+   "vs": "Not gold (GLD): gold fell about 10% in the decline because the Fed was hiking. Not long Treasuries: they fail when rate hikes cause the fall.",
+   "risk": "Choppy, trendless markets, when it loses slowly for months.",
    "add": "Hold at 15% while stocks and bonds keep moving together.",
-   "trim": "If bonds become a dependable hedge again (falling stock-bond correlation once the Fed stops hiking)."
+   "trim": "Bonds become a dependable hedge again, once the Fed stops hiking."
+  },
+  "SHY": {
+   "sleeve": "Protection",
+   "role": "Dry powder",
+   "why": "Two-year Treasuries pay about 4.9% with little price risk, and keep cash ready to buy if the decline resumes.",
+   "vs": "Not 7–10 year Treasuries (IEF): with the Fed hiking, IEF’s price fell about 6% this year, against about 2% for SHY.",
+   "risk": "Lags in a rebound; yields fall when the Fed eventually cuts.",
+   "add": "Keep while the Fed is hiking.",
+   "trim": "When the Fed signals its last hike, move part into longer bonds; or spend it on stocks if the S&P falls below 6,893."
+  },
+  "XLV": {
+   "sleeve": "Stocks",
+   "role": "Defensive growth",
+   "why": "Health care earnings are recovering after two years of drug-pricing fear, and analysts expect the sector to co-lead 2027 earnings growth. Demand doesn’t depend on the economy, and it rose 5% while the S&P fell 12%.",
+   "vs": "Not biotech (IBB), 2026’s best health fund at +30%: it rides on trial results. XLV also owns the insurers and drugmakers where the earnings recovery is happening.",
+   "risk": "Binding drug-price controls, or insurers’ medical costs rising again.",
+   "add": "Late-January reports beat and 2027 guidance holds at the big insurers and drugmakers.",
+   "trim": "Price-control legislation advances, or insurers cut guidance."
+  },
+  "MLPX": {
+   "sleeve": "Real assets",
+   "role": "Real-asset income",
+   "why": "Pipelines are paid fees for the volume they carry, not the oil price, which is why the fund rose about 25% this year while oil fell. US gas demand keeps growing from LNG exports and power plants for data centers.",
+   "vs": "Not energy producers (XLE): they live on the oil price, and energy is the one sector expected to see earnings fall in 2027. Not AMLP: it is taxed as a corporation, which drags returns.",
+   "risk": "A recession that cuts volumes, or an oil glut that slows drilling.",
+   "add": "US gas output and LNG exports keep setting records; companies raise payouts.",
+   "trim": "Volumes fall for two quarters, or payouts are cut."
+  },
+  "GRID": {
+   "sleeve": "Real assets",
+   "role": "AI bottleneck, staged",
+   "why": "Data centers can’t open without transformers, switchgear and grid hookups; shortages have delayed or canceled about half of planned US builds. Equipment makers have multi-year backlogs, yet the fund is about 20% below its high.",
+   "vs": "Not broad infrastructure (PAVE) or industrials (XLI): they mix in construction, airlines and defense. GRID is the pure electrification bet.",
+   "risk": "It trades as an AI bet: if Big Tech cuts spending, orders slow.",
+   "add": "Big Tech holds 2027 capex in late January; utilities raise grid budgets; backlogs keep growing.",
+   "trim": "Capex guidance cut, or backlogs shrink for two quarters."
+  },
+  "MBB": {
+   "sleeve": "Protection",
+   "role": "Bond income",
+   "why": "Government-backed mortgage bonds pay more than Treasuries with almost no default risk. Trimmed to 8% because long rates can keep rising while the Fed hikes.",
+   "vs": "Not corporate bonds (LQD): little extra pay for credit risk. Not long Treasuries: more rate risk for less income.",
+   "risk": "Long rates keep rising, or rate swings make refinancing unpredictable.",
+   "add": "The Fed signals its last hike.",
+   "trim": "The 10-year yield keeps climbing with inflation."
+  },
+  "IGV": {
+   "sleeve": "Stocks",
+   "role": "Fear reversal, staged",
+   "why": "Software had its worst quarter against the S&P on record in early 2026 on fears that AI would replace it, yet analysts still expect solid 2027 earnings growth. Renewals have held, and the fund is still about 7% below its high. A first 5% step; the second waits for February reports.",
+   "vs": "Not cybersecurity (CIBR), 2026’s best theme at +69%: that fear has already reversed, and the fund sits at a record high far above its trend.",
+   "risk": "Big vendors cut seats or guidance, or a new AI product restarts the selloff.",
+   "add": "February reports show steady renewals and AI add-on revenue.",
+   "trim": "Seat cuts or guidance cuts at the large vendors."
+  },
+  "SMH": {
+   "sleeve": "Stocks",
+   "role": "Rebound candidate, staged",
+   "why": "Nvidia and Micron are expected to provide about half of the S&P’s 2027 earnings growth, yet the chip fund is a third below its high. Small and staged, because the AI-spending question is unresolved.",
+   "vs": "Not Korea or Taiwan funds: the same chip bet with more currency and political risk.",
+   "risk": "Big Tech cuts AI spending, new export rules, or memory prices roll over.",
+   "add": "Late-January reports hold or raise 2027 capex, and memory prices keep rising.",
+   "trim": "Capex cuts or inventory building; capped at 5% until the spending question is answered."
+  },
+  "INDA": {
+   "sleeve": "Stocks",
+   "role": "Diversifying country",
+   "why": "India’s market is driven by domestic growth, not AI hardware, so it can hold up when chips sell off. It fell this year as foreign investors left, which leaves room to recover; Standard Chartered is overweight.",
+   "vs": "Not Japan, Korea or Taiwan: in 2026 they moved with US AI chips, so they no longer diversify (we exited Japan for this reason).",
+   "risk": "Earnings downgrades, high valuations, or a stronger dollar driving foreign money out.",
+   "add": "Earnings estimates keep rising and foreign investors return.",
+   "trim": "Earnings are cut for two quarters."
   }
  },
  "groups": {
@@ -793,5 +828,5 @@
    }
   ]
  },
- "holdings_note": "Signals are based on fundamentals: earnings estimates, company guidance, policy and spreads. The live tags show price trend only as a risk check. If a fund falls below its long-term average while our fundamental case says it should be rising, that is a prompt to re-examine the case, not an automatic sell. Trend rules have a decent record as risk control, but they are not a reason to own anything."
+ "holdings_note": "Signals are fundamental (estimates, guidance, policy, spreads). Price trend is shown only as a risk check."
 }

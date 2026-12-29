@@ -357,3 +357,24 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
 #actnow .ls-f small { grid-column: 2; color: var(--an-mut); font-size: 12px; } #actnow .ls-f .stn { justify-self: start; }
 @media (max-width: 760px) { #actnow .ls3 { grid-template-columns: minmax(0, 1fr); } #actnow .fw-grid.q { grid-template-columns: minmax(0, 1fr); } }
 #actnow .fw-ok { font: 11px "IBM Plex Mono", monospace; color: var(--an-up); }
+#actnow .mh-sum { font-size: 14.5px; margin: 2px 0 10px; max-width: none; }
+#actnow .mh-g h4 { margin: 14px 0 2px; font: 600 11.5px "IBM Plex Mono", monospace; text-transform: uppercase; letter-spacing: .05em; color: var(--an-mut); border-bottom: 2px solid var(--an-ink); padding-bottom: 4px; }
+#actnow .mh-g h4 span { float: right; color: var(--an-ink); }
+#actnow details.mh { border-bottom: 1px solid var(--an-line); }
+#actnow .mh summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 3em 7em minmax(13em, 17em) minmax(0, 1fr); gap: 4px 14px; align-items: center; padding: 9px 0; }
+#actnow .mh summary::-webkit-details-marker { display: none; }
+#actnow .mh summary:hover { background: #fafbfc; }
+#actnow .mh .w { font: 700 15px "IBM Plex Mono", monospace; text-align: right; }
+#actnow .mh .bar { height: 10px; background: #eef0f3; border-radius: 3px; overflow: hidden; } #actnow .mh .bar i { display: block; height: 100%; background: var(--an-acc); }
+#actnow .mh .t b { font-family: "IBM Plex Mono", monospace; } #actnow .mh .t small { display: block; color: var(--an-mut); font-size: 12px; }
+#actnow .mh .t em { font: 600 11px "IBM Plex Mono", monospace; font-style: normal; padding: 0 5px; border-radius: 3px; margin-left: 4px; }
+#actnow .mh .t em.new { background: #e3ecfa; color: #1f4f99; } #actnow .mh .t em.up { background: #e2efe6; color: #12603a; } #actnow .mh .t em.dn { background: #f8dcd5; color: #8a2a22; }
+#actnow .mh .one { font-size: 13.5px; color: var(--an-ink2); }
+#actnow .mh dl { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: 5px 12px; margin: 0 0 10px; padding: 4px 0 6px calc(3em + 14px); font-size: 13.5px; }
+@media (max-width: 760px) { #actnow .mh summary { grid-template-columns: 2.6em minmax(0, 1fr); } #actnow .mh .bar { display: none; } #actnow .mh .one { grid-column: 2; } #actnow .mh dl { grid-template-columns: minmax(0, 1fr); padding-left: 0; } }
+#actnow .yr { margin: 4px 0 14px; padding: 12px 18px; border-left: 5px solid var(--an-acc); background: #f4f6fa; }
+#actnow .yr h4 { margin: 0 0 6px; font-size: 16px; color: var(--an-ink); }
+#actnow .yr ul { margin: 0; padding-left: 18px; font-size: 14.5px; } #actnow .yr li { margin-bottom: 5px; } #actnow .yr li.tk { font-weight: 600; list-style: "\2192  "; }
+#actnow .tl button { flex: 1 0 80px; }
+#actnow .fw-grid.q0 { grid-template-columns: minmax(140px, 220px) minmax(0, 1fr); max-width: 720px; } #actnow .fw-grid.q0 .fw-c { min-height: 0; flex-direction: row; flex-wrap: wrap; }
+#actnow .fw-grid.q0 .fw-a { justify-content: flex-start; align-items: center; }
