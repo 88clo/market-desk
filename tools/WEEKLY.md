@@ -136,3 +136,9 @@ The claude.ai copy can't load live data, so it shows what is built in. After com
 2. Get the current version of artifact `0ffde6da-7b36-47d7-a975-440140c8b050` (get_artifact), then upload
    `/tmp/market-desk-hub.html` as `index.html` with publish_files, passing that version as base_version.
    If the tool isn't available in the run, skip this step and say so in the summary.
+3. The three dashboards have claude.ai copies too. Run `python3 tools/build_artifacts.py /home/claude/pub`
+   (writes spx.html, downturn.html, etf.html with today's data built in; the scheduled task supplies the
+   MD_ETF_CHAT setting), then for each, get_artifact and publish_files with base_version = its current
+   version: spx.html -> 8ca3e439-4c17-4710-8066-5a2718dcdb9b, downturn.html -> 6fd802f2-e051-4fb3-8c6e-8a6976d20952,
+   etf.html -> cb4d69ad-3ec2-4ac8-a8e1-2249d63e52b0, each as `index.html`. If a copy's current version was not
+   made by this daily update (someone edited it in claude.ai), skip that copy and say so in the summary.

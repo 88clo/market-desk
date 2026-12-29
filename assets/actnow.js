@@ -7,6 +7,7 @@
   var RAW = 'https://raw.githubusercontent.com/88clo/market-desk/main/data/';
   var LOCAL = '../data/';
   function get(name) {
+    if (window.MD_DATA && window.MD_DATA[name]) return Promise.resolve(window.MD_DATA[name]);  // built-in copy (claude.ai pages)
     var t = Math.floor(Date.now() / 6e5);
     return fetch(RAW + name + '?t=' + t, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .catch(function () { return fetch(LOCAL + name + '?t=' + t).then(function (r) { return r.json(); }); });
@@ -111,7 +112,7 @@
 
   function sec(t, sub, id) { return '<h3>' + t + '</h3>' + (sub ? '<p class="an-sub">' + sub + '</p>' : '') + '<div id="' + id + '" class="md-box"></div>'; }
   function render(L, V, C, N, H, DR) {
-    var head = '<div class="an-hd"><div><span class="k">Act now · updated ' + fd(V.date) + '</span><h2>' + esc(V.headline) + '</h2></div><span class="asof">Prices as of ' + fd(L.date) + ' close · refresh automatically</span></div>';
+    var head = '<div class="an-hd"><div><span class="k">Act now · updated ' + fd(V.date) + '</span><h2>' + esc(V.headline) + '</h2></div><span class="asof">Prices as of ' + fd(L.date) + ' close · ' + (window.MD_DATA ? 'updated each morning' : 'refresh automatically') + '</span></div>';
     var body = '';
     if (VIEW === 'spx') body = gauges(L) + sec('The whole market', 'All 500 stocks in 11 sectors, each split into 2\u20134 subgroups of companies that move for the same reasons. Pick a period.', 'mdMap') + sec('What actually moves a stock', '', 'mdLesson') + sec('Looking forward: where 2027 earnings come from', V.forward ? V.forward.intro : '', 'mdFwd') + stage(V, L) + act(V, L) + sec('Finding 2027\u2019s big winners early', V.winners.intro, 'mdCand') + screen(L, true) + score(L, C) + allStocks(L, N);
     else if (VIEW === 'downturn') body = gauges(L) + stage(V, L) + sec('Is the fall over?', '', 'mdIsLow') + sec('Where this decline sits', 'Every S&amp;P 500 decline of 10% or more since 1950, and today\u2019s.', 'mdCycle') + sec('Why this fall looked different', '', 'mdDiff') + sec('What worked in each stage of a decline', 'The big picture from the 8 declines since 2000, with this one alongside.', 'mdStage') + sec('The rebound: history vs this time', '', 'mdReb') + sec('This decline next to the big ones', '', 'mdPaths') + sec('Where the damage is', 'A broad bear market drags every sector down together; compare how far apart these are.', 'mdDmg') + sec('The long view: price, earnings and value', 'Why declines are dents, and what today\u2019s price assumes.', 'mdVal') + '<div id="mdEps"></div>' + scen(V) + sec('What to do now, across the whole portfolio', 'Every sleeve, not just the highlights: our stance, the funds, why, and what would change it.', 'mdSleeves') + score(L, C);
