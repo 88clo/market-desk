@@ -38,14 +38,17 @@ Otherwise append one object for the week that just ended (Monday's date as `week
 
 ## 2. Every day: refresh exactly 3–4 notes in `data/brief.json` (Worth knowing)
 
-**Who it's for:** a CEO. Each note should be the story a chief executive would bring up with a board,
-a peer CEO or an investor this week: it changes the business, policy, market, geopolitical or technology
-picture, or it is the conversation everyone in senior business circles is having. Prefer consequence over
-charm. Skip local color, festivals, quirky studies, minor sports results and small human-interest items
-unless they carry a big business or policy point. Inside each section, ask "what here would a CEO be
-expected to know about?" (for Sports: the business of sport, a major deal, a league-wide change, or a
-genuinely historic result; for Film/Stage/Books: the industry, a big deal or a cultural moment everyone
-is discussing; for New York: city economy, policy, real estate, big employers, the mayor).
+**Who it's for:** a sharp, well-read, high-achieving reader (think a CEO or a top investor) who wants
+things worth raising over a good dinner. It does not have to be business. It has to feel highbrow and
+meaningful: a story that changes how you see the world, a real breakthrough, a big idea, a cultural moment
+people of substance are discussing, a consequential decision or a remarkable life. The test: would a
+thoughtful, accomplished person find it interesting and want to talk about it? Skip small local color,
+festivals and novelty events, celebrity gossip, quirky surveys, routine game results, crime blotter and
+service pieces. Inside each section, pick the most significant or intellectually interesting story (for
+Sports: a historic feat, the money and power behind the game, or a story that says something larger; for
+Film/Stage/Books: an important work, a major artistic or industry shift, or a cultural moment; for
+New York: what is shaping the city — its economy, architecture, institutions, big decisions; for Science:
+genuine discoveries, not lifestyle studies).
 
 Each item has `cat`, `g`, `head` (≤ 60 chars), `hook` (1–2 sentences), `deep` (one paragraph: why it
 matters, the non-obvious angle, what to watch), `ask` (a question that starts a real conversation),
