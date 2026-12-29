@@ -144,6 +144,9 @@ A new lesson that restates an existing one in the same cell is not new: log it a
   `status` "confirmed" once it has held in three different months, "overturned" when the evidence clearly
   goes against it (say why in the log); (3) add genuinely new lessons, tied to specific calls or forecasts;
   (4) read the last review before writing the new one in calls.json, and say which lessons it builds on.
+- **Quarter and year scorecards** ("What worked, period by period" on the Lessons page) are computed by
+  tools/update_live.py with a noise filter; nothing to write by hand. In the monthly review, when a
+  lesson's evidence comes from that table, cite the period and fund (e.g. "Q4 2026: CIBR +20 vs S&P").
 - **Each January:** add a `reviews` entry for the year just ended (`year`, `date`, `covers`, `start` = what
   we expected, `right`, `surprised`, `carry` = what we take forward), from the forecasts and lessons.
 

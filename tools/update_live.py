@@ -213,7 +213,7 @@ def history():
                 val.append([row['Date'][:7], round(float(row['SP500']), 1), round(float(row['Earnings']), 2) if row['Earnings'] else None, round(float(row['PE10']), 1) if row['PE10'] else None])
     except Exception as ex:
         print('valuation fail', ex, file=sys.stderr)
-    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'stages': stg, 'val': val, 'ledger': score_ledger(P), 'paths': paths, 'step': 2, 'underwater': uw},
+    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'stages': stg, 'val': val, 'ledger': score_ledger(P), 'periods': periods(), 'paths': paths, 'step': 2, 'underwater': uw},
               open(os.path.join(ROOT, 'data', 'history.json'), 'w'), separators=(',', ':'))
     print('history', len(out_eps), 'episodes,', len(paths), 'paths')
 
@@ -303,6 +303,90 @@ def score_ledger(P):
         except Exception as e:
             print('ledger check fail', f['id'], e, file=sys.stderr)
     return out
+
+
+def fetch_monthly(sym):
+    url = 'https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=1512086400&period2=9999999999&interval=1mo' % urllib.parse.quote(sym)
+    for k in range(3):
+        try:
+            r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60))['chart']['result'][0]
+            a = (r['indicators'].get('adjclose') or [{}])[0].get('adjclose') or r['indicators']['quote'][0]['close']
+            out = {}
+            for t, v in zip(r['timestamp'], a):
+                if v: out[dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()[:7]] = v  # YYYY-MM -> month-end value
+            return out
+        except Exception:
+            time.sleep(1 + k)
+    return {}
+
+
+def periods():
+    """What worked each quarter and year since 2023, with a noise filter.
+    A move counts only if the fund beat or lagged the S&P 500 by at least 5 points AND by at least
+    1.5 times that fund's own typical quarterly gap (its standard deviation since 2018). A surprise is a
+    reversal: the gap changed sign and by at least 2 typical gaps from the previous period."""
+    syms = list(ETF)
+    with ThreadPoolExecutor(8) as ex:
+        M = dict(zip(syms, ex.map(fetch_monthly, syms)))
+    spy = M.get('SPY') or {}
+    months = sorted(spy)
+    if not months:
+        return None
+    now = months[-1]
+    def ends(kind):
+        out = []
+        for m in months:
+            y, mo = int(m[:4]), int(m[5:])
+            if (kind == 'q' and mo in (3, 6, 9, 12)) or (kind == 'y' and mo == 12) or m == now:
+                out.append(m)
+        return sorted(set(out))
+    def label(m, kind, prev):
+        y, mo = int(m[:4]), int(m[5:])
+        cur = dt.datetime.now(NY).date()
+        partial = m == now and (cur.strftime('%Y-%m') == m or not ((kind == 'q' and mo in (3, 6, 9, 12)) or (kind == 'y' and mo == 12)))
+        base = 'Q%d %d' % ((mo - 1) // 3 + 1, y) if kind == 'q' else str(y)
+        return base + (' so far' if partial else '')
+    res = {}
+    for kind in ('q', 'y'):
+        E_ = ends(kind)
+        gaps = {}  # sym -> list of (end, gap)
+        for i in range(1, len(E_)):
+            a, b = E_[i - 1], E_[i]
+            if not (spy.get(a) and spy.get(b)): continue
+            sr = (spy[b] / spy[a] - 1) * 100
+            for s in syms:
+                h = M.get(s) or {}
+                if s == 'SPY' or not (h.get(a) and h.get(b)): continue
+                gaps.setdefault(s, []).append((b, (h[b] / h[a] - 1) * 100 - sr, (h[b] / h[a] - 1) * 100))
+        def sd(xs):
+            xs = [x for x in xs]; m = sum(xs) / len(xs)
+            return (sum((x - m) ** 2 for x in xs) / max(1, len(xs) - 1)) ** 0.5
+        sig = {s: max(2.0, sd([g for _, g, _ in v])) for s, v in gaps.items() if len(v) >= 6}
+        rows = []
+        for i in range(1, len(E_)):
+            a, b = E_[i - 1], E_[i]
+            if b < ('2023-03' if kind == 'q' else '2023-12') or not (spy.get(a) and spy.get(b)): continue
+            sr = (spy[b] / spy[a] - 1) * 100
+            items, prevgap = [], {}
+            for s, v in gaps.items():
+                d = dict((e, (g, r)) for e, g, r in v)
+                if b in d and s in sig:
+                    g, r = d[b]; items.append({'s': s, 'g': round(g, 1), 'r': round(r, 1), 'z': round(g / sig[s], 2)})
+                    if a in d: prevgap[s] = d[a][0]
+            sigs = [x for x in items if abs(x['g']) >= 5 and abs(x['z']) >= 1.5]
+            worked = sorted([x for x in sigs if x['g'] > 0], key=lambda x: -x['g'])[:4]
+            failed = sorted([x for x in sigs if x['g'] < 0], key=lambda x: x['g'])[:4]
+            sur = []
+            for x in items:
+                if x['s'] in prevgap:
+                    pg = prevgap[x['s']]; ch = x['g'] - pg
+                    if pg * x['g'] < 0 and abs(ch) >= 2 * sig[x['s']] * 1.0 and abs(x['g']) >= 5:
+                        sur.append({'s': x['s'], 'from': round(pg, 1), 'to': x['g'], 'z': round(ch / sig[x['s']], 1)})
+            sur = sorted(sur, key=lambda x: -abs(x['z']))[:3]
+            rows.append({'p': label(b, kind, a), 'end': b, 'spx': round(sr, 1), 'worked': worked, 'failed': failed, 'surprise': sur,
+                         'noise': len([x for x in items if abs(x['g']) >= 5]) - len(sigs), 'n': len(items)})
+        res[kind] = rows[::-1]
+    return res
 
 
 if __name__ == '__main__':
