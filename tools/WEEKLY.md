@@ -119,6 +119,14 @@ You keep the views honest and the record growing:
 ## 2c. The learning ledger (`data/ledger.json`, shown on the Lessons page and in every dashboard's strip)
 
 The point is to compound what we learn instead of writing a fresh, inconsistent view each month.
+
+**Everything sits on one framework** (`framework` in the file): six `areas` of the universe (market,
+stocks, sectors, world, rates, real) × four `drivers` of returns (earnings, expect, policy, shock), plus
+five `process` decisions (select, size, time, hedge, calibrate). Every new lesson needs `area`, `driver`,
+`process` and a `short` title (≤ 40 chars); every new forecast and event needs `area` and `driver`.
+Do not add areas or drivers casually: the point is a stable map. When the monthly review adds forecasts,
+aim some at the blind spots the Lessons page lists (cells with no lesson), so the map fills in over time.
+A new lesson that restates an existing one in the same cell is not new: log it as evidence on that lesson.
 **Never edit or delete a past forecast, event or lesson's wording.** Add, resolve and log only.
 
 - **Whenever a view sets a dated, checkable expectation** (a new headline, stage call, candidate or

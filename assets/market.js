@@ -403,6 +403,57 @@ window.MD = (function () {
   }
 
   /* ---------- Lessons and track record (learning ledger) ---------- */
+  function frameworkMap(LG, L, H) {
+    var FW = LG.framework; if (!FW) return '';
+    var EV = (LG.events || {}).items || [], F = LG.forecasts || [], LV = (H && H.ledger) || {};
+    var GA = { 'US market & style': 'market', 'US sectors': 'sectors', 'Industries & themes': 'sectors', 'Countries': 'world', 'Real assets': 'real', 'Bonds & diversifiers': 'rates' };
+    var areaOf = function (sym) { var e = L.etf[sym]; return e ? (GA[e.g] || 'market') : (L.stocks[sym] ? 'stocks' : 'market'); };
+    var calls = (L.track || []).map(function (t) { return { a: areaOf(t.sym), edge: t.edge }; });
+    var st = { holding: 'nt', confirmed: 'ow', overturned: 'uw' };
+    var chip = function (x) { return '<button type="button" class="fw-chip ' + (st[x.status] || 'nt') + '" data-l="' + esc(x.id) + '">' + esc(x.short || x.text) + '</button>'; };
+    var rec = function (a, d) {
+      var ev = EV.filter(function (e) { return e.area === a && e.driver === d; }), sc = ev.filter(function (e) { return e.result === 'right' || e.result === 'wrong'; }), r = sc.filter(function (e) { return e.result === 'right'; }).length, u = ev.filter(function (e) { return e.result === 'unforecast'; }).length;
+      var fo = F.filter(function (f) { return f.area === a && f.driver === d; });
+      var bits = [];
+      if (sc.length) bits.push(r + '/' + sc.length + ' events as expected');
+      if (u) bits.push(u + ' surprise' + (u > 1 ? 's' : ''));
+      if (fo.length) bits.push(fo.length + ' open forecast' + (fo.length > 1 ? 's' : '') + ' (' + fo.filter(function (f) { return LV[f.id] && LV[f.id].ok; }).length + ' ahead)');
+      return bits.length ? '<small class="fw-rec">' + bits.join(' · ') + '</small>' : '';
+    };
+    var head = '<div class="fw-c fw-h"></div>' + FW.drivers.map(function (d) { return '<div class="fw-c fw-h"><b>' + esc(d.name) + '</b><small>' + esc(d.q) + '</small></div>'; }).join('');
+    var rows = FW.areas.map(function (a) {
+      var cs = calls.filter(function (c) { return c.a === a.id; }), edge = cs.length ? cs.reduce(function (s, c) { return s + c.edge; }, 0) / cs.length : null;
+      return '<div class="fw-c fw-a"><b>' + esc(a.name) + '</b><small>' + esc(a.desc) + '</small>' + (cs.length ? '<small class="fw-rec">' + cs.length + ' calls, avg edge <i class="' + (edge > 0 ? 'up' : 'dn') + '">' + pc(edge) + '</i></small>' : '') + '</div>' +
+        FW.drivers.map(function (d) {
+          var ls = (LG.lessons || []).filter(function (x) { return x.area === a.id && x.driver === d.id; }), r = rec(a.id, d.id);
+          return '<div class="fw-c' + (ls.length || r ? '' : ' empty') + '" data-d="' + esc(d.name) + '">' + (ls.length ? ls.map(chip).join('') : '<span class="fw-none">' + (r ? 'No lesson yet' : 'Blind spot') + '</span>') + r + '</div>';
+        }).join('');
+    }).join('');
+    var proc = '<div class="fw-proc">' + FW.process.map(function (p) {
+      var ls = (LG.lessons || []).filter(function (x) { return x.process === p.id; });
+      return '<div><span class="k">' + esc(p.q) + '</span><b>' + esc(p.name) + '</b>' + (ls.length ? ls.map(chip).join('') : '<span class="fw-none">Blind spot</span>') + '</div>';
+    }).join('') + '</div>';
+    var blind = []; FW.areas.forEach(function (a) { FW.drivers.forEach(function (d) { if (!(LG.lessons || []).some(function (x) { return x.area === a.id && x.driver === d.id; })) blind.push(a.name + ' \u00d7 ' + d.name.toLowerCase()); }); });
+    return '<p class="an-sub">' + esc(FW.intro) + '</p><div class="fw-grid">' + head + rows + '</div>' +
+      '<h4 class="md-h4">How we act on it <small>each lesson also sits under the decision it changes</small></h4>' + proc +
+      '<div class="fw-detail" aria-live="polite"><span class="fw-none">Tap a lesson to see the evidence behind it and how it has held up.</span></div>' +
+      '<p class="md-cap"><b>Biggest blind spots (' + blind.length + ' of ' + FW.areas.length * FW.drivers.length + ' cells):</b> ' + esc(blind.slice(0, 8).join('; ')) + (blind.length > 8 ? '\u2026' : '') + '. The monthly review should aim new forecasts here. Chip colours: grey holding, green confirmed, red overturned.</p>';
+  }
+  function wireFramework(el, LG, L, H) {
+    var FW = LG.framework || {}, an = {}, dn = {}, pn = {};
+    (FW.areas || []).forEach(function (a) { an[a.id] = a.name; }); (FW.drivers || []).forEach(function (d) { dn[d.id] = d.name; }); (FW.process || []).forEach(function (p) { pn[p.id] = p.name; });
+    var LV = (H && H.ledger) || {};
+    el.querySelectorAll('.fw-chip').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var x = (LG.lessons || []).filter(function (l) { return l.id === b.getAttribute('data-l'); })[0]; if (!x) return;
+        el.querySelectorAll('.fw-chip').forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-l') === x.id); });
+        var rel = (LG.forecasts || []).filter(function (f) { return f.area === x.area && f.driver === x.driver; });
+        el.querySelector('.fw-detail').innerHTML = '<span class="k">' + esc(an[x.area] || '') + ' \u00d7 ' + esc(dn[x.driver] || '') + ' · ' + esc(pn[x.process] || '') + ' · ' + esc(x.status) + ' since ' + esc(x.first) + '</span><b>' + esc(x.text) + '</b><p>' + esc(x.evidence) + '</p>' +
+          ((x.log || []).length ? '<ul>' + x.log.map(function (l) { return '<li><b>' + esc(l.date) + '</b> ' + esc(l.note) + '</li>'; }).join('') + '</ul>' : '<p class="fw-none">No monthly check yet. The next review will mark whether it held.</p>') +
+          (rel.length ? '<p><b>Forecasts that test this area:</b> ' + rel.map(function (f) { return esc(f.claim) + (LV[f.id] ? ' <i>(' + esc(LV[f.id].text) + ')</i>' : ''); }).join(' · ') + '</p>' : '');
+      });
+    });
+  }
   function lessonsPage(el, LG, L, H, C) {
     if (!LG) { el.innerHTML = '<p class="an-sub">The learning ledger could not be loaded.</p>'; return; }
     var EV = (LG.events || {}).items || [], sched = EV.filter(function (e) { return e.result === 'right' || e.result === 'wrong'; }), right = sched.filter(function (e) { return e.result === 'right'; });
@@ -423,9 +474,10 @@ window.MD = (function () {
         '<div><b>' + unf.length + '</b><span>market-moving events that were on no calendar, ours included. They moved prices most.</span></div>' +
         '<div><b>' + pc(av(cuts)) + ' / ' + pc(av(adds)) + '</b><span>cut calls vs add calls, average edge over the S&amp;P since each call (live)</span></div>' +
         '<div><b>' + onTrack + ' of ' + checkable + '</b><span>open forecasts ahead so far (live); ' + F.length + ' open in all</span></div></div>' +
+      '<h3>The map: what we have learned, and where</h3>' + frameworkMap(LG, L, H) +
       (R ? '<h3>' + R.year + ' in review</h3><p class="an-sub">' + esc(R.covers) + '</p><div class="md-rev4">' + col4('What we expected', R.start, 'a') + col4('Where we were right', R.right, 'b') + col4('Where we were surprised', R.surprised, 'c') + col4('What we carry forward', R.carry, 'd') + '</div>' : '') +
-      '<h3>Lessons so far</h3><p class="an-sub">Each lesson is dated and stays on the record. A monthly review marks it confirmed or overturned with the evidence, so the dashboards build on what we learn instead of starting fresh.</p><div class="md-lsn">' +
-        (LG.lessons || []).map(function (x) { return '<div>' + badge(x.status) + '<b>' + esc(x.text) + '</b><p>' + esc(x.evidence) + '</p>' + (x.log || []).map(function (l) { return '<p class="lg"><span>' + esc(l.date) + '</span> ' + esc(l.note) + '</p>'; }).join('') + '<small>First noted ' + esc(x.first) + '</small></div>'; }).join('') + '</div>' +
+      '<details class="an-more"><summary>All lessons as cards (' + (LG.lessons || []).length + ')</summary><p class="an-sub">Each lesson is dated and stays on the record. A monthly review marks it confirmed or overturned with the evidence.</p><div class="md-lsn">' +
+        (LG.lessons || []).map(function (x) { return '<div>' + badge(x.status) + '<b>' + esc(x.text) + '</b><p>' + esc(x.evidence) + '</p>' + (x.log || []).map(function (l) { return '<p class="lg"><span>' + esc(l.date) + '</span> ' + esc(l.note) + '</p>'; }).join('') + '<small>First noted ' + esc(x.first) + '</small></div>'; }).join('') + '</div></details>' +
       '<h3>Open forecasts</h3><p class="an-sub">Each has a date to resolve by and, where prices can check it, a live reading.</p><div class="md-tw"><table class="md-rb"><thead><tr><th>Forecast</th><th>Made</th><th>Resolve by</th><th>Live check</th><th>Status</th></tr></thead><tbody>' +
         F.map(function (f) { var v = LV[f.id], st = f.status !== 'open' ? f.status : v ? (v.ok ? 'Ahead so far' : 'Behind so far') : 'Open'; return '<tr><td><b>' + esc(f.claim) + '</b><p class="show-s">' + esc(v ? v.text : '') + '</p></td><td>' + esc(f.date) + '<br><small>' + esc(f.src) + '</small></td><td>' + esc(f.resolve) + '</td><td class="hide-s">' + esc(v ? v.text : 'Checked at the monthly review') + '</td><td><span class="stn ' + (/Ahead|right/i.test(st) ? 'ow' : /Behind|wrong/i.test(st) ? 'uw' : 'nt') + '">' + esc(st) + '</span></td></tr>'; }).join('') + '</tbody></table></div>' +
       '<h3>How well calibrated are we?</h3><p class="an-sub">When we said an event was 70% likely, did it happen about 70% of the time? Only events with a stated percentage count.</p><div class="md-cal">' +
@@ -435,6 +487,7 @@ window.MD = (function () {
         EV.slice().reverse().map(function (e) { var m = { right: ['As expected', 'ow'], wrong: ['Not as expected', 'uw'], unforecast: ['Not on our list', 'nt'], open: ['Waiting', 'nt'] }[e.result] || ['\u2014', 'nt']; return '<tr><td>' + esc(e.date) + '</td><td><b>' + esc(e.event) + '</b><p class="show-s">' + esc(e.what) + '</p></td><td>' + esc(e.expected) + '</td><td><span class="stn ' + m[1] + '">' + m[0] + '</span></td></tr>'; }).join('') + '</tbody></table></div><p class="md-cap">' + esc(LG.events.source) + '.</p></details>' +
       '<h3>Monthly reviews</h3>' + ((C && C.reviews) || []).slice().reverse().map(function (r) { return '<div class="an-rev"><span class="k">' + esc(r.date) + ' · ' + esc(r.period || '') + '</span><p>' + esc(r.score) + '</p><div class="cols"><div><h4>What we learned</h4><ul>' + r.learned.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div><div><h4>What we changed</h4><ul>' + r.changed.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div></div>'; }).join('');
   }
+  function lessonsPageWired(el, LG, L, H, C) { lessonsPage(el, LG, L, H, C); if (LG) wireFramework(el, LG, L, H); }
   function lessonStrip(el, LG, view) {
     if (!LG || !LG.lessons) return;
     var pick = { spx: ['avoid-losers', 'expectations', 'policy-traps'], downturn: ['hedges-depend', 'unforecast', 'stage-in'], etf: ['fundamentals-first', 'crowded-confidence', 'hedges-depend'] }[view] || [];
@@ -464,7 +517,7 @@ window.MD = (function () {
     try { if (q('mdIsLow')) isLow(q('mdIsLow'), V, L, H); } catch (e) { console.error(e); }
     try { if (q('mdDiff')) different(q('mdDiff'), V); } catch (e) { console.error(e); }
     try { if (q('mdReb')) reboundView(q('mdReb'), V, H); } catch (e) { console.error(e); }
-    try { if (q('mdLessons')) lessonsPage(q('mdLessons'), LG, L, H, C); } catch (e) { console.error(e); }
+    try { if (q('mdLessons')) lessonsPageWired(q('mdLessons'), LG, L, H, C); } catch (e) { console.error(e); }
     try { if (q('mdStrip')) lessonStrip(q('mdStrip'), LG, root.getAttribute('data-view')); } catch (e) { console.error(e); }
     try { if (q('mdHold')) holdings(q('mdHold'), V, L, C); } catch (e) { console.error(e); }
   }
