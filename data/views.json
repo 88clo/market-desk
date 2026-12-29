@@ -257,7 +257,7 @@
    "sleeve": "AI hardware and tech",
    "stance": "Underweight, building",
    "etf": "SMH",
-   "w": 18,
+   "w": 20,
    "why": "A third below its high; history says the hardest-hit area leads the rebound, but capex guidance in late January decides it.",
    "change": "Add the next third if late-January reports hold 2027 capex; stop adding if capex is cut."
   },
@@ -265,7 +265,7 @@
    "sleeve": "Software",
    "stance": "Building",
    "etf": "IGV",
-   "w": 12,
+   "w": 10,
    "why": "The fear that AI replaces software is fading while 2027 estimates hold; a first 5% step.",
    "change": "Add a second step if February reports show steady renewals; stop if large vendors cut guidance."
   },
@@ -297,7 +297,7 @@
    "sleeve": "International developed",
    "stance": "Overweight Japan",
    "etf": "DXJ",
-   "w": 12,
+   "w": 14,
    "why": "Rising earnings at 15×, governance reform, and hedging earns the rate gap; Europe still lacks momentum.",
    "change": "Trim if 2027 estimates are cut or the yen surges."
   },
@@ -393,7 +393,18 @@
     }
    ],
    "case": "Analysts expect health care to be the only sector besides tech to grow earnings more than 20% in 2027. Two years of drug-pricing fear cut the multiple; recovering earnings and patent-cliff dealmaking can re-rate it.",
-   "wrong": "The 2027 health-care earnings-growth forecast falls below 15%."
+   "wrong": "The 2027 health-care earnings-growth forecast falls below 15%.",
+   "bear": "Drug-pricing policy can hit at any time, and Eli Lilly is a large share of the fund, so it rests heavily on obesity drugs delivering.",
+   "hurdle": "The roughly 22% 2027 sector growth forecast must hold through the Q4 results season and the J.P. Morgan conference.",
+   "top": {
+    "name": "Eli Lilly",
+    "w": 14.2,
+    "asof": "Feb 2026",
+    "growth": "Earnings expected +43% in 2027 on revenue +16%",
+    "pe": "About 27× 2027 earnings",
+    "test": "Supports",
+    "note": "Fast growth at a reasonable multiple for it. Weight raised to 16%."
+   }
   },
   "MLPX": {
    "sleeve": "Real assets",
@@ -431,7 +442,18 @@
     }
    ],
    "case": "The EIA expects LNG exports to rise to 19.2 billion cubic feet a day in 2027 as three new Gulf Coast terminals start, on top of data-center gas power. Pipelines earn fees on volume, so a softer gas price doesn't hurt them and more volume helps.",
-   "wrong": "The terminal start-ups slip a year, or a major pipeline cuts its payout."
+   "wrong": "The terminal start-ups slip a year, or a major pipeline cuts its payout.",
+   "bear": "Steady, not fast: the top holding expects about 5% earnings growth, the same profile that kept water (PHO) out of the model.",
+   "hurdle": "LNG volumes must lift fee growth above that 5% pace, which the second half of 2027 start-ups could do.",
+   "top": {
+    "name": "TC Energy",
+    "w": 9.1,
+    "asof": "Oct 15",
+    "growth": "Earnings expected +5% in 2027",
+    "pe": "About 15× earnings",
+    "test": "Weak",
+    "note": "A steady compounder, unlikely to beat VOO by much. Weight cut to 6%."
+   }
   },
   "GRID": {
    "sleeve": "AI build-out",
@@ -469,7 +491,18 @@
     }
    ],
    "case": "Transformer demand outruns supply, with lead times of up to five years. GE Vernova's grid backlog rose about 60% in a year to $42bn, and it expects total backlog of at least $250bn in 2027. Revenue converts from that backlog at rising margins, so 2027 earnings are more visible than the 'AI pause' price implies.",
-   "wrong": "Orders fall from a year earlier at two of GE Vernova, Eaton and Quanta."
+   "wrong": "Orders fall from a year earlier at two of GE Vernova, Eaton and Quanta.",
+   "bear": "Washington wants data centers to pay for their own grid upgrades (the House passed a bill 417–3), local moratoriums are spreading, and if data-center building slows, grid orders follow.",
+   "hurdle": "Cost rules shift who pays, not whether the grid gets built, and a bipartisan permitting bill would speed transmission. The test: orders keep growing as cost rules tighten.",
+   "top": {
+    "name": "Johnson Controls",
+    "w": 8.6,
+    "asof": "Nov 4",
+    "growth": "Earnings expected +21% next fiscal year on revenue +8%",
+    "pe": "About 24× next year's earnings",
+    "test": "Supports",
+    "note": "Building and data-center cooling rather than pure grid, but growth is healthy at a fair price."
+   }
   },
   "IGV": {
    "sleeve": "AI build-out",
@@ -507,7 +540,18 @@
     }
    ],
    "case": "Gartner expects spending on AI agents and assistants to rise to $67bn in 2027 from $30bn, and Mizuho calls the 12% revenue-growth forecast conservative. The market still prices AI as a seat-killer; if 2027 results show it raising prices and contract values, the discount closes.",
-   "wrong": "Two major vendors cut 2027 revenue guidance, blaming AI for fewer seats."
+   "wrong": "Two major vendors cut 2027 revenue guidance, blaming AI for fewer seats.",
+   "bear": "IGV is not mostly beaten-down seat software. Its top five (Palo Alto, Microsoft, CrowdStrike, Palantir, Oracle) are about 43% of the fund and richly valued, so the cheap names have small weights.",
+   "hurdle": "Reported growth, not promises: ServiceNow-type growth near 18% in 2027 while the expensive leaders hold their multiples.",
+   "top": {
+    "name": "Palo Alto Networks",
+    "w": 9.7,
+    "asof": "Nov 19",
+    "growth": "Revenue +27%, earnings +11% next fiscal year",
+    "pe": "About 80× next year's earnings",
+    "test": "Weak",
+    "note": "Expensive with modest earnings growth: the opposite of underappreciated. Weight cut to 10%."
+   }
   },
   "SMH": {
    "sleeve": "AI build-out",
@@ -528,7 +572,7 @@
     {
      "by": "2027-01-27",
      "what": "Microsoft and Meta Q4",
-     "good": "Meta guides about $200bn or more; Microsoft keeps first-half spending rising",
+     "good": "Meta guides about $200bn or more and signals growth into 2028; Microsoft keeps first-half spending rising",
      "bad": "Either cuts its plan",
      "est": true,
      "status": "pending",
@@ -537,7 +581,7 @@
     {
      "by": "2027-02-04",
      "what": "Alphabet and Amazon Q4",
-     "good": "Alphabet near $285bn, Amazon near $255bn",
+     "good": "Alphabet near $285bn, Amazon near $255bn, and neither hints at a 2028 slowdown",
      "bad": "Either guides well below",
      "est": true,
      "status": "pending",
@@ -554,7 +598,18 @@
     }
    ],
    "case": "Analysts' 2027 capex forecast for the five biggest AI spenders has risen from about $630bn at the start of 2026 to about $1.15tn, roughly 44% growth, before any company has guided. Chip stocks still fell about a third from June. If late-January guidance confirms the plans, 2027 chip earnings beat what prices imply.",
-   "wrong": "Two of Microsoft, Alphabet, Amazon and Meta guide 2027 capex below analysts' forecasts."
+   "wrong": "Two of Microsoft, Alphabet, Amazon and Meta guide 2027 capex below analysts' forecasts.",
+   "bear": "Analysts already expect AI spending to jump about 58% in 2027 and then grow only about 10% in 2028. Chip suppliers trade on the change in spending, so a strong 2027 can still mean falling stocks. BofA estimates a 20% capex cut would cut chip earnings 35–40%.",
+   "hurdle": "Not beating $1.15tn: chip prices already assume less than analysts do. The real test is 2028: Q4 calls must signal that spending keeps growing in 2028.",
+   "top": {
+    "name": "Nvidia",
+    "w": 15.7,
+    "asof": "Dec 11",
+    "growth": "Earnings expected +102% this fiscal year and +72% next",
+    "pe": "About 8.5× next year's earnings",
+    "test": "Supports",
+    "note": "The cheapest growth among our top holdings: priced as if the next-year forecast is badly wrong."
+   }
   },
   "DXJ": {
    "sleeve": "Growth beyond AI",
@@ -592,7 +647,18 @@
     }
    ],
    "case": "Japanese companies' profits for the year to March 2027 are forecast up about 17%, a seventh straight rise, and RBC expects 2027 growth to beat forecasts. Buybacks and foreign buying should offset the Bank of Japan's faster ETF sales. Similar growth to the US at a third lower multiple, with the yen hedged out.",
-   "wrong": "More Japanese companies cut full-year guidance than raise it in the February results season."
+   "wrong": "More Japanese companies cut full-year guidance than raise it in the February results season.",
+   "bear": "Japan's earnings growth of about 9–10% is no faster than the US. Bank of Japan hikes could lift the yen and hurt exporters, and the central bank is more than doubling its ETF sales.",
+   "hurdle": "The gain comes from a higher multiple (buybacks, foreign buying, reform) on steady growth, not from faster growth.",
+   "top": {
+    "name": "Mitsubishi UFJ (MUFG)",
+    "w": 4.7,
+    "asof": "Oct 8",
+    "growth": "Earnings expected +10% next fiscal year after a one-off jump",
+    "pe": "About 13× earnings",
+    "test": "Supports",
+    "note": "Banks gain from Japan's rate rises; cheap and steady. The fund is broad, so one holding tells less here."
+   }
   },
   "EWY": {
    "sleeve": "AI build-out",
@@ -639,7 +705,18 @@
     }
    ],
    "case": "JPMorgan expects ordinary memory prices up 38% in 2027 and Omdia 41%, with AI memory sold out for the year. The stocks are 50–60% off June highs, pricing in a 2027 peak and a sharp fall after. If the peak comes late in 2027 rather than early, earnings beat what the price implies. Cheap, not distressed: both companies hold net cash.",
-   "wrong": "Q1 memory contract prices fall, or either company announces a big jump in capex (the classic sign of a top)."
+   "wrong": "Q1 memory contract prices fall, or either company announces a big jump in capex (the classic sign of a top).",
+   "bear": "Memory stocks peak before memory prices do, and higher company spending on new capacity is the classic top signal; SK hynix has already signalled more investment in 2027. Export curbs add risk.",
+   "hurdle": "Prices must keep rising into the second half of 2027, and capex increases must stay small enough that 2028 supply doesn't flood the market.",
+   "top": {
+    "name": "SK hynix",
+    "w": 22.1,
+    "asof": "Dec 24",
+    "growth": "Revenue expected +60% in 2027 after nearly quadrupling in 2026",
+    "pe": "About 2.5× forward earnings",
+    "test": "Supports, cyclical",
+    "note": "Priced for a collapse analysts don't forecast; the capex signal decides it."
+   }
   },
   "IBB": {
    "sleeve": "Growth beyond AI",
@@ -668,7 +745,18 @@
     }
    ],
    "case": "Big pharma loses exclusivity on Keytruda, Opdivo, Eliquis and other blockbusters later this decade. 2026 brought a record run of biotech takeovers, and the buyers' need is larger in 2027. Deal premiums plus new launches support earnings and prices.",
-   "wrong": "Q1 deal count runs below half of 2026's pace."
+   "wrong": "Q1 deal count runs below half of 2026's pace.",
+   "bear": "The largest holdings (Gilead, Amgen) grow slowly; returns depend on takeover premiums elsewhere in the fund, and deal flow can dry up.",
+   "hurdle": "Takeovers keep coming at 2026's pace, and launches lift the mid-sized holdings.",
+   "top": {
+    "name": "Gilead",
+    "w": 8.6,
+    "asof": "Oct 22",
+    "growth": "Revenue +7% next year; earnings rebound after a one-off charge",
+    "pe": "About 16× next year's earnings",
+    "test": "Mixed",
+    "note": "Steady, not fast: the growth case sits in deals across the fund, not in its top holding."
+   }
   },
   "COPX": {
    "sleeve": "Real assets",
@@ -706,7 +794,18 @@
     }
    ],
    "case": "Copper fell about 23% from its September record to around $11,500 a tonne. Bank forecasts for the 2027 average run from JPMorgan's $11,750 to Goldman's $15,400; even the middle lifts miners' profits sharply, because their costs are mostly fixed. The bear case is US stockpiles being run down in the first half.",
-   "wrong": "Copper closes below $11,000, JPMorgan's downside, for two weeks."
+   "wrong": "Copper closes below $11,000, JPMorgan's downside, for two weeks.",
+   "bear": "The International Copper Study Group forecasts a 368,000-tonne surplus in 2027, and JPMorgan sees copper heading toward $11,000 as US stockpiles are sold.",
+   "hurdle": "Copper must beat the bearish forecasts and average near $13,000, the middle of the bank range.",
+   "top": {
+    "name": "BHP",
+    "w": 5.4,
+    "asof": "Dec 3",
+    "growth": "Earnings expected flat next year",
+    "pe": "About 28× earnings",
+    "test": "Weak",
+    "note": "The fund is nearly equal-weighted, so one holding says less, but the biggest miner shows no growth. Weight cut to 6%."
+   }
   }
  },
  "groups": {
@@ -1106,7 +1205,7 @@
     "p": -1,
     "c": 0,
     "v": "Own",
-    "w": 18,
+    "w": 20,
     "why": "AI spending plans keep rising, but chip stocks are priced as if they have peaked."
    },
    {
@@ -1118,7 +1217,7 @@
     "p": 0,
     "c": 1,
     "v": "Own",
-    "w": 12,
+    "w": 10,
     "why": "AI agents are starting to be billed, and software trades about 50% below its five-year peak valuations."
    },
    {
@@ -1142,7 +1241,7 @@
     "p": 1,
     "c": 1,
     "v": "Own",
-    "w": 12,
+    "w": 14,
     "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
    },
    {
@@ -1154,7 +1253,7 @@
     "p": 0,
     "c": 1,
     "v": "Own",
-    "w": 12,
+    "w": 16,
     "why": "Health-care earnings are forecast to grow about 22% in 2027, second only to tech, yet the sector still trades as a laggard."
    },
    {
@@ -1166,7 +1265,7 @@
     "p": 0,
     "c": 0,
     "v": "Own",
-    "w": 10,
+    "w": 6,
     "why": "US LNG exports hit a record in 2027 as three new terminals start, and pipelines are paid on volume."
    },
    {
@@ -1202,7 +1301,7 @@
     "p": 0,
     "c": 1,
     "v": "Own",
-    "w": 8,
+    "w": 6,
     "why": "Copper miners at about 11× after a 23% copper slide, while bank forecasts put 2027 prices 10–30% higher."
    },
    {
@@ -1351,7 +1450,7 @@
   ]
  },
  "checkpoints": {
-  "portfolio": "model-2026-12-29b",
+  "portfolio": "model-2026-12-29c",
   "bench": "VOO",
   "dates": [
    [

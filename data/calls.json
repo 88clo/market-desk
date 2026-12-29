@@ -328,6 +328,54 @@
    "side": "cut",
    "what": "India (4% to 0%)",
    "why": "Goal changed to beating VOO; ballast belongs in the owner’s safer money"
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (top-holding test)",
+   "sym": "SMH",
+   "side": "add",
+   "what": "Core AI engine (18% to 20%)",
+   "why": "The cheapest growth among our top holdings: priced as if the next-year forecast is badly wrong."
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (top-holding test)",
+   "sym": "IGV",
+   "side": "cut",
+   "what": "Fear reversal (12% to 10%)",
+   "why": "Expensive with modest earnings growth: the opposite of underappreciated. Weight cut to 10%."
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (top-holding test)",
+   "sym": "DXJ",
+   "side": "add",
+   "what": "Japan reflation (12% to 14%)",
+   "why": "Banks gain from Japan's rate rises; cheap and steady. The fund is broad, so one holding tells less here."
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (top-holding test)",
+   "sym": "XLV",
+   "side": "add",
+   "what": "Defensive growth (12% to 16%)",
+   "why": "Fast growth at a reasonable multiple for it. Weight raised to 16%."
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (top-holding test)",
+   "sym": "MLPX",
+   "side": "cut",
+   "what": "Real-asset income (10% to 6%)",
+   "why": "A steady compounder, unlikely to beat VOO by much. Weight cut to 6%."
+  },
+  {
+   "date": "2026-12-29",
+   "src": "ETF outlook (top-holding test)",
+   "sym": "COPX",
+   "side": "cut",
+   "what": "The metal AI needs (8% to 6%)",
+   "why": "The fund is nearly equal-weighted, so one holding says less, but the biggest miner shows no growth. Weight cut to 6%."
   }
  ],
  "portfolios": [
@@ -410,6 +458,26 @@
     "VOO": 100
    },
    "why": "Rebuilt for the owner’s goal of beating VOO: nine high-conviction themes chosen by the scorecard below, AI-linked holdings capped at half, no bonds. Japan returns, yen-hedged: the earlier exit rested on a wrong reading."
+  },
+  {
+   "id": "model-2026-12-29c",
+   "name": "Growth model: beat VOO (Dec 29, top-holding test)",
+   "date": "2026-12-29",
+   "weights": {
+    "SMH": 20,
+    "IGV": 10,
+    "GRID": 12,
+    "EWY": 8,
+    "DXJ": 14,
+    "XLV": 16,
+    "IBB": 8,
+    "MLPX": 6,
+    "COPX": 6
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "Refined after testing each fund's largest holding and the skeptics' case: more in chips (Nvidia near 8.5× next year's earnings) and health care (Lilly +43% earnings growth expected), less in software, pipelines and copper, whose top holdings show expensive or slow growth. AI-linked holdings stay at half."
   }
  ],
  "reviews": [
@@ -437,15 +505,15 @@
    "name": "Same model, rival funds",
    "date": "2026-12-29",
    "weights": {
-    "SOXX": 18,
-    "SKYY": 12,
+    "SOXX": 20,
+    "SKYY": 10,
     "PAVE": 12,
-    "EWJ": 12,
-    "IHI": 12,
-    "AMLP": 10,
     "EWY": 8,
+    "EWJ": 14,
+    "IHI": 16,
     "XBI": 8,
-    "CPER": 8
+    "AMLP": 6,
+    "CPER": 6
    },
    "bench": {
     "VOO": 100
