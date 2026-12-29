@@ -146,6 +146,7 @@ a.card:hover .open span { transform: translateX(4px); }
 a.card4 { margin-top: 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "t n o" "t d o"; gap: 2px 18px; align-items: center; padding: 12px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #8a6d3b; border-radius: 10px; text-decoration: none; color: inherit; transition: border-color .15s, background .15s; }
 a.card4:hover { background: #fbf8f2; border-color: #c9b48a; border-left-color: #8a6d3b; }
 a.card4:focus-visible { outline: 3px solid #8a6d3b; outline-offset: 3px; }
+a.card4.lsn { border-left-color: #2a6fd1; } a.card4.lsn:hover { background: #f4f7fc; border-color: #9fb9e3; border-left-color: #2a6fd1; }
 .t4 { grid-area: t; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #8a6d3b; font-weight: 600; }
 .n4 { grid-area: n; font-family: var(--display); font-weight: 800; font-stretch: 90%; font-size: 18px; line-height: 1.15; }
 .d4 { grid-area: d; font-size: 13.5px; color: var(--ink2); }
@@ -265,6 +266,12 @@ details.nr[open] .nhead { white-space: normal; font-weight: 600; }
       </div>
     </a>
   </nav>
+  <a class="card4 lsn" href="lessons/">
+    <span class="t4">Track record · learning</span>
+    <span class="n4">Lessons and Track Record</span>
+    <span class="d4">What we expected, what happened, and what we learned: every forecast and lesson, dated and never edited.</span>
+    <span class="o4">Open →</span>
+  </a>
   <a class="card4" href="regimes/">
     <span class="t4">History · the long view</span>
     <span class="n4">Two Centuries of Regimes, Industry &amp; Opportunity</span>

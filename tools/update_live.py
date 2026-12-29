@@ -213,7 +213,7 @@ def history():
                 val.append([row['Date'][:7], round(float(row['SP500']), 1), round(float(row['Earnings']), 2) if row['Earnings'] else None, round(float(row['PE10']), 1) if row['PE10'] else None])
     except Exception as ex:
         print('valuation fail', ex, file=sys.stderr)
-    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'stages': stg, 'val': val, 'paths': paths, 'step': 2, 'underwater': uw},
+    json.dump({'date': P[-1][0], 'episodes': out_eps, 'rebound': reb, 'stages': stg, 'val': val, 'ledger': score_ledger(P), 'paths': paths, 'step': 2, 'underwater': uw},
               open(os.path.join(ROOT, 'data', 'history.json'), 'w'), separators=(',', ':'))
     print('history', len(out_eps), 'episodes,', len(paths), 'paths')
 
@@ -271,6 +271,37 @@ def stages(P, eps):
                 first = min(h) if h else '9999'
                 if a and b and first <= v[0]:
                     out['r'].setdefault(s, {}).setdefault(k, {})[e['peak']] = round((b / a - 1) * 100, 1)
+    return out
+
+
+def score_ledger(P):
+    """Live progress of each open forecast in data/ledger.json that can be checked from prices."""
+    try:
+        L = json.load(open(os.path.join(ROOT, 'data', 'ledger.json')))
+    except Exception:
+        return {}
+    px = dict(P); dates = [d for d, _ in P]; last_d, last = P[-1]
+    out = {}
+    for f in L.get('forecasts', []):
+        c = f.get('check') or {}; t = c.get('type')
+        try:
+            if t == 'spx':
+                chg = (last / c['start'] - 1) * 100
+                d0, d1 = dt.date.fromisoformat(f['date']), dt.date.fromisoformat(f['resolve'])
+                pace = c['target'] * min(1, max(0, (dt.date.fromisoformat(last_d) - d0).days / max(1, (d1 - d0).days)))
+                out[f['id']] = {'now': round(chg, 1), 'text': 'S&P %s%.1f%% since %s; target %+.0f%% by %s (pace so far %+.1f%%)' % ('+' if chg >= 0 else '', chg, f['date'], c['target'], f['resolve'], pace), 'ok': chg >= pace}
+            elif t == 'spx_floor':
+                lo = min(v for d, v in P if d > f['date'])
+                out[f['id']] = {'now': round(lo, 1), 'text': 'Lowest close since %s: %s (line %s)' % (f['date'], format(round(lo), ','), format(round(c['level']), ',')), 'ok': lo > c['level']}
+            elif t == 'pair':
+                ra, rb = [fetch_adj(x) for x in (c['a'], c['b'])]
+                def chg(h):
+                    a = h[max(k for k in h if k <= c['start_date'])]; b = h[max(h)]
+                    return (b / a - 1) * 100
+                da, db = chg(ra), chg(rb)
+                out[f['id']] = {'now': round(da - db, 1), 'text': '%s %+.1f%% vs %s %+.1f%% since %s' % (c['a'], da, c['b'], db, c['start_date']), 'ok': da > db}
+        except Exception as e:
+            print('ledger check fail', f['id'], e, file=sys.stderr)
     return out
 
 

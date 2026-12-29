@@ -6,6 +6,7 @@ PAGES = {
     'spx': 'The original deep dive (prices through Nov 4): history since 2023, the Nov 4 add-and-cut list, outlook and lessons',
     'downturn': 'Six US declines since 2000, warning signals, what held up, and a plan for each stage',
     'etf': 'Outlooks for every kind of fund, upcoming catalysts, the full model portfolio and your holdings',
+    'lessons': '',
 }
 START, END = '<!-- actnow:start -->', '<!-- actnow:end -->'
 for view, full in PAGES.items():

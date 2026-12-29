@@ -111,16 +111,19 @@
   }
 
   function sec(t, sub, id) { return '<h3>' + t + '</h3>' + (sub ? '<p class="an-sub">' + sub + '</p>' : '') + '<div id="' + id + '" class="md-box"></div>'; }
-  function render(L, V, C, N, H, DR) {
+  function render(L, V, C, N, H, DR, LG) {
     var head = '<div class="an-hd"><div><span class="k">Act now · updated ' + fd(V.date) + '</span><h2>' + esc(V.headline) + '</h2></div><span class="asof">Prices as of ' + fd(L.date) + ' close · ' + (window.MD_DATA ? 'updated each morning' : 'refresh automatically') + '</span></div>';
     var body = '';
+    if (VIEW === 'lessons') body = '<div id="mdLessons" class="md-box"></div>'; else
     if (VIEW === 'spx') body = gauges(L) + sec('The whole market', 'All 500 stocks in 11 sectors, each split into 2\u20134 subgroups of companies that move for the same reasons. Pick a period.', 'mdMap') + sec('What actually moves a stock', '', 'mdLesson') + sec('Looking forward: where 2027 earnings come from', V.forward ? V.forward.intro : '', 'mdFwd') + stage(V, L) + act(V, L) + sec('Finding 2027\u2019s big winners early', V.winners.intro, 'mdCand') + screen(L, true) + score(L, C) + allStocks(L, N);
     else if (VIEW === 'downturn') body = gauges(L) + stage(V, L) + sec('Is the fall over?', '', 'mdIsLow') + sec('Where this decline sits', 'Every S&amp;P 500 decline of 10% or more since 1950, and today\u2019s.', 'mdCycle') + sec('Why this fall looked different', '', 'mdDiff') + sec('What worked in each stage of a decline', 'The big picture from the 8 declines since 2000, with this one alongside.', 'mdStage') + sec('The rebound: history vs this time', '', 'mdReb') + sec('This decline next to the big ones', '', 'mdPaths') + sec('Where the damage is', 'A broad bear market drags every sector down together; compare how far apart these are.', 'mdDmg') + sec('The long view: price, earnings and value', 'Why declines are dents, and what today\u2019s price assumes.', 'mdVal') + '<div id="mdEps"></div>' + scen(V) + sec('What to do now, across the whole portfolio', 'Every sleeve, not just the highlights: our stance, the funds, why, and what would change it.', 'mdSleeves') + score(L, C);
     else body = model(L, C) + sec('Why each holding is there', 'Its job in the portfolio, the main risk, and the signals to add or reduce.', 'mdHold') + sec('The whole fund universe', 'Every fund we follow, grouped, with our best ideas and what to avoid in each group.', 'mdEtf') + sec('Where money is rotating', 'Each fund\u2019s return relative to the S&amp;P 500: last 3 months across, last month up. Funds tend to move round the chart clockwise as leadership changes: from Turning up to Leading to Fading to Lagging. Tap a group to hide it.', 'mdRot') + act(V, L) + score(L, C) + '<details class="an-more"><summary>Your question: will real assets AI depends on become the scarce thing? And is Japan still the top idea?</summary>' + thesis(V) + '</details>' + '<h3>Every fund we follow (live)</h3><p class="an-sub">Tap a column to sort.</p>' + screen(L, false);
+    if (VIEW === 'lessons') head = '<div class="an-hd"><div><span class="k">Market Desk · updated ' + fd(V.date) + '</span><h2>Lessons and track record</h2></div><span class="asof">What we expected, what happened, and what we learned. Past entries are never edited.</span></div>';
+    else body = '<div id="mdStrip"></div>' + body;
     root.innerHTML = head + body + '<button type="button" id="anFull" class="an-full" aria-expanded="false"><b>Open the full dashboard</b><span>' + esc(root.getAttribute('data-full') || '') + '</span></button>';
     document.getElementById('anFull').addEventListener('click', function () { setFull(!full); if (full) document.getElementById('anFull').scrollIntoView({ behavior: 'smooth' }); });
     setFull(full);
-    if (window.MD) window.MD.mount(root, L, V, C, N, H, DR);
+    if (window.MD) window.MD.mount(root, L, V, C, N, H, DR, LG);
     var f = root.querySelector('.an-find');
     if (f) f.addEventListener('input', function () { var q = f.value.trim().toLowerCase(); root.querySelectorAll('.an-all tbody tr').forEach(function (r) { r.style.display = !q || r.getAttribute('data-q').indexOf(q) >= 0 ? '' : 'none'; }); });
     root.querySelectorAll('table.an-s').forEach(function (tb) {
@@ -136,6 +139,6 @@
     });
   }
   document.body.classList.add('an-lean');
-  Promise.all([get('live.json'), get('views.json'), get('calls.json'), get('spx_names.json').catch(function () { return null; }), VIEW === 'downturn' ? get('history.json').catch(function () { return null; }) : null, VIEW === 'spx' ? get('drivers.json').catch(function () { return null; }) : null]).then(function (x) { render(x[0], x[1], x[2], x[3], x[4], x[5]); })
+  Promise.all([get('live.json'), get('views.json'), get('calls.json'), get('spx_names.json').catch(function () { return null; }), VIEW === 'downturn' || VIEW === 'lessons' ? get('history.json').catch(function () { return null; }) : null, VIEW === 'spx' ? get('drivers.json').catch(function () { return null; }) : null, get('ledger.json').catch(function () { return null; })]).then(function (x) { render(x[0], x[1], x[2], x[3], x[4], x[5], x[6]); })
     .catch(function () { root.innerHTML = '<p class="an-sub">Could not load the latest data. Open the full dashboard below.</p><button type="button" id="anFull" class="an-full"><b>Open the full dashboard</b></button>'; document.getElementById('anFull').addEventListener('click', function () { setFull(!full); }); setFull(true); });
 })();

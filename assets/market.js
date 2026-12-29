@@ -402,7 +402,48 @@ window.MD = (function () {
       X.rows.map(function (r) { return '<tr><td><b>' + esc(r.a) + '</b></td><td>' + esc(r.hist) + '</td><td class="num">' + act(map[r.sym] || r.sym) + '</td><td><b>' + esc(r.exp) + '</b><p class="show-s">' + esc(r.why) + '</p></td><td class="hide-s">' + esc(r.why) + '</td></tr>'; }).join('') + '</tbody></table></div>';
   }
 
-  function mount(root, L, V, C, N, H, DR) {
+  /* ---------- Lessons and track record (learning ledger) ---------- */
+  function lessonsPage(el, LG, L, H, C) {
+    if (!LG) { el.innerHTML = '<p class="an-sub">The learning ledger could not be loaded.</p>'; return; }
+    var EV = (LG.events || {}).items || [], sched = EV.filter(function (e) { return e.result === 'right' || e.result === 'wrong'; }), right = sched.filter(function (e) { return e.result === 'right'; });
+    var stated = sched.filter(function (e) { return e.p_stated; }), avgp = stated.length ? stated.reduce(function (s, e) { return s + e.p; }, 0) / stated.length : null;
+    var unf = EV.filter(function (e) { return e.result === 'unforecast'; });
+    var T = L.track || [], cuts = T.filter(function (x) { return x.side === 'cut'; }), adds = T.filter(function (x) { return x.side === 'add'; });
+    var av = function (a) { return a.length ? a.reduce(function (s, x) { return s + x.edge; }, 0) / a.length : null; };
+    var port = (L.portfolios || [])[0];
+    var LV = (H && H.ledger) || {}, F = LG.forecasts || [], onTrack = F.filter(function (f) { return LV[f.id] && LV[f.id].ok; }).length, checkable = F.filter(function (f) { return LV[f.id]; }).length;
+    var R = (LG.reviews || [])[LG.reviews.length - 1];
+    var col4 = function (h, xs, cls) { return '<div class="' + cls + '"><h4>' + esc(h) + '</h4><ul>' + xs.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>'; };
+    var badge = function (st) { var m = { holding: ['Holding', 'nt'], confirmed: ['Confirmed', 'ow'], overturned: ['Overturned', 'uw'] }[st] || [st, 'nt']; return '<span class="stn ' + m[1] + '">' + m[0] + '</span>'; };
+    // calibration buckets
+    var B = [[60, 69], [70, 79], [80, 100]].map(function (b) { var xs = stated.filter(function (e) { return e.p >= b[0] && e.p <= b[1]; }); return { lab: b[0] + (b[1] === 100 ? '%+' : '\u2013' + b[1] + '%'), n: xs.length, hit: xs.length ? xs.filter(function (e) { return e.result === 'right'; }).length / xs.length * 100 : null, mid: xs.length ? xs.reduce(function (s, e) { return s + e.p; }, 0) / xs.length : null }; });
+    el.innerHTML =
+      '<div class="md-vk">' +
+        '<div><b>' + right.length + ' of ' + sched.length + '</b><span>scheduled events went as our base case said (' + Math.round(right.length / sched.length * 100) + '%), against average stated odds of ' + (avgp ? Math.round(avgp) + '%' : '\u2014') + '</span></div>' +
+        '<div><b>' + unf.length + '</b><span>market-moving events that were on no calendar, ours included. They moved prices most.</span></div>' +
+        '<div><b>' + pc(av(cuts)) + ' / ' + pc(av(adds)) + '</b><span>cut calls vs add calls, average edge over the S&amp;P since each call (live)</span></div>' +
+        '<div><b>' + onTrack + ' of ' + checkable + '</b><span>open forecasts ahead so far (live); ' + F.length + ' open in all</span></div></div>' +
+      (R ? '<h3>' + R.year + ' in review</h3><p class="an-sub">' + esc(R.covers) + '</p><div class="md-rev4">' + col4('What we expected', R.start, 'a') + col4('Where we were right', R.right, 'b') + col4('Where we were surprised', R.surprised, 'c') + col4('What we carry forward', R.carry, 'd') + '</div>' : '') +
+      '<h3>Lessons so far</h3><p class="an-sub">Each lesson is dated and stays on the record. A monthly review marks it confirmed or overturned with the evidence, so the dashboards build on what we learn instead of starting fresh.</p><div class="md-lsn">' +
+        (LG.lessons || []).map(function (x) { return '<div>' + badge(x.status) + '<b>' + esc(x.text) + '</b><p>' + esc(x.evidence) + '</p>' + (x.log || []).map(function (l) { return '<p class="lg"><span>' + esc(l.date) + '</span> ' + esc(l.note) + '</p>'; }).join('') + '<small>First noted ' + esc(x.first) + '</small></div>'; }).join('') + '</div>' +
+      '<h3>Open forecasts</h3><p class="an-sub">Each has a date to resolve by and, where prices can check it, a live reading.</p><div class="md-tw"><table class="md-rb"><thead><tr><th>Forecast</th><th>Made</th><th>Resolve by</th><th>Live check</th><th>Status</th></tr></thead><tbody>' +
+        F.map(function (f) { var v = LV[f.id], st = f.status !== 'open' ? f.status : v ? (v.ok ? 'Ahead so far' : 'Behind so far') : 'Open'; return '<tr><td><b>' + esc(f.claim) + '</b><p class="show-s">' + esc(v ? v.text : '') + '</p></td><td>' + esc(f.date) + '<br><small>' + esc(f.src) + '</small></td><td>' + esc(f.resolve) + '</td><td class="hide-s">' + esc(v ? v.text : 'Checked at the monthly review') + '</td><td><span class="stn ' + (/Ahead|right/i.test(st) ? 'ow' : /Behind|wrong/i.test(st) ? 'uw' : 'nt') + '">' + esc(st) + '</span></td></tr>'; }).join('') + '</tbody></table></div>' +
+      '<h3>How well calibrated are we?</h3><p class="an-sub">When we said an event was 70% likely, did it happen about 70% of the time? Only events with a stated percentage count.</p><div class="md-cal">' +
+        B.map(function (b) { return '<div><span>Said ' + b.lab + '</span><div class="bars"><i class="said" style="width:' + (b.mid || 0) + '%"></i><i class="got" style="width:' + (b.hit || 0) + '%"></i></div><b>' + (b.hit == null ? '\u2014' : Math.round(b.hit) + '% happened') + '</b><small>' + b.n + ' events</small></div>'; }).join('') +
+      '</div><p class="md-cap">Grey: the odds we stated (average). Dark: how often it happened. Small samples: a few months prove little.</p>' +
+      '<details class="an-more"><summary>Every event we forecast (' + EV.length + ')</summary><div class="md-tw md-tall"><table class="md-rb"><thead><tr><th>Date</th><th>Event</th><th>What we expected</th><th>Result</th></tr></thead><tbody>' +
+        EV.slice().reverse().map(function (e) { var m = { right: ['As expected', 'ow'], wrong: ['Not as expected', 'uw'], unforecast: ['Not on our list', 'nt'], open: ['Waiting', 'nt'] }[e.result] || ['\u2014', 'nt']; return '<tr><td>' + esc(e.date) + '</td><td><b>' + esc(e.event) + '</b><p class="show-s">' + esc(e.what) + '</p></td><td>' + esc(e.expected) + '</td><td><span class="stn ' + m[1] + '">' + m[0] + '</span></td></tr>'; }).join('') + '</tbody></table></div><p class="md-cap">' + esc(LG.events.source) + '.</p></details>' +
+      '<h3>Monthly reviews</h3>' + ((C && C.reviews) || []).slice().reverse().map(function (r) { return '<div class="an-rev"><span class="k">' + esc(r.date) + ' · ' + esc(r.period || '') + '</span><p>' + esc(r.score) + '</p><div class="cols"><div><h4>What we learned</h4><ul>' + r.learned.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div><div><h4>What we changed</h4><ul>' + r.changed.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div></div>'; }).join('');
+  }
+  function lessonStrip(el, LG, view) {
+    if (!LG || !LG.lessons) return;
+    var pick = { spx: ['avoid-losers', 'expectations', 'policy-traps'], downturn: ['hedges-depend', 'unforecast', 'stage-in'], etf: ['fundamentals-first', 'crowded-confidence', 'hedges-depend'] }[view] || [];
+    var xs = LG.lessons.filter(function (x) { return pick.indexOf(x.id) >= 0; });
+    var url = window.MD_LESSONS_URL || '../lessons/';
+    el.innerHTML = '<div class="md-strip"><span class="k">What we\u2019ve learned so far</span><ul>' + xs.map(function (x) { return '<li><b>' + esc(x.text) + '</b> <small>' + esc(x.status) + ' since ' + esc(x.first) + '</small></li>'; }).join('') + '</ul><a href="' + url + '">The full record: lessons, forecasts and how they turned out \u2192</a></div>';
+  }
+
+  function mount(root, L, V, C, N, H, DR, LG) {
     var mark = {};
     (L.track || []).forEach(function (t) { mark[t.sym] = (t.side === 'cut' ? 'Cut ' : 'Added ') + new Date(t.date + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); });
     var P = C.portfolios[C.portfolios.length - 1].weights;
@@ -423,6 +464,8 @@ window.MD = (function () {
     try { if (q('mdIsLow')) isLow(q('mdIsLow'), V, L, H); } catch (e) { console.error(e); }
     try { if (q('mdDiff')) different(q('mdDiff'), V); } catch (e) { console.error(e); }
     try { if (q('mdReb')) reboundView(q('mdReb'), V, H); } catch (e) { console.error(e); }
+    try { if (q('mdLessons')) lessonsPage(q('mdLessons'), LG, L, H, C); } catch (e) { console.error(e); }
+    try { if (q('mdStrip')) lessonStrip(q('mdStrip'), LG, root.getAttribute('data-view')); } catch (e) { console.error(e); }
     try { if (q('mdHold')) holdings(q('mdHold'), V, L, C); } catch (e) { console.error(e); }
   }
   return { mount: mount };

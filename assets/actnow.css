@@ -279,3 +279,22 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
 #actnow .md-rb td:first-child b, #actnow .md-rb td:nth-child(4) > b { color: var(--an-ink); } #actnow .md-rb td.num { font: 600 13px "IBM Plex Mono", monospace; color: var(--an-ink); white-space: nowrap; }
 #actnow .md-rb td:nth-child(2) { white-space: nowrap; } #actnow .show-s { display: none; }
 @media (max-width: 640px) { #actnow .md-settle, #actnow .md-evid { grid-template-columns: minmax(0, 1fr); } #actnow .show-s { display: block; margin-top: 4px; font-size: 13px; } #actnow .md-rb td:nth-child(2) { white-space: normal; } }
+#actnow[data-view="lessons"] .an-full { display: none; }
+#actnow .md-strip { margin-top: 12px; padding: 10px 16px; background: #f7f6f1; border-radius: 10px; font-size: 13.5px; }
+#actnow .md-strip ul { margin: 4px 0 6px; padding-left: 18px; } #actnow .md-strip li { margin-bottom: 2px; }
+#actnow .md-strip small { color: var(--an-mut); margin-left: 4px; } #actnow .md-strip a { color: var(--an-acc); font-weight: 600; }
+#actnow .md-rev4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+#actnow .md-rev4 > div { border-top: 4px solid var(--an-ink); padding-top: 6px; font-size: 13.5px; }
+#actnow .md-rev4 > .b { border-color: var(--an-up); } #actnow .md-rev4 > .c { border-color: var(--an-dn); } #actnow .md-rev4 > .d { border-color: var(--an-acc); }
+#actnow .md-rev4 h4 { margin: 0 0 4px; color: var(--an-ink); font-size: 14px; } #actnow .md-rev4 ul { margin: 0; padding-left: 16px; color: var(--an-ink2); } #actnow .md-rev4 li { margin-bottom: 6px; }
+#actnow .md-lsn { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+#actnow .md-lsn > div { border: 1px solid var(--an-line); border-radius: 8px; padding: 10px 14px; font-size: 13.5px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+#actnow .md-lsn b { font-size: 15px; } #actnow .md-lsn p { color: var(--an-ink2); } #actnow .md-lsn small { color: var(--an-mut); margin-top: auto; }
+#actnow .md-lsn .lg span { font: 600 11px "IBM Plex Mono", monospace; color: var(--an-mut); }
+#actnow .md-cal { display: grid; gap: 8px; max-width: 640px; }
+#actnow .md-cal > div { display: grid; grid-template-columns: 7em minmax(0, 1fr) 9em 5em; gap: 10px; align-items: center; font-size: 13.5px; }
+#actnow .md-cal .bars { position: relative; height: 22px; background: #f4f5f7; border-radius: 3px; }
+#actnow .md-cal .bars i { position: absolute; left: 0; height: 10px; border-radius: 2px; } #actnow .md-cal .said { top: 1px; background: #b5bbc4; } #actnow .md-cal .got { top: 11px; background: var(--an-ink); }
+#actnow .md-cal small { color: var(--an-mut); }
+@media (max-width: 900px) { #actnow .md-rev4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { #actnow .md-rev4 { grid-template-columns: minmax(0, 1fr); } #actnow .md-cal > div { grid-template-columns: 5.5em minmax(0, 1fr) 6.5em; } #actnow .md-cal small { display: none; } }

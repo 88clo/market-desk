@@ -116,6 +116,29 @@ You keep the views honest and the record growing:
   as evidence. Present information and trade-offs, not confident advice.
 - After editing, run `python3 tools/update_live.py` and validate both JSON files.
 
+## 2c. The learning ledger (`data/ledger.json`, shown on the Lessons page and in every dashboard's strip)
+
+The point is to compound what we learn instead of writing a fresh, inconsistent view each month.
+**Never edit or delete a past forecast, event or lesson's wording.** Add, resolve and log only.
+
+- **Whenever a view sets a dated, checkable expectation** (a new headline, stage call, candidate or
+  scenario in `data/views.json`), add it to `forecasts`: `id`, `date`, `src` (which dashboard), `claim`
+  (one plain sentence), `resolve` (YYYY-MM-DD), `check` (`{"type":"spx","start":<S&P close>,"target":<%>}`,
+  `{"type":"spx_floor","level":<index level>}`, `{"type":"pair","a":"SYM","b":"SYM","start_date":"YYYY-MM-DD"}`
+  meaning a beats b, or `{"type":"manual"}`), `status` "open". tools/update_live.py scores price checks daily.
+- **Mondays:** add the next two weeks' scheduled market events to `events.items` (`date`, `event`,
+  `expected` with a stated percentage where possible, `p`, `p_stated`, `result` "open"); resolve last
+  week's (`result` "right" or "wrong", `what` = what happened, `src`); and add any big unscheduled event
+  that moved markets as `result` "unforecast". This keeps the calibration chart honest.
+- **First Monday of each month:** (1) resolve every forecast past its `resolve` date: set `status` to
+  "right", "wrong" or "mixed" and add `outcome` (one sentence with the number) and `resolved` (date);
+  (2) for each lesson, if the month's evidence bears on it, append to its `log` `{"date", "note"}`; set
+  `status` "confirmed" once it has held in three different months, "overturned" when the evidence clearly
+  goes against it (say why in the log); (3) add genuinely new lessons, tied to specific calls or forecasts;
+  (4) read the last review before writing the new one in calls.json, and say which lessons it builds on.
+- **Each January:** add a `reviews` entry for the year just ended (`year`, `date`, `covers`, `start` = what
+  we expected, `right`, `surprised`, `carry` = what we take forward), from the forecasts and lessons.
+
 ## 3. Rules
 
 - Notes: stories from the past 1–3 days. Weekly log: the week it covers.
@@ -140,5 +163,5 @@ The claude.ai copy can't load live data, so it shows what is built in. After com
    (writes spx.html, downturn.html, etf.html with today's data built in; the scheduled task supplies the
    MD_ETF_CHAT setting), then for each, get_artifact and publish_files with base_version = its current
    version: spx.html -> 8ca3e439-4c17-4710-8066-5a2718dcdb9b, downturn.html -> 6fd802f2-e051-4fb3-8c6e-8a6976d20952,
-   etf.html -> cb4d69ad-3ec2-4ac8-a8e1-2249d63e52b0, each as `index.html`. If a copy's current version was not
+   etf.html -> cb4d69ad-3ec2-4ac8-a8e1-2249d63e52b0, lessons.html -> 09692fd4-743a-4649-993f-ea765482d345, each as `index.html`. If a copy's current version was not
    made by this daily update (someone edited it in claude.ai), skip that copy and say so in the summary.

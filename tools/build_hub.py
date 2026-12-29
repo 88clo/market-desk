@@ -14,6 +14,7 @@ LINKS = {  # site paths -> claude.ai artifacts
     'downturn/': 'https://claude.ai/artifact/Ep32oqGTBW1zKGeiFrzJx1',
     'etf/': 'https://claude.ai/artifact/S752kVNvG6bgcR89S9vr9M',
     'regimes/': 'https://claude.ai/artifact/RES9qxbEVNfhyAbiMiPZcv',
+    'lessons/': 'https://claude.ai/artifact/2AQHwWYF7v9ouQffqLAiG4',
 }
 
 
