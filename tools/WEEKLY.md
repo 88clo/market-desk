@@ -192,3 +192,10 @@ Every holding in the growth model answers six questions in data/views.json `hold
 - **The 2027 record** (views.json `checkpoints.book_start` = 2026-12-31): update_live.py chains every dated portfolio from that date against VOO into live.json `checks.book`. Never edit book_start or a past portfolio; a change is a new dated portfolio. On Dec 31, 2027, resolve the ledger forecast beat-voo-2027 from `checks.book.rel`.
 - **21+ holdings:** every fund in the model must hold at least 21 distinct companies (count swaps of one company once). Record the count as `n` on each holding.
 - **Shadows** (calls.json `shadows`): rival funds and the watch list, tracked from the same date. If either beats the model by more than the noise band for two checkpoints, say so in the review and re-score the scorecard.
+
+### 2e. Living theses and the monthly review (1st of each month)
+
+- data/theses.json keeps every version of each holding's thesis (`tools/thesis.py`). Version 1 was frozen for the Dec 31, 2026 start. Never edit or delete a past version.
+- **On the 1st of each month** (and on any signpost date): mark signposts met or missed with a sourced note, then write *proposals* only. A proposal may cite (a) a signpost result or a new hard fact, or (b) a price move beyond 1.5x the fund's normal 20-day gap against VOO, saying what the price is telling us. Price alone never decides.
+- **Nothing changes without the owner's approval.** After approval: update the holding in views.json, run `python3 tools/thesis.py change SYM "evidence" --trigger evidence|price|exit|entry`, and add a new dated portfolio in calls.json if weights change. update_live.py then flags changes made right after a big price move ("chasing?") and tracks whether each change helped.
+- The December 2027 review judges each version over its own dates: return vs VOO beyond noise, assumptions met, and the four-way verdict (right for the right reasons, right but lucky, wrong though the thesis held, wrong).

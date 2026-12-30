@@ -446,3 +446,11 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
 @media (max-width: 760px) { #actnow .hc { padding-left: 2px; } #actnow .hc-2 { grid-template-columns: 1fr; } #actnow .hc-kpi { grid-template-columns: 1fr 1fr; } #actnow .hc-top { flex-direction: column; gap: 6px; } #actnow .hc-meta div { flex-direction: column; gap: 0; } }
 
 #actnow .hc-box { display: block; } #actnow .hc-box h5 { display: block; }
+#actnow .rec-top .nr { border: 2px solid var(--an-ink); background: #fffbea; } #actnow .rec-top .nr b { color: var(--an-ink); }
+#actnow .ck-top small + b + small, #actnow .ck-top b + small { display: block; color: var(--an-mut); font-size: 11.5px; margin-top: 2px; }
+#actnow .md-rec td small { display: block; color: var(--an-mut); font-size: 11.5px; } #actnow .md-rec td small.bl { font: 600 10.5px "IBM Plex Mono", monospace; text-transform: uppercase; }
+#actnow .md-rec td.up { color: var(--an-up); font-weight: 600; } #actnow .md-rec td.dn { color: var(--an-dn); font-weight: 600; } #actnow .md-rec td.mut { color: var(--an-mut); }
+#actnow .ck.mid { background: #fff1d6; color: #8a5a00; }
+#actnow p.hc-ver { margin: -4px 0 10px; font: 600 11.5px "IBM Plex Mono", monospace; color: var(--an-mut); }
+#actnow ul.hc-log { margin: -6px 0 10px; padding-left: 16px; font-size: 13px; color: var(--an-ink2); }
+#actnow details.an-appx > summary { font-weight: 600; font-size: 15px; cursor: pointer; padding: 10px 0; }

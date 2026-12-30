@@ -358,6 +358,7 @@ window.MD = (function () {
     var t = h.top, tc = t ? (/Weak/.test(t.test) ? 'no' : /Mixed|spread/.test(t.test) ? 'mid' : 'ok') : '';
     return '<div class="hc">' +
       (h.view ? '<div class="hc-top"><span class="vt vt-' + vcls + '">' + esc(vt) + '</span><p>' + esc(h.view.line) + '</p></div>' : '') +
+      thesisLine(L, s) +
       (h.kpi ? '<div class="hc-kpi">' + h.kpi.map(function (k) { return '<div><small>' + esc(k[0]) + '</small><b>' + esc(k[1]) + '</b></div>'; }).join('') + '<div class="ref"><small>VOO for reference</small><b>18\u00d7 \u00b7 16% growth</b></div></div>' : '') +
       '<div class="hc-2">' + box('hcb-mkt', 'The market prices in', h.priced) + box('hcb-us', 'Our view', h.case || h.why) + '</div>' +
       '<div class="hc-2">' + box('hcb-sk', 'Skeptics say', h.bear) + box('hcb-hu', 'What has to happen', h.hurdle) + '</div>' +
@@ -367,7 +368,7 @@ window.MD = (function () {
         '<div><small>Why this fund</small><span>' + esc(h.vs || '') + '</span></div>' +
         (h.n ? '<div><small>Holdings</small><span>' + h.n + (h.n >= 21 ? ' \u2713 meets the 21-holding rule' : ' \u2717 below the 21-holding rule') + '</span></div>' : '') +
         (function () { var lv = live(L, s); return lv ? '<div><small>Today</small><span>' + lv + '</span></div>' : ''; })() + '</div>' +
-      (h.signposts ? '<h5 class="hc-sph">Dates to watch</h5><table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
+      (h.signposts ? '<h5 class="hc-sph">Assumptions we are testing</h5><table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
         return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
       '</div>';
   }
@@ -379,6 +380,43 @@ window.MD = (function () {
       syms.map(function (s) { var t = ((V.holdings || {})[s] || {}).top; if (!t) return ''; var c = /Weak/.test(t.test) ? 'no' : /Mixed|spread/.test(t.test) ? 'mid' : 'ok';
         return '<tr><td><b>' + esc(s) + '</b> <small>' + P.weights[s] + '%</small></td><td>' + esc(t.name) + ' <small>' + t.w + '% \u00b7 ' + esc(t.asof) + '</small></td><td>' + esc(t.growth) + '<small class="show-s">' + esc(t.pe) + '</small></td><td class="hide-s">' + esc(t.pe) + '</td><td><span class="ck ' + c + '">' + esc(t.test) + '</span></td></tr>'; }).join('') +
       '</tbody></table></div><p class="md-cap">Consensus forecasts from StockAnalysis (S&amp;P Global), at the date shown. A weak result lowers the fund\u2019s weight; it does not decide alone, since broad funds hold dozens of companies.</p>';
+  }
+
+  function thesisLine(L, s) {
+    var R = (L.checks || {}).review; if (!R) return '';
+    var r = (R.rows || []).filter(function (x) { return x.sym === s; })[0]; if (!r) return '';
+    var ch = (R.changes || []).filter(function (c) { return c.sym === s; });
+    return '<p class="hc-ver">Thesis v' + r.versions + ' \u00b7 held since ' + sd(r.entry) + ' \u00b7 ' + (r.changes ? r.changes + ' change' + (r.changes > 1 ? 's' : '') + ' of mind' : 'no changes of mind') + '</p>' +
+      (ch.length ? '<ul class="hc-log">' + ch.map(function (c) { return '<li><b>' + sd(c.date) + ' \u00b7 v' + (c.v || '\u2013') + '</b> ' + esc(c.trigger === 'price' ? 'After a large price move: ' : c.trigger === 'exit' ? 'Sold: ' : 'New evidence: ') + esc(c.evidence) + '</li>'; }).join('') + '</ul>' : '');
+  }
+
+  function record(el, V, L) {
+    var K = L.checks, R = K && K.review, B = K && K.book; if (!K || !R) return;
+    var pts = function (x) { return x == null ? '\u2014' : (x > 0 ? '+' : x < 0 ? '\u2212' : '') + Math.abs(x).toFixed(1); };
+    var today = new Date(L.date + 'T12:00:00Z'), nr = new Date(R.next_review + 'T12:00:00Z'), dleft = Math.max(0, Math.round((nr - today) / 864e5));
+    var vcl = function (v) { return /right reasons/.test(v) ? 'ok' : /lucky|held/.test(v) ? 'mid' : /Wrong/.test(v) ? 'no' : ''; };
+    var chased = (R.changes || []).filter(function (c) { return c.chase; }).length;
+    var band = K.port && K.port.band != null ? K.port.band.toFixed(1) : '?';
+    var tiles = '<div class="ck-top rec-top">' +
+      (B && B.started ? '<div><small>2027 record vs ' + esc(K.bench) + '</small><b class="' + (B.rel >= 0 ? 'up' : 'dn') + '">' + pts(B.rel) + ' pts</b><small>' + pts(B.ret) + '% vs ' + pts(B.bench) + '% since ' + sd(B.start) + '</small></div>' : '<div><small>2027 record</small><b>Starts ' + sd(B ? B.start : '2026-12-31') + ' close</b><small>Every change chained in</small></div>') +
+      '<div class="nr"><small>Next review</small><b>' + sd(R.next_review) + (dleft ? ' \u00b7 in ' + dleft + ' day' + (dleft > 1 ? 's' : '') : ' \u00b7 today') + '</b><small>The 1st of every month</small></div>' +
+      '<div><small>Changes of mind</small><b>' + R.n_changes + '</b><small>' + (chased ? chased + ' right after a big price move' : 'none after a big price move') + '</small></div>' +
+      '<div><small>Noise by ' + sd(K.next[0]) + '</small><b>\u00b1' + band + ' pts</b><small>A smaller gap vs VOO means nothing yet</small></div></div>';
+    var rows = R.rows.map(function (r) {
+      var h = (V.holdings || {})[r.sym] || {}, vt = (h.view || {}).type || '';
+      return '<tr><td><b>' + esc(r.sym) + '</b> <small>' + r.w + '%</small><small class="bl">' + esc(vt) + '</small></td>' +
+        '<td>v' + r.versions + ' <small>since ' + sd(r.entry) + '</small></td>' +
+        '<td class="' + (r.price === 'ahead' ? 'up' : r.price === 'behind' ? 'dn' : 'mut') + '">' + pts(r.rel) + '<small>noise \u00b1' + (r.sd != null ? r.sd.toFixed(1) : '?') + '</small></td>' +
+        '<td><span class="sgc">' + (r.met ? '<i class="ok">\u2713' + r.met + '</i>' : '') + (r.missed ? '<i class="no">\u2717' + r.missed + '</i>' : '') + '<i>' + r.pending + ' to come</i></span></td>' +
+        '<td><span class="ck ' + vcl(r.verdict) + '">' + esc(r.verdict) + '</span></td></tr>';
+    }).join('');
+    var log = (R.changes || []).length ? '<div class="md-tw"><table class="md-ck"><thead><tr><th>Date</th><th>Holding</th><th>Why it changed</th><th>Move before</th><th>Helped since</th></tr></thead><tbody>' + R.changes.map(function (c) {
+      return '<tr><td>' + sd(c.date) + '</td><td><b>' + esc(c.sym) + '</b> <small>v' + (c.v || '\u2013') + '</small></td><td><small>' + esc(c.trigger) + '</small> ' + esc(c.evidence) + '</td><td class="' + (c.chase ? 'dn' : 'mut') + '">' + pts(c.move) + (c.chase ? ' <small>chasing?</small>' : '') + '</td><td class="' + (c.helped > 0 ? 'up' : c.helped < 0 ? 'dn' : 'mut') + '">' + pts(c.helped) + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      : '<p class="md-cap">No changes of mind yet. Each one will appear here with its evidence, whether it came right after a big price move in that fund, and whether it has helped since.</p>';
+    el.innerHTML = tiles +
+      '<div class="md-tw"><table class="md-ck md-rec"><thead><tr><th>Holding</th><th>Thesis</th><th>vs VOO since entry</th><th>Assumptions</th><th>Verdict</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<h4 class="ck-h">Changes of mind</h4>' + log +
+      '<details class="ck-rule"><summary>How the record and verdicts work</summary><p><b>The record</b> starts at the Dec 31, 2026 close. Every change is a new dated plan chained onto the last, so the year has one return to set against VOO and none of it can be rewritten. <b>Each holding</b> keeps every version of its thesis with its date and evidence; each version is judged over its own dates. <b>Changes</b> need a signpost result, a new hard fact, or a price move far beyond the fund\u2019s normal range, and your approval. A change made right after a big move in that fund is flagged, because that is how a portfolio ends up following the market instead of learning. <b>Verdicts:</b> return beyond noise and most assumptions met: right, for the right reasons. Return ahead but assumptions missed: right, but lucky. Assumptions met but return behind: wrong, though the thesis held. Both against us: wrong. Anything else: too early.</p></details>';
   }
 
   function holdings(el, V, L, C) {
@@ -399,7 +437,6 @@ window.MD = (function () {
     el.innerHTML = '<p class="mh-sum">' + esc(P.why || '') + (gone.length ? ' Removed: ' + gone.map(function (s) { return esc(s) + ' (was ' + prev[s] + '%)'; }).join(', ') + '.' : '') +
       (lp && P.date < L.date ? ' Since ' + esc(P.date) + ': <b class="' + (lp.ret >= lp.bench ? 'up' : 'dn') + '">' + pc(lp.ret) + '</b> vs ' + pc(lp.bench) + ' for ' + esc(lp.bench_label || 'the benchmark') + '.' : '') + '</p>' +
       order.map(function (g) { var xs = syms.filter(function (s) { return (Hd[s] || {}).sleeve === g; }); return xs.length ? '<div class="mh-g"><h4>' + g + ' <span>' + Math.round(tot(g) * 10) / 10 + '%</span></h4>' + xs.map(row).join('') + '</div>' : ''; }).join('') +
-      topTest(V, P) +
       '<p class="md-cap">Tap a holding for its 2027 case, what the price assumes, and the dated signposts we grade it on. ' + esc(V.holdings_note || '') + '</p>';
   }
 
@@ -586,13 +623,9 @@ window.MD = (function () {
     };
     var B = K.book;
     var bookTile = B ? (B.started ? '<div><small>2027 record vs ' + esc(K.bench) + ' (from ' + sd(B.start) + ')</small><b class="' + (B.rel >= 0 ? 'up' : 'dn') + '">' + pts(B.rel) + ' pts</b><small>' + pts(B.ret) + '% vs ' + pts(B.bench) + '%</small></div>' : '<div><small>2027 record</small><b>Starts ' + sd(B.start) + ' close</b><small>Every change chained in</small></div>') : '<div><small>Model vs ' + esc(K.bench) + ' since ' + sd(K.start) + '</small><b class="' + (p.rel >= 0 ? 'up' : 'dn') + '">' + pts(p.rel) + ' pts</b></div>';
-    el.innerHTML = '<div class="ck-top">' + bookTile +
-      '<div><small>Noise band by ' + sd(K.next[0]) + '</small><b>\u00b1' + band + ' pts</b></div>' +
-      '<div><small>Signposts</small><b>' + p.met + ' met \u00b7 ' + p.missed + ' missed</b></div>' +
-      '<div><small>Verdict \u00b7 next check ' + sd(K.next[0]) + ' (' + dleft + 'd)</small><b class="ck ' + cls(p.verdict) + '">' + esc(p.verdict) + '</b></div></div>' +
-      '<p class="an-sub">' + esc(S.intro) + ' ' + esc(X.intro) + ' By ' + sd(K.next[0]) + ', a model gap under \u00b1' + band + ' points is noise.</p>' +
+    el.innerHTML = 
       '<div class="md-tw"><table class="md-sc md-one"><thead><tr><th>Theme</th><th class="hide-s" title="Earnings \u00b7 Price \u00b7 Policy \u00b7 Crowding">E P Po C</th><th>Verdict</th><th title="Points vs VOO since the model started; coloured only beyond noise">vs VOO</th><th>Grade \u00b7 next signpost</th></tr></thead><tbody>' +
-      S.rows.map(row).join('') + '</tbody></table></div>' +
+      S.rows.filter(function (r) { return r.v !== 'Own'; }).map(row).join('') + '</tbody></table></div>' +
       '<p class="ck-sh">' + (K.shadows || []).map(function (x) { return '<span><b>' + esc(x.name) + ':</b> <span class="' + (x.vs_model > (p.band || 0) ? 'dn' : x.vs_model < -(p.band || 0) ? 'up' : 'mut') + '">' + pts(x.vs_model) + ' pts vs our model</span></span>'; }).join(' \u00b7 ') + ' \u2014 if either leads by more than noise at two checkpoints, our fund or theme choices are off.</p>' +
       '<details class="ck-rule"><summary>How views are built and graded</summary><ol class="fw6">' + (V.framework ? V.framework.steps.map(function (x) { return '<li><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('') : '') + '</ol>' +
       '<p><b>Scores:</b> E earnings, P price (what is assumed), Po policy, C crowding; + helps, 0 neutral, \u2212 hurts. <b>Price grade</b> counts only beyond one standard deviation of the fund\u2019s own gaps against VOO over the same span in the past year. <b>Signposts</b> are marked met or missed on their date, with the number and source. Both good: right direction. Both bad: wrong direction. Price up but signposts missed: up, thesis slipping. Price down but signposts met: lagging, thesis intact. Wrong direction at two checkpoints in a row, or a \u201cwrong if\u201d result, cuts the position.</p></details>';
@@ -623,6 +656,7 @@ window.MD = (function () {
     try { if (q('mdStrip')) lessonStrip(q('mdStrip'), LG, root.getAttribute('data-view')); } catch (e) { console.error(e); }
     try { if (q('mdHold')) holdings(q('mdHold'), V, L, C); } catch (e) { console.error(e); }
     try { if (q('mdCheck')) checks(q('mdCheck'), V, L); } catch (e) { console.error(e); }
+    try { if (q('mdRecord')) record(q('mdRecord'), V, L); } catch (e) { console.error(e); }
   }
   return { mount: mount };
 })();
