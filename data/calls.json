@@ -600,6 +600,54 @@
    "side": "add",
    "what": "VIS (0% to 8.7%)",
    "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan",
+   "sym": "DRAM",
+   "side": "cut",
+   "what": "DRAM (8.7% to 0%)",
+   "why": "Pure memory: Samsung, Micron and SK hynix at about 4–5× forward earnings, priced for a downturn forecasters place late in 2027 or after."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan",
+   "sym": "FLKR",
+   "side": "add",
+   "what": "FLKR (0% to 8.7%)",
+   "why": "Korea's memory makers at about 4× forward earnings, at a 0.09% fee, priced for a downturn forecasters place late in 2027 or after."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan",
+   "sym": "GDX",
+   "side": "add",
+   "what": "GDX (0% to 8.7%)",
+   "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan",
+   "sym": "LCTD",
+   "side": "cut",
+   "what": "LCTD (8.7% to 0%)",
+   "why": "Developed markets outside the US at about 15× forward earnings, full of companies that use AI rather than build it."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan",
+   "sym": "SCHY",
+   "side": "cut",
+   "what": "SCHY (8.7% to 0%)",
+   "why": "A 3.7% dividend at about 13× forward earnings, in markets fund managers hold less than usual."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan",
+   "sym": "XBI",
+   "side": "add",
+   "what": "XBI (0% to 8.7%)",
+   "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying."
   }
  ],
  "portfolios": [
@@ -765,6 +813,27 @@
     "VOO": 100
    },
    "why": "GRID replaced by industrials (VIS) to cut exposure to data-center politics; AI-linked funds are now three of ten, about a third of the weight. Funds whose middle case beats VOO get 13%, the rest 8.7%."
+  },
+  {
+   "id": "model-2026-12-31",
+   "name": "2027 plan: ten funds",
+   "date": "2026-12-31",
+   "weights": {
+    "SMH": 13,
+    "WTAI": 13,
+    "XLV": 13,
+    "DXJ": 8.7,
+    "VIS": 8.7,
+    "INDA": 8.7,
+    "IJR": 8.7,
+    "FLKR": 8.7,
+    "GDX": 8.7,
+    "XBI": 8.7
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "The starting plan for the 2027 record, set at the Dec 31 close. Three views replace two steadying funds: memory through FLKR (DRAM fails the 21-holding rule), gold miners against a crowded dollar, and equal-weight biotech priced as if setbacks were permanent."
   }
  ],
  "reviews": [
@@ -788,9 +857,9 @@
  ],
  "shadows": [
   {
-   "id": "rivals-2026-12-30",
+   "id": "rivals-2027",
    "name": "Same plan, rival funds",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "weights": {
     "SOXX": 13,
     "AIQ": 13,
@@ -799,9 +868,9 @@
     "XLI": 8.7,
     "EPI": 8.7,
     "IWM": 8.7,
-    "IDV": 8.7,
-    "EFA": 8.7,
-    "FLKR": 8.7
+    "EWY": 8.7,
+    "GLD": 8.7,
+    "IBB": 8.7
    },
    "bench": {
     "VOO": 100
@@ -809,15 +878,15 @@
    "why": "Tests fund choice: the same themes and weights, each through its closest rival."
   },
   {
-   "id": "watch-2026-12-30",
+   "id": "watch-2027",
    "name": "Themes we passed on",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "weights": {
-    "EWY": 20,
+    "URA": 20,
     "IGV": 20,
     "GRID": 20,
     "IEMG": 20,
-    "COPX": 20
+    "SCHY": 20
    },
    "bench": {
     "VOO": 100

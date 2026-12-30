@@ -422,7 +422,8 @@
      "Crowding",
      "High"
     ]
-   ]
+   ],
+   "n": 63
   },
   "MLPX": {
    "sleeve": "Real assets",
@@ -645,7 +646,8 @@
      "Crowding",
      "Falling: 24%, was 82%"
     ]
-   ]
+   ],
+   "n": 26
   },
   "DXJ": {
    "sleeve": "Growth beyond AI",
@@ -712,7 +714,8 @@
      "Crowding",
      "Low"
     ]
-   ]
+   ],
+   "n": 432
   },
   "EWY": {
    "sleeve": "AI build-out",
@@ -927,7 +930,8 @@
      "Crowding",
      "High"
     ]
-   ]
+   ],
+   "n": 54
   },
   "IEMG": {
    "sleeve": "AI build-out",
@@ -1045,7 +1049,8 @@
      "Crowding",
      "Low: 21-year low"
     ]
-   ]
+   ],
+   "n": 173
   },
   "IJR": {
    "sleeve": "Diversifiers",
@@ -1104,7 +1109,8 @@
      "Crowding",
      "Neutral"
     ]
-   ]
+   ],
+   "n": 652
   },
   "SCHY": {
    "sleeve": "Diversifiers",
@@ -1367,6 +1373,223 @@
      "Crowding",
      "Moderate to high"
     ]
+   ],
+   "n": 398
+  },
+  "FLKR": {
+   "sleeve": "AI build-out",
+   "role": "Memory, the 2027 bottleneck",
+   "name": "South Korea (low fee)",
+   "n": 149,
+   "view": {
+    "type": "Differentiated: timing",
+    "line": "A real disagreement: the market prices the memory peak early in 2027 and a sharp fall after; forecasters see prices rising about 40% through 2027. If the peak comes late, Korea’s memory makers beat what about 4× earnings implies."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "About 4×"
+    ],
+    [
+     "Top holding growth",
+     "SK hynix revenue +60% in 2027"
+    ],
+    [
+     "Crowding",
+     "Mixed"
+    ]
+   ],
+   "why": "Korea's memory makers at about 4× forward earnings, at a 0.09% fee, priced for a downturn forecasters place late in 2027 or after.",
+   "case": "JPMorgan expects memory prices up 38% in 2027 and Omdia 41%, with AI memory sold out for the year. SK hynix and Samsung are about 38% of the fund; the rest is the broader Korean market, where reforms are pushing companies to pay out more.",
+   "priced": "About 4× forward earnings after the memory makers fell 50–60% from June: priced for 2027 to be the peak.",
+   "bear": "Memory stocks peak before memory prices do, and higher capacity spending is the classic top signal; SK hynix has already signalled more investment in 2027. Export rules and the won add risk.",
+   "hurdle": "Prices must keep rising into the second half of 2027, with capacity spending kept modest.",
+   "top": {
+    "name": "SK hynix",
+    "w": 20.3,
+    "asof": "Dec 21",
+    "growth": "Revenue expected +60% in 2027",
+    "pe": "About 2.5× forward earnings",
+    "test": "Supports, cyclical",
+    "note": "Priced for a collapse analysts don't forecast."
+   },
+   "wrong": "Q1 memory contract prices fall, or Samsung or SK hynix announce a big jump in capacity spending.",
+   "vs": "Over EWY: the same leaders at 0.09% instead of 0.59%. Over DRAM: DRAM holds only 11 companies once its swaps are combined, below the 21-holding rule.",
+   "signposts": [
+    {
+     "by": "2027-01-08",
+     "what": "Samsung Q4 preliminary results",
+     "good": "Memory profit at or above estimates",
+     "bad": "Miss",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-28",
+     "what": "SK hynix and Samsung full Q4 results",
+     "good": "2027 AI memory sold at higher prices; capacity spending modest",
+     "bad": "Price cuts or a capex jump",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-31",
+     "what": "Q1 memory contract prices",
+     "good": "Up from Q4",
+     "bad": "Flat or down",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-03-26",
+     "what": "Micron fiscal Q2 results",
+     "good": "Guidance above estimates",
+     "bad": "Guidance cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ]
+  },
+  "GDX": {
+   "sleeve": "Growth beyond AI",
+   "role": "Gold miners, against a crowded dollar",
+   "name": "Gold miners",
+   "n": 62,
+   "view": {
+    "type": "Contrarian",
+    "line": "A real contrarian call: the long dollar is now the most crowded trade and a record share of fund managers call gold undervalued, yet miners fell much more than gold. If the dollar trade unwinds, miners gain more than the metal."
+   },
+   "kpi": [
+    [
+     "P/E",
+     "About 12× (trailing)"
+    ],
+    [
+     "Margin over costs",
+     "About $1,690 an ounce"
+    ],
+    [
+     "Crowding",
+     "Low"
+    ]
+   ],
+   "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade.",
+   "case": "Gold fell more than 15% in 2026 on Fed-hike bets, and miners fell further. But average all-in costs of about $1,930 an ounce still leave miners a wide margin, and nearly all their output sells at market prices. With the dollar the most crowded trade, a turn in the dollar or the Fed lifts miners more than gold. We expect that turn in 2027, when the Fed's hiking cycle should end.",
+   "priced": "About 12× trailing earnings after miners fell about 35% from their high: priced for more Fed hikes and a strong dollar.",
+   "bear": "Costs are at records and rising, miners fall faster than gold, and more Fed hikes would keep pressure on gold.",
+   "hurdle": "Gold must hold around $3,500 while the dollar stops climbing.",
+   "top": {
+    "name": "Newmont",
+    "w": 11.5,
+    "asof": "Oct 24",
+    "growth": "Earnings move with the gold price",
+    "pe": "Fund about 12× earnings",
+    "test": "Mixed",
+    "note": "Strong margins, but earnings rest on the gold price, not a forecast."
+   },
+   "wrong": "Gold breaks below $3,300, or the big miners guide 2027 costs above $2,100 an ounce.",
+   "vs": "Over gold itself (GLD): miners rise more than the metal when it turns. Over junior miners (GDXJ): larger, lower-cost producers.",
+   "signposts": [
+    {
+     "by": "2027-01-27",
+     "what": "Fed January meeting",
+     "good": "No hike, or fewer signalled",
+     "bad": "Hike with more signalled",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-29",
+     "what": "Gold price at checkpoint",
+     "good": "At or above $3,500",
+     "bad": "Below $3,300",
+     "est": false,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-19",
+     "what": "Newmont and Agnico Eagle Q4",
+     "good": "2027 cost guidance at or below $2,000 an ounce, payouts up",
+     "bad": "Costs guided above $2,100",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ]
+  },
+  "XBI": {
+   "sleeve": "Growth beyond AI",
+   "role": "Biotech, priced as if setbacks were permanent",
+   "name": "Biotech (equal weight)",
+   "n": 166,
+   "view": {
+    "type": "Differentiated: FDA discount",
+    "line": "The Replimune pattern as a basket: nearly a third of cancer biotechs trade below their cash, while drugmakers facing patent losses keep paying large premiums. Equal weighting puts most of the fund in the small and mid-size companies where that gap sits."
+   },
+   "kpi": [
+    [
+     "Holdings",
+     "166, equal weight"
+    ],
+    [
+     "Below cash",
+     "29% of cancer biotechs"
+    ],
+    [
+     "Latest deal",
+     "Sanofi–Insmed, $41bn"
+    ]
+   ],
+   "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying.",
+   "case": "The market charges first-time drug makers heavily for FDA risk: a first rejection cost a median 27% the next day. Yet 2026 brought more takeovers, record convertible financing and a productive year for approvals. Buyers who must replace expiring drugs keep paying premiums for exactly these companies. We expect that buying to continue in 2027, which should close more of the gap to cash.",
+   "priced": "Up about 27% in 2026, but much of the fund still trades near or below cash: priced for setbacks to be permanent.",
+   "bear": "Many holdings lose money and must keep raising cash; FDA delays and rejections hit hard; it moves with interest rates, and the Fed is still raising them.",
+   "hurdle": "Takeovers and approvals must keep coming at 2026's pace.",
+   "top": {
+    "name": "Moderna",
+    "w": 2.6,
+    "asof": "Nov 12",
+    "growth": "No holding above 3%",
+    "pe": "Earnings-based figures say little here",
+    "test": "Too spread out",
+    "note": "Equal-weighted: the deal flow and FDA signposts carry the test."
+   },
+   "wrong": "Takeovers of XBI companies dry up for a quarter, or the share trading below cash keeps rising.",
+   "vs": "Over IBB: equal weighting reaches the small and mid-size companies where the discount sits; IBB is led by slow-growing large biotechs.",
+   "signposts": [
+    {
+     "by": "2027-01-14",
+     "what": "J.P. Morgan Healthcare Conference (Jan 11–14)",
+     "good": "Three or more takeovers of XBI companies announced",
+     "bad": "None",
+     "est": false,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-03-31",
+     "what": "Q1 FDA decisions",
+     "good": "Most approvals on time",
+     "bad": "A string of delays or rejections",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-03-31",
+     "what": "Q1 biotech financing",
+     "good": "Offerings priced without deep discounts",
+     "bad": "Financing dries up",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
    ]
   }
  },
@@ -1754,7 +1977,7 @@
    }
   ]
  },
- "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Funds whose middle case beats VOO get a 13% slot, the rest 8.7%. AI-linked funds are three of the ten, about a third of the weight. No bonds or cash: keep those in safer money.",
+ "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Every fund has at least 21 holdings. Funds whose middle case beats VOO get 13%, the rest 8.7%. AI-linked funds are three of the ten. The 2027 record starts at the Dec 31 close and chains every later change, for one number to compare with VOO.",
  "scorecard": {
   "intro": "Every theme scored on the four things that move returns, then graded monthly once owned. The goal is to beat VOO, so funds that would roughly match it don't earn a place.",
   "rows": [
@@ -1831,42 +2054,6 @@
     "why": "About 13× forward earnings with growth near 16%, close to the S&P's growth at a much lower price."
    },
    {
-    "etf": "SCHY",
-    "t": "International dividends",
-    "alt": "IDV",
-    "v": "Own",
-    "w": 8.7,
-    "e": -1,
-    "x": 1,
-    "p": 0,
-    "c": 1,
-    "why": "A 3.7% dividend at about 13× forward earnings, in markets fund managers hold less than usual."
-   },
-   {
-    "etf": "LCTD",
-    "t": "Developed markets abroad",
-    "alt": "EFA",
-    "v": "Own",
-    "w": 8.7,
-    "e": 0,
-    "x": 1,
-    "p": 0,
-    "c": 1,
-    "why": "Developed markets outside the US at about 15× forward earnings, full of companies that use AI rather than build it."
-   },
-   {
-    "etf": "DRAM",
-    "t": "Memory makers",
-    "alt": "FLKR",
-    "v": "Own",
-    "w": 8.7,
-    "e": 1,
-    "x": 1,
-    "p": -1,
-    "c": -1,
-    "why": "Pure memory: Samsung, Micron and SK hynix at about 4–5× forward earnings, priced for a downturn forecasters place late in 2027 or after."
-   },
-   {
     "etf": "VIS",
     "t": "US industrials",
     "alt": "XLI",
@@ -1877,6 +2064,42 @@
     "p": 0,
     "c": -1,
     "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund."
+   },
+   {
+    "etf": "FLKR",
+    "t": "Memory makers (Korea)",
+    "alt": "EWY",
+    "v": "Own",
+    "e": 1,
+    "x": 1,
+    "p": -1,
+    "c": 0,
+    "why": "Korea's memory makers at about 4× forward earnings, at a 0.09% fee, priced for a downturn forecasters place late in 2027 or after.",
+    "w": 8.7
+   },
+   {
+    "etf": "GDX",
+    "t": "Gold miners",
+    "alt": "GLD",
+    "v": "Own",
+    "e": 0,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade.",
+    "w": 8.7
+   },
+   {
+    "etf": "XBI",
+    "t": "Biotech (equal weight)",
+    "alt": "IBB",
+    "v": "Own",
+    "e": 0,
+    "x": 1,
+    "p": 0,
+    "c": 0,
+    "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying.",
+    "w": 8.7
    },
    {
     "t": "Power grid",
@@ -1924,7 +2147,7 @@
     "c": 0,
     "v": "Watch",
     "w": 0,
-    "why": "Replaced by DRAM: purer memory plus Micron. FLKR does the Korea job at 0.09% instead of 0.59%."
+    "why": "Replaced by FLKR: the same memory leaders at 0.09% instead of 0.59%."
    },
    {
     "t": "Large biotech",
@@ -1951,7 +2174,7 @@
     "why": "2026’s best theme (+69%), now about 38× earnings at a record high and widely owned. Buy on a pullback while budgets keep growing."
    },
    {
-    "t": "Nuclear and uranium",
+    "t": "Uranium",
     "etf": "URA",
     "alt": "NLR",
     "e": 0,
@@ -1960,7 +2183,7 @@
     "c": 0,
     "v": "Watch",
     "w": 0,
-    "why": "Down about 30% in 2026 with policy support intact; waiting for new utility contracts or reactor approvals."
+    "why": "Contract prices near records while the fund fell about 45% from January, as it traded with the AI selloff. Not in the ten: its largest holding, Cameco, is about 22% and it moves with AI stocks."
    },
    {
     "t": "Defense tech",
@@ -1973,6 +2196,30 @@
     "v": "Watch",
     "w": 0,
     "why": "Rising budgets, but about 30× earnings and only +3% in 2026."
+   },
+   {
+    "etf": "SCHY",
+    "t": "International dividends",
+    "alt": "IDV",
+    "v": "Hold elsewhere",
+    "w": 0,
+    "e": -1,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "Steadying income (3.7%) but about 10% growth: no view that helps beat VOO."
+   },
+   {
+    "etf": "LCTD",
+    "t": "Developed markets abroad",
+    "alt": "EFA",
+    "v": "Hold elsewhere",
+    "w": 0,
+    "e": 0,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "About 10% growth at 15×, under-owned: steadying, but no view that helps beat VOO."
    },
    {
     "t": "Pipelines",
@@ -2009,6 +2256,18 @@
     "v": "Hold elsewhere",
     "w": 0,
     "why": "Useful ballast, but they lower the odds of beating VOO. Keep them in your safer money, outside this growth portfolio."
+   },
+   {
+    "etf": "DRAM",
+    "t": "Memory makers",
+    "alt": "FLKR",
+    "v": "Avoid",
+    "w": 0,
+    "e": 1,
+    "x": 1,
+    "p": -1,
+    "c": -1,
+    "why": "Only 11 companies once its swaps are combined, below the 21-holding rule."
    },
    {
     "t": "Copper miners",
@@ -2084,7 +2343,7 @@
   ]
  },
  "checkpoints": {
-  "portfolio": "model-2026-12-30c",
+  "portfolio": "model-2026-12-31",
   "bench": "VOO",
   "dates": [
    [
@@ -2104,7 +2363,8 @@
     "Full year"
    ]
   ],
-  "intro": "Owned themes are graded two ways: return against VOO, counted only beyond the fund's normal noise, and whether their dated signposts went our way."
+  "intro": "Owned themes are graded two ways: return against VOO, counted only beyond the fund's normal noise, and whether their dated signposts went our way.",
+  "book_start": "2026-12-31"
  },
  "view_types": {
   "Differentiated: timing": "We disagree with the market on a specific, checkable point.",

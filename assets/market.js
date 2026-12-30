@@ -365,6 +365,7 @@ window.MD = (function () {
       '<div class="hc-meta">' +
         (t ? '<div><small>Top holding</small><span>' + esc(t.name) + ' (' + t.w + '%): ' + esc(t.growth) + '; ' + esc(t.pe) + ' <span class="tt ' + tc + '">' + esc(t.test) + '</span></span></div>' : '') +
         '<div><small>Why this fund</small><span>' + esc(h.vs || '') + '</span></div>' +
+        (h.n ? '<div><small>Holdings</small><span>' + h.n + (h.n >= 21 ? ' \u2713 meets the 21-holding rule' : ' \u2717 below the 21-holding rule') + '</span></div>' : '') +
         (function () { var lv = live(L, s); return lv ? '<div><small>Today</small><span>' + lv + '</span></div>' : ''; })() + '</div>' +
       (h.signposts ? '<h5 class="hc-sph">Dates to watch</h5><table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
         return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
@@ -583,7 +584,9 @@ window.MD = (function () {
         '<td class="' + (pr === 'ahead' ? 'up' : pr === 'behind' ? 'dn' : 'mut') + '">' + pts(rel) + '</td>' +
         '<td>' + (c ? '<span class="ck ' + cls(c.verdict) + '">' + esc(c.verdict) + '</span>' + sig : '<small class="mut">tracked only</small>') + '</td></tr>';
     };
-    el.innerHTML = '<div class="ck-top"><div><small>Model vs ' + esc(K.bench) + ' since ' + sd(K.start) + '</small><b class="' + (p.rel >= 0 ? 'up' : 'dn') + '">' + pts(p.rel) + ' pts</b></div>' +
+    var B = K.book;
+    var bookTile = B ? (B.started ? '<div><small>2027 record vs ' + esc(K.bench) + ' (from ' + sd(B.start) + ')</small><b class="' + (B.rel >= 0 ? 'up' : 'dn') + '">' + pts(B.rel) + ' pts</b><small>' + pts(B.ret) + '% vs ' + pts(B.bench) + '%</small></div>' : '<div><small>2027 record</small><b>Starts ' + sd(B.start) + ' close</b><small>Every change chained in</small></div>') : '<div><small>Model vs ' + esc(K.bench) + ' since ' + sd(K.start) + '</small><b class="' + (p.rel >= 0 ? 'up' : 'dn') + '">' + pts(p.rel) + ' pts</b></div>';
+    el.innerHTML = '<div class="ck-top">' + bookTile +
       '<div><small>Noise band by ' + sd(K.next[0]) + '</small><b>\u00b1' + band + ' pts</b></div>' +
       '<div><small>Signposts</small><b>' + p.met + ' met \u00b7 ' + p.missed + ' missed</b></div>' +
       '<div><small>Verdict \u00b7 next check ' + sd(K.next[0]) + ' (' + dleft + 'd)</small><b class="ck ' + cls(p.verdict) + '">' + esc(p.verdict) + '</b></div></div>' +

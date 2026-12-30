@@ -109,6 +109,38 @@ def _verdict(price, met, missed, n):
     return 'Too early'
 
 
+def book_record(ok, fetch, K, C):
+    """The 2027 record: chain every dated plan from book_start, buy-and-hold within each, against VOO."""
+    start = K.get('book_start')
+    if not start: return None
+    P = sorted([x for x in C['portfolios'] if x['date'] >= start], key=lambda x: x['date'])
+    before = [x for x in C['portfolios'] if x['date'] <= start]
+    if before and (not P or P[0]['date'] > start): P.insert(0, dict(before[-1], date=start))
+    if not P: return None
+    bm = K.get('bench', 'VOO')
+    for X in P:
+        for t in list(X['weights']) + [bm]:
+            if t not in ok:
+                h = fetch(t, '2y')
+                if h: ok[t] = h
+    def px(t, d):
+        h = [x for x in ok.get(t, []) if x[0] <= d]
+        return h[-1][1] if h else None
+    today = ok[bm][-1][0]; segs = []; grow = 1.0; bgrow = 1.0
+    for i, X in enumerate(P):
+        a = X['date']; b = P[i + 1]['date'] if i + 1 < len(P) else today
+        if b <= a and i + 1 < len(P): continue
+        r = 0.0; tw = 0.0
+        for t, w in X['weights'].items():
+            p0, p1 = px(t, a), px(t, b)
+            if p0 and p1: r += w * (p1 / p0); tw += w
+        r = r / tw - 1 if tw else 0.0
+        b0, b1 = px(bm, a), px(bm, b); br = b1 / b0 - 1 if b0 and b1 else 0.0
+        grow *= 1 + r; bgrow *= 1 + br
+        segs.append(dict(id=X['id'], frm=a, to=b, ret=round(r * 100, 2), bench=round(br * 100, 2)))
+    return dict(start=start, today=today, started=today > start, ret=round((grow - 1) * 100, 2), bench=round((bgrow - 1) * 100, 2), rel=round((grow - bgrow) * 100, 2), segments=segs)
+
+
 def checkpoints(ok, fetch):
     """Grade the growth model each month: price vs the benchmark beyond its own noise, plus dated signposts."""
     V = json.load(open(os.path.join(ROOT, 'data', 'views.json'))); C = json.load(open(os.path.join(ROOT, 'data', 'calls.json')))
@@ -170,13 +202,14 @@ def checkpoints(ok, fetch):
         if t in ok:
             rel = since(t, P['date']) - b0; sd = _sd(_rel_series(ok, t, bm, max(n, 3)).values())
             others[t] = dict(rel=round(rel, 1), price=price_sig(rel, sd))
-    out = dict(portfolio=P['id'], start=P['date'], bench=bm, today=today, days=n, next=nxt, next_days=N, port=port, rows=rows, shadows=sh, others=others)
+    rec = book_record(ok, fetch, K, C)
+    out = dict(portfolio=P['id'], start=P['date'], bench=bm, today=today, days=n, next=nxt, next_days=N, port=port, rows=rows, shadows=sh, others=others, book=rec)
     # Freeze a snapshot the first time each checkpoint date is reached, so grades can't be rewritten later.
     path = os.path.join(ROOT, 'data', 'checkpoints.json')
     snaps = json.load(open(path)) if os.path.exists(path) else []
     for d, lab in K['dates']:
         if today >= d and not any(x['date'] == d and x['portfolio'] == P['id'] for x in snaps):
-            snaps.append(dict(date=d, label=lab, portfolio=P['id'], taken=today, port=port, rows=[{k: r[k] for k in ('sym', 'rel', 'price', 'met', 'missed', 'verdict')} for r in rows], shadows=sh))
+            snaps.append(dict(date=d, label=lab, portfolio=P['id'], taken=today, book=rec, port=port, rows=[{k: r[k] for k in ('sym', 'rel', 'price', 'met', 'missed', 'verdict')} for r in rows], shadows=sh))
     json.dump(snaps, open(path, 'w'), indent=1)
     return out
 

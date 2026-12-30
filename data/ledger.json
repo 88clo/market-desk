@@ -586,7 +586,8 @@
    },
    "status": "open",
    "area": "market",
-   "driver": "earnings"
+   "driver": "earnings",
+   "measure": "The 2027 record on the ETF page: every dated plan from the Dec 31, 2026 close, chained, against VOO. Resolved on Dec 31, 2027 from live.json checks.book (rel in points)."
   }
  ],
  "lessons": [
