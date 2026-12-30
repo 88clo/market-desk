@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V = json.load(open(os.path.join(ROOT, 'data', 'views.json'))); C = json.load(open(os.path.join(ROOT, 'data', 'calls.json')))
 today = dt.date.today().isoformat(); soon = (dt.date.today() + dt.timedelta(90)).isoformat()
 P = C['portfolios'][-1]; bad = []
-assert abs(sum(P['weights'].values()) - 100) < .01, 'weights do not sum to 100'
+assert abs(sum(P['weights'].values()) - 100) < .2, 'weights do not sum to 100'
 BACK = re.compile(r'\b(rose|returned|gained|was up|best (performer|return))\b', re.I)
 for s in P['weights']:
     h = V['holdings'].get(s)

@@ -1079,6 +1079,65 @@
     }
    ],
    "name": "Developed ex-US"
+  },
+  "DRAM": {
+   "sleeve": "AI build-out",
+   "role": "Memory, the 2027 bottleneck",
+   "name": "Memory chips",
+   "why": "Pure memory: Samsung, Micron and SK hynix at about 4–5× forward earnings, priced for a downturn forecasters place late in 2027 or after.",
+   "case": "Memory prices are forecast to rise about 38–41% in 2027 with AI memory sold out, and Micron trades near 4.5× next year's earnings. In emerging-market funds the same three chip names drive about 60% of earnings growth, so owning memory directly keeps that growth undiluted.",
+   "priced": "Down about half from its high: priced for 2027 to be the peak and a sharp fall after.",
+   "bear": "Memory stocks peak before memory prices do, and a jump in company spending on capacity is the classic top signal. The fund holds much of its exposure through swaps, charges 0.65%, and drew record inflows, so many buyers are already in.",
+   "hurdle": "Prices must keep rising into the second half of 2027, with capacity spending kept modest.",
+   "top": {
+    "name": "Samsung",
+    "w": 27.1,
+    "asof": "Nov 13",
+    "growth": "Micron, its second holding, expects earnings +14% next year after +139%",
+    "pe": "Micron about 4.5× next year's earnings",
+    "test": "Supports, cyclical",
+    "note": "Cheap on forecasts that already assume growth slows sharply in 2028."
+   },
+   "wrong": "Q1 memory contract prices fall, or Samsung or SK hynix announce a big jump in capacity spending.",
+   "vs": "Over IEMG: undiluted memory, where most of IEMG's growth came from anyway. Over EWY: pure memory plus Micron, without Korean banks and carmakers. FLKR (0.09%) is the cheaper Korea route later.",
+   "signposts": [
+    {
+     "by": "2027-01-08",
+     "what": "Samsung Q4 preliminary results",
+     "good": "Memory profit at or above estimates",
+     "bad": "Miss",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-28",
+     "what": "SK hynix and Samsung full Q4 results",
+     "good": "2027 AI memory sold at higher prices; capacity spending modest",
+     "bad": "Price cuts or a capex jump",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-31",
+     "what": "Q1 memory contract prices",
+     "good": "Up from Q4",
+     "bad": "Flat or down",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-03-26",
+     "what": "Micron fiscal Q2 results",
+     "good": "Guidance above estimates",
+     "bad": "Guidance cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ]
   }
  },
  "groups": {
@@ -1465,7 +1524,7 @@
    }
   ]
  },
- "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Funds whose middle case beats VOO get a 12.5% slot, the rest 8.3%. At most four are AI-linked. No bonds or cash: keep those in safer money. Expect bigger swings than VOO in both directions.",
+ "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Funds whose middle case beats VOO get a 13% slot, the rest 8.7%. At most four are AI-linked. No bonds or cash: keep those in safer money. Expect bigger swings than VOO in both directions.",
  "scorecard": {
   "intro": "Every theme scored on the four things that move returns, then graded monthly once owned. The goal is to beat VOO, so funds that would roughly match it don't earn a place.",
   "rows": [
@@ -1478,7 +1537,7 @@
     "p": -1,
     "c": 0,
     "v": "Own",
-    "w": 12.5,
+    "w": 13,
     "why": "AI spending plans keep rising, but chip stocks are priced as if they have peaked."
    },
    {
@@ -1490,7 +1549,7 @@
     "p": 0,
     "c": -1,
     "v": "Own",
-    "w": 12.5,
+    "w": 13,
     "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it."
    },
    {
@@ -1502,20 +1561,8 @@
     "p": 0,
     "c": -1,
     "v": "Own",
-    "w": 12.5,
+    "w": 13,
     "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers."
-   },
-   {
-    "etf": "IEMG",
-    "t": "Emerging markets",
-    "alt": "VWO",
-    "v": "Own",
-    "w": 12.5,
-    "e": 1,
-    "x": 1,
-    "p": 0,
-    "c": -1,
-    "why": "The cheapest region here at about 8× forward earnings, with profits expected to grow about 30%, led by TSMC, Samsung and SK hynix."
    },
    {
     "t": "Japan, yen-hedged",
@@ -1526,7 +1573,7 @@
     "p": 1,
     "c": 1,
     "v": "Own",
-    "w": 8.35,
+    "w": 8.7,
     "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
    },
    {
@@ -1538,7 +1585,7 @@
     "p": 1,
     "c": 0,
     "v": "Own",
-    "w": 8.33,
+    "w": 8.7,
     "why": "Grid equipment is sold out for years, so much of 2027's revenue is already in the order book."
    },
    {
@@ -1550,7 +1597,7 @@
     "p": 0,
     "c": 1,
     "v": "Own",
-    "w": 8.33,
+    "w": 8.7,
     "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low."
    },
    {
@@ -1558,7 +1605,7 @@
     "t": "US small companies",
     "alt": "IWM",
     "v": "Own",
-    "w": 8.33,
+    "w": 8.7,
     "e": 0,
     "x": 1,
     "p": -1,
@@ -1570,7 +1617,7 @@
     "t": "International dividends",
     "alt": "IDV",
     "v": "Own",
-    "w": 8.33,
+    "w": 8.7,
     "e": -1,
     "x": 1,
     "p": 0,
@@ -1582,12 +1629,36 @@
     "t": "Developed markets abroad",
     "alt": "EFA",
     "v": "Own",
-    "w": 8.33,
+    "w": 8.7,
     "e": 0,
     "x": 1,
     "p": 0,
     "c": 1,
     "why": "Developed markets outside the US at about 15× forward earnings, full of companies that use AI rather than build it."
+   },
+   {
+    "etf": "DRAM",
+    "t": "Memory makers",
+    "alt": "FLKR",
+    "v": "Own",
+    "w": 8.7,
+    "e": 1,
+    "x": 1,
+    "p": -1,
+    "c": -1,
+    "why": "Pure memory: Samsung, Micron and SK hynix at about 4–5× forward earnings, priced for a downturn forecasters place late in 2027 or after."
+   },
+   {
+    "etf": "IEMG",
+    "t": "Emerging markets",
+    "alt": "VWO",
+    "v": "Watch",
+    "w": 0,
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": -1,
+    "why": "Its growth is mostly the same three chip names (about 60% of index earnings growth), diluted by slower markets: about 3% in 2026 against 27–43% for Korea funds."
    },
    {
     "t": "Software",
@@ -1611,7 +1682,7 @@
     "c": 0,
     "v": "Watch",
     "w": 0,
-    "why": "Memory makers at about 4× forward earnings: the most extreme mispricing, but a cycle with a clock. Back in only if January's memory data confirm, and after Feb 1."
+    "why": "Replaced by DRAM: purer memory plus Micron. FLKR does the Korea job at 0.09% instead of 0.59%."
    },
    {
     "t": "Large biotech",
@@ -1771,7 +1842,7 @@
   ]
  },
  "checkpoints": {
-  "portfolio": "model-2026-12-30",
+  "portfolio": "model-2026-12-30b",
   "bench": "VOO",
   "dates": [
    [

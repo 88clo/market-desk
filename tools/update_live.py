@@ -86,7 +86,7 @@ def stats(p):
 def _rel_series(ok, a, b, n):
     """n-trading-day returns of a minus b, in points, over the stored history (overlapping windows, step n//3)."""
     A = dict(ok[a]); B = dict(ok[b]); ds = [d for d, _ in ok[a] if d in B]
-    return {ds[i]: ((A[ds[i]] / A[ds[i - n]]) - (B[ds[i]] / B[ds[i - n]])) * 100 for i in range(n, len(ds), max(1, n // 3))}
+    return {ds[i]: ((A[ds[i]] / A[ds[i - n]]) - (B[ds[i]] / B[ds[i - n]])) * 100 for i in range(n, len(ds))}
 
 
 def _sd(xs):
