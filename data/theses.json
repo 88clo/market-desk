@@ -1,5 +1,62 @@
 {
  "holdings": {
+  "WTAI": [
+   {
+    "v": 1,
+    "frm": "2026-12-31",
+    "to": null,
+    "approved": "2026-12-30",
+    "trigger": "initial",
+    "evidence": "Starting thesis for the 2027 record.",
+    "thesis": {
+     "view": {
+      "type": "Compounding",
+      "line": "A plain bet that the big AI users keep growing about 20% a year, at a low price (about 11×). Little edge beyond price; it also stays because selling would cost a lot in tax."
+     },
+     "priced": "About 11× forward earnings, but crowded: chip stocks are fund managers' second most crowded trade.",
+     "case": "Its top holdings are the AI spenders themselves. Meta's earnings are expected to grow about 21% in 2027 on 22% revenue growth, and the fund trades near 11× forward earnings against 18× for VOO. If AI spending turns into revenue in 2027, the users gain as well as the suppliers.",
+     "bear": "About a third of it overlaps SMH, so together they are a large bet on one AI cycle, and its 0.45% fee is above SMH's. It also holds shares of Anthropic, which makes Claude.",
+     "hurdle": "AI must start showing in Meta's and Amazon's revenue, not just in their spending.",
+     "wrong": "Meta and Amazon both guide 2027 revenue growth below 15% while raising spending.",
+     "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers.",
+     "signposts": [
+      {
+       "by": "2027-01-27",
+       "what": "Microsoft Q2 (Dec quarter)",
+       "good": "Cloud growth near 30%",
+       "bad": "Below 25%",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-01-28",
+       "what": "Meta Q4",
+       "good": "2027 revenue growth guided near 20%, spending plan held",
+       "bad": "Revenue guide slows while spending rises",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-02-04",
+       "what": "Amazon Q4",
+       "good": "AWS growth holds or speeds up",
+       "bad": "AWS slows",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      }
+     ],
+     "mid": {
+      "ours": 26,
+      "formula": 26,
+      "voo": 20,
+      "why": "Agrees with the dashboard: the companies using AI, at about 11× forward earnings."
+     }
+    }
+   }
+  ],
   "SMH": [
    {
     "v": 1,
@@ -56,58 +113,13 @@
        "status": "pending",
        "note": ""
       }
-     ]
-    }
-   }
-  ],
-  "WTAI": [
-   {
-    "v": 1,
-    "frm": "2026-12-31",
-    "to": null,
-    "approved": "2026-12-30",
-    "trigger": "initial",
-    "evidence": "Starting thesis for the 2027 record.",
-    "thesis": {
-     "view": {
-      "type": "Compounding",
-      "line": "A plain bet that the big AI users keep growing about 20% a year, at a low price (about 11×). Little edge beyond price; it also stays because selling would cost a lot in tax."
-     },
-     "priced": "About 11× forward earnings, but crowded: chip stocks are fund managers' second most crowded trade.",
-     "case": "Its top holdings are the AI spenders themselves. Meta's earnings are expected to grow about 21% in 2027 on 22% revenue growth, and the fund trades near 11× forward earnings against 18× for VOO. If AI spending turns into revenue in 2027, the users gain as well as the suppliers.",
-     "bear": "About a third of it overlaps SMH, so together they are a large bet on one AI cycle, and its 0.45% fee is above SMH's. It also holds shares of Anthropic, which makes Claude.",
-     "hurdle": "AI must start showing in Meta's and Amazon's revenue, not just in their spending.",
-     "wrong": "Meta and Amazon both guide 2027 revenue growth below 15% while raising spending.",
-     "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers.",
-     "signposts": [
-      {
-       "by": "2027-01-27",
-       "what": "Microsoft Q2 (Dec quarter)",
-       "good": "Cloud growth near 30%",
-       "bad": "Below 25%",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-01-28",
-       "what": "Meta Q4",
-       "good": "2027 revenue growth guided near 20%, spending plan held",
-       "bad": "Revenue guide slows while spending rises",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-02-04",
-       "what": "Amazon Q4",
-       "good": "AWS growth holds or speeds up",
-       "bad": "AWS slows",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      }
-     ]
+     ],
+     "mid": {
+      "ours": 25,
+      "formula": 21,
+      "voo": 20,
+      "why": "Forward P/E of 13 after a 34% fall from the high; the dashboard caps growth at 25% though chip earnings are forecast to rise about 67% in 2027."
+     }
     }
    }
   ],
@@ -158,160 +170,13 @@
        "status": "pending",
        "note": ""
       }
-     ]
-    }
-   }
-  ],
-  "DXJ": [
-   {
-    "v": 1,
-    "frm": "2026-12-31",
-    "to": null,
-    "approved": "2026-12-30",
-    "trigger": "initial",
-    "evidence": "Starting thesis for the 2027 record.",
-    "thesis": {
-     "view": {
-      "type": "Re-rating",
-      "line": "Strategists like Japan, but global funds still hold little of it. The edge is the yen hedge plus buybacks and reform lifting the multiple on steady growth."
-     },
-     "priced": "About 15× earnings with global funds underweight Japan.",
-     "case": "Japanese companies' profits for the year to March 2027 are forecast up about 17%, a seventh straight rise, and RBC expects 2027 growth to beat forecasts. Buybacks and foreign buying should offset the Bank of Japan's faster ETF sales. Similar growth to the US at a third lower multiple, with the yen hedged out.",
-     "bear": "Japan's earnings growth of about 9–10% is no faster than the US. Bank of Japan hikes could lift the yen and hurt exporters, and the central bank is more than doubling its ETF sales.",
-     "hurdle": "The gain comes from a higher multiple (buybacks, foreign buying, reform) on steady growth, not from faster growth.",
-     "wrong": "More Japanese companies cut full-year guidance than raise it in the February results season.",
-     "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO.",
-     "signposts": [
-      {
-       "by": "2027-01-22",
-       "what": "Bank of Japan meeting and outlook",
-       "good": "Gradual path; no yen shock",
-       "bad": "Surprise hike; yen up 5% in a week",
-       "est": false,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-02-12",
-       "what": "Japan Oct–Dec results season",
-       "good": "More guidance raises than cuts; buybacks above last year",
-       "bad": "More cuts than raises",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-03-13",
-       "what": "Spring wage talks, first tally",
-       "good": "Wage gains of about 5% or more",
-       "bad": "Clearly below 5%",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      }
-     ]
-    }
-   }
-  ],
-  "VIS": [
-   {
-    "v": 1,
-    "frm": "2026-12-31",
-    "to": null,
-    "approved": "2026-12-30",
-    "trigger": "initial",
-    "evidence": "Starting thesis for the 2027 record.",
-    "thesis": {
-     "view": {
-      "type": "Consensus",
-      "line": "No special edge: a broad recovery that analysts already forecast. It earns its place by growing about 15% with far less exposure to data-center politics than the grid fund."
-     },
-     "priced": "About 22× forward earnings, and industrials were a popular holding in November.",
-     "case": "After a year dragged down by a few names, analysts expect industrial earnings to grow about 15% in 2027, and its largest holding, GE Aerospace, about 14%. Jet engines, defense and machinery are driven by air travel, government budgets and factory spending rather than data-center permits.",
-     "bear": "It is not cheap, and its top holdings are richly valued; a slowing economy or a strong dollar would hit machinery and exporters.",
-     "hurdle": "Orders must hold up as the Fed raises rates.",
-     "wrong": "Industrial earnings forecasts for 2027 fall below 10%.",
-     "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund.",
-     "signposts": [
-      {
-       "by": "2027-01-22",
-       "what": "GE Aerospace Q4 and 2027 outlook",
-       "good": "Outlook at or above estimates",
-       "bad": "Cut",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-01-30",
-       "what": "Caterpillar Q4",
-       "good": "Orders and backlog up",
-       "bad": "Orders down",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-02-02",
-       "what": "January factory survey (ISM)",
-       "good": "Above 50 (expanding)",
-       "bad": "Below 48",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      }
-     ]
-    }
-   }
-  ],
-  "INDA": [
-   {
-    "v": 1,
-    "frm": "2026-12-31",
-    "to": null,
-    "approved": "2026-12-30",
-    "trigger": "initial",
-    "evidence": "Starting thesis for the 2027 record.",
-    "thesis": {
-     "view": {
-      "type": "Contrarian",
-      "line": "A real contrarian call: foreign investors hold the least in 21 years after a disappointing year, yet growth of 13–15% is forecast for two years. Paying 20× makes it a bet that the turn comes in 2027."
-     },
-     "priced": "About 20× forward earnings, above VOO, after a flat 2026.",
-     "case": "One broker expects 13–15% earnings growth in each of the next two fiscal years, local savers invest every month, and foreign ownership sits at a 21-year low. If foreign money returns in 2027, the shares re-rate on growth that has little to do with AI spending.",
-     "bear": "It already costs more than the S&P 500, earnings have disappointed for a year, and India's software outsourcers are exposed to AI.",
-     "hurdle": "Earnings growth must recover toward 15% in the January–February results.",
-     "wrong": "Earnings growth stays below 10% through the January–February results.",
-     "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low.",
-     "signposts": [
-      {
-       "by": "2027-01-17",
-       "what": "HDFC Bank Q3 results",
-       "good": "Loan growth and margins improve",
-       "bad": "Both weaken",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-02-01",
-       "what": "India's budget",
-       "good": "Spending keeps growth near 7%",
-       "bad": "Sharp tightening",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-03-31",
-       "what": "Foreign flows in Q1",
-       "good": "Foreign investors net buyers",
-       "bad": "Selling continues",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      }
-     ]
+     ],
+     "mid": {
+      "ours": 23,
+      "formula": 20,
+      "voo": 20,
+      "why": "Health care's 2027 earnings growth of about 23% is second only to tech's, at close to the market's multiple; heavy crowding keeps it from scoring higher."
+     }
     }
    }
   ],
@@ -353,7 +218,13 @@
        "status": "pending",
        "note": ""
       }
-     ]
+     ],
+     "mid": {
+      "ours": 22,
+      "formula": 18,
+      "voo": 20,
+      "why": "13× forward earnings against 18× for the S&P with similar growth. The dashboard gives no credit for that discount. Fed rate rises are the main risk."
+     }
     }
    }
   ],
@@ -413,11 +284,74 @@
        "status": "pending",
        "note": ""
       }
-     ]
+     ],
+     "mid": {
+      "ours": 30,
+      "formula": 18,
+      "voo": 20,
+      "why": "Memory makers at about 4× forward earnings. The dashboard caps 2027 growth at 25% and assumes flat 2028 profits, yet even a 2028 downturn is largely in the price."
+     }
     }
    }
   ],
-  "GDX": [
+  "DXJ": [
+   {
+    "v": 1,
+    "frm": "2026-12-31",
+    "to": null,
+    "approved": "2026-12-30",
+    "trigger": "initial",
+    "evidence": "Starting thesis for the 2027 record.",
+    "thesis": {
+     "view": {
+      "type": "Re-rating",
+      "line": "Strategists like Japan, but global funds still hold little of it. The edge is the yen hedge plus buybacks and reform lifting the multiple on steady growth."
+     },
+     "priced": "About 15× earnings with global funds underweight Japan.",
+     "case": "Japanese companies' profits for the year to March 2027 are forecast up about 17%, a seventh straight rise, and RBC expects 2027 growth to beat forecasts. Buybacks and foreign buying should offset the Bank of Japan's faster ETF sales. Similar growth to the US at a third lower multiple, with the yen hedged out.",
+     "bear": "Japan's earnings growth of about 9–10% is no faster than the US. Bank of Japan hikes could lift the yen and hurt exporters, and the central bank is more than doubling its ETF sales.",
+     "hurdle": "The gain comes from a higher multiple (buybacks, foreign buying, reform) on steady growth, not from faster growth.",
+     "wrong": "More Japanese companies cut full-year guidance than raise it in the February results season.",
+     "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO.",
+     "signposts": [
+      {
+       "by": "2027-01-22",
+       "what": "Bank of Japan meeting and outlook",
+       "good": "Gradual path; no yen shock",
+       "bad": "Surprise hike; yen up 5% in a week",
+       "est": false,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-02-12",
+       "what": "Japan Oct–Dec results season",
+       "good": "More guidance raises than cuts; buybacks above last year",
+       "bad": "More cuts than raises",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-03-13",
+       "what": "Spring wage talks, first tally",
+       "good": "Wage gains of about 5% or more",
+       "bad": "Clearly below 5%",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      }
+     ],
+     "mid": {
+      "ours": 21,
+      "formula": 13,
+      "voo": 20,
+      "why": "Reform-driven buybacks at 14× against 18× for the S&P. The dashboard gives no credit for the discount. Held at a 36% gain."
+     }
+    }
+   }
+  ],
+  "KWEB": [
    {
     "v": 1,
     "frm": "2026-12-31",
@@ -428,43 +362,40 @@
     "thesis": {
      "view": {
       "type": "Contrarian",
-      "line": "A real contrarian call: the long dollar is now the most crowded trade and a record share of fund managers call gold undervalued, yet miners fell much more than gold. If the dollar trade unwinds, miners gain more than the metal."
+      "line": "Tencent, Alibaba, PDD, Meituan and NetEase at about 11× forward earnings after Chinese tech's worst year since 2008. Earnings are still forecast to grow about 13% a year; the price assumes they won't."
      },
-     "priced": "About 12× trailing earnings after miners fell about 35% from their high: priced for more Fed hikes and a strong dollar.",
-     "case": "Gold fell more than 15% in 2026 on Fed-hike bets, and miners fell further. But average all-in costs of about $1,930 an ounce still leave miners a wide margin, and nearly all their output sells at market prices. With the dollar the most crowded trade, a turn in the dollar or the Fed lifts miners more than gold. We expect that turn in 2027, when the Fed's hiking cycle should end.",
-     "bear": "Costs are at records and rising, miners fall faster than gold, and more Fed hikes would keep pressure on gold.",
-     "hurdle": "Gold must hold around $3,500 while the dollar stops climbing.",
-     "wrong": "Gold breaks below $3,300, or the big miners guide 2027 costs above $2,100 an ounce.",
-     "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade.",
+     "priced": "About 11× forward earnings, near the five-year low of about 10× and below the five-year average of about 15× (Deutsche Bank, Dec 22).",
+     "case": "Weak consumer spending, heavy AI spending and price wars made 2027 profits hard to forecast, and the sector fell about 35–37% in 2026. Brokers still expect earnings to grow about 13% a year, and the sector trades near its five-year-low multiple. If profits simply arrive as forecast and the multiple recovers half way to its five-year average, the two-year return is about 30%.",
+     "bear": "Profits keep missing (more than half of the sector missed third-quarter revenue forecasts), price wars and AI spending eat margins, ByteDance remains a stronger unlisted rival, and US–China policy can move prices overnight.",
+     "hurdle": "Profits must stop falling short: 2027 results need to meet forecasts.",
+     "wrong": "Fourth-quarter results in March miss again and 2027 earnings forecasts are cut by more than 10%.",
+     "why": "China's largest internet companies at about 11× forward earnings after a 37% fall in 2026.",
      "signposts": [
       {
-       "by": "2027-01-27",
-       "what": "Fed January meeting",
-       "good": "No hike, or fewer signalled",
-       "bad": "Hike with more signalled",
+       "by": "2027-03-15",
+       "what": "China's National People's Congress (early March)",
+       "good": "New support for consumer spending",
+       "bad": "No new support",
        "est": true,
        "status": "pending",
        "note": ""
       },
       {
-       "by": "2027-01-29",
-       "what": "Gold price at checkpoint",
-       "good": "At or above $3,500",
-       "bad": "Below $3,300",
-       "est": false,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-02-19",
-       "what": "Newmont and Agnico Eagle Q4",
-       "good": "2027 cost guidance at or below $2,000 an ounce, payouts up",
-       "bad": "Costs guided above $2,100",
+       "by": "2027-03-31",
+       "what": "Tencent and Alibaba quarterly results (March)",
+       "good": "Results meet forecasts and 2027 guidance holds",
+       "bad": "Another round of misses and forecast cuts",
        "est": true,
        "status": "pending",
        "note": ""
       }
-     ]
+     ],
+     "mid": {
+      "ours": 30,
+      "formula": 13,
+      "voo": 20,
+      "why": "About 11× forward earnings, near the five-year low of 10× and below the five-year average of about 15×, with earnings forecast to grow about 13% a year. If profits arrive and half that valuation gap closes, two years return about 30%. The dashboard gives no credit for the discount."
+     }
     }
    }
   ],
@@ -483,7 +414,7 @@
      },
      "priced": "Up about 27% in 2026, but much of the fund still trades near or below cash: priced for setbacks to be permanent.",
      "case": "The market charges first-time drug makers heavily for FDA risk: a first rejection cost a median 27% the next day. Yet 2026 brought more takeovers, record convertible financing and a productive year for approvals. Buyers who must replace expiring drugs keep paying premiums for exactly these companies. We expect that buying to continue in 2027, which should close more of the gap to cash.",
-     "bear": "Many holdings lose money and must keep raising cash; FDA delays and rejections hit hard; it moves with interest rates, and the Fed is still raising them.",
+     "bear": "Many holdings lose money and must keep raising cash; FDA delays and rejections hit hard; it moves with interest rates, and the Fed is still raising them. After a 25–31% gain in 2026 it is less of a bargain than a year ago.",
      "hurdle": "Takeovers and approvals must keep coming at 2026's pace.",
      "wrong": "Takeovers of XBI companies dry up for a quarter, or the share trading below cash keeps rising.",
      "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying.",
@@ -515,10 +446,122 @@
        "status": "pending",
        "note": ""
       }
-     ]
+     ],
+     "mid": {
+      "ours": 24,
+      "formula": -8,
+      "voo": 20,
+      "why": "The dashboard assumes zero growth, because few holdings have profits. Our case rests on takeovers: 55 buyouts of $50 million or more in 2026, the most this decade, about $170 billion in all, as patent cliffs keep buyers paying premiums even while the Fed raises rates."
+     }
+    }
+   }
+  ],
+  "URA": [
+   {
+    "v": 1,
+    "frm": "2026-12-31",
+    "to": null,
+    "approved": "2026-12-30",
+    "trigger": "initial",
+    "evidence": "Starting thesis for the 2027 record.",
+    "thesis": {
+     "view": {
+      "type": "Differentiated: sold as an AI stock",
+      "line": "Uranium miners fell with AI stocks in 2026 while the long-term contract price that utilities pay reached a record $98.50/lb. Their customers are reactors on long contracts, not data-center budgets."
+     },
+     "priced": "Priced like an AI-power trade that has ended: the funds fell 46–50% from their highs while physical uranium held near $90/lb.",
+     "case": "Old contracts held Cameco's realized price to a 10% rise in the first nine months of 2026, against a 22% rise in spot. As those contracts roll off at today's record term prices, earnings are expected to roughly triple by 2028. At about 17× forward earnings, the fund is priced near the market for much faster growth. If about half of that growth arrives, two years return about 25%.",
+     "bear": "Higher rates hurt long-dated earnings (Cameco trades near 50× forward earnings); utilities could pause contracting or new supply could cap prices; it still trades with AI sentiment, so an AI selloff drags it down.",
+     "hurdle": "Term prices must hold near $95/lb or higher, and Cameco's realized price must keep rising.",
+     "wrong": "The term price falls below $85/lb, or Cameco cuts its 2027 delivery or price outlook.",
+     "why": "Cameco, NexGen and Kazatomprom, which fell about 31% in 2026 while the contract price for uranium rose to a record.",
+     "signposts": [
+      {
+       "by": "2027-01-31",
+       "what": "Month-end long-term uranium price (Cameco indicator)",
+       "good": "$95/lb or higher",
+       "bad": "Below $90/lb",
+       "est": false,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-02-28",
+       "what": "Cameco fourth-quarter results and 2027 outlook (February)",
+       "good": "Realized price up and 2027 guidance holds or rises",
+       "bad": "Guidance cut",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      }
+     ],
+     "mid": {
+      "ours": 25,
+      "formula": 22,
+      "voo": 20,
+      "why": "About 17× forward earnings, near the market's multiple, for earnings Cameco's analysts expect to roughly triple by 2028 as old contracts reprice at record term prices. We assume about half of that growth arrives."
+     }
+    }
+   }
+  ],
+  "INDA": [
+   {
+    "v": 1,
+    "frm": "2026-12-31",
+    "to": null,
+    "approved": "2026-12-30",
+    "trigger": "initial",
+    "evidence": "Starting thesis for the 2027 record.",
+    "thesis": {
+     "view": {
+      "type": "Contrarian",
+      "line": "A real contrarian call: foreign investors hold the least in 21 years after a disappointing year, yet growth of 13–15% is forecast for two years. Paying 20× makes it a bet that the turn comes in 2027."
+     },
+     "priced": "About 20× forward earnings, above VOO, after a flat 2026.",
+     "case": "One broker expects 13–15% earnings growth in each of the next two fiscal years, local savers invest every month, and foreign ownership sits at a 21-year low. If foreign money returns in 2027, the shares re-rate on growth that has little to do with AI spending.",
+     "bear": "It already costs more than the S&P 500, earnings have disappointed for a year, and India's software outsourcers are exposed to AI.",
+     "hurdle": "Earnings growth must recover toward 15% in the January–February results.",
+     "wrong": "Earnings growth stays below 10% through the January–February results.",
+     "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low.",
+     "signposts": [
+      {
+       "by": "2027-01-17",
+       "what": "HDFC Bank Q3 results",
+       "good": "Loan growth and margins improve",
+       "bad": "Both weaken",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-02-01",
+       "what": "India's budget",
+       "good": "Spending keeps growth near 7%",
+       "bad": "Sharp tightening",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-03-31",
+       "what": "Foreign flows in Q1",
+       "good": "Foreign investors net buyers",
+       "bad": "Selling continues",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      }
+     ],
+     "mid": {
+      "ours": 18,
+      "formula": 13,
+      "voo": 20,
+      "why": "Close to VOO, not above it. Kept because it is already held and adds growth that doesn't depend on AI. Foreign ownership at a 21-year low is the upside."
+     }
     }
    }
   ]
  },
- "changes": []
+ "changes": [],
+ "note": "Version 1 of every thesis is the plan at the Dec 31, 2026 close. VIS and GDX were drafted on Dec 30 and dropped before the record began, so they have no version."
 }

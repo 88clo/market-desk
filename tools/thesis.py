@@ -8,7 +8,7 @@
 import datetime as dt, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VP, TP = os.path.join(ROOT, 'data', 'views.json'), os.path.join(ROOT, 'data', 'theses.json')
-KEYS = ('view', 'priced', 'case', 'bear', 'hurdle', 'wrong', 'why', 'signposts')
+KEYS = ('view', 'priced', 'case', 'bear', 'hurdle', 'wrong', 'why', 'signposts', 'mid')
 
 def snap(h):
     return {k: json.loads(json.dumps(h.get(k))) for k in KEYS if h.get(k) is not None}

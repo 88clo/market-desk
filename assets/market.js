@@ -360,6 +360,7 @@ window.MD = (function () {
       (h.view ? '<div class="hc-top"><span class="vt vt-' + vcls + '">' + esc(vt) + '</span><p>' + esc(h.view.line) + '</p></div>' : '') +
       thesisLine(L, s) +
       (h.kpi ? '<div class="hc-kpi">' + h.kpi.map(function (k) { return '<div><small>' + esc(k[0]) + '</small><b>' + esc(k[1]) + '</b></div>'; }).join('') + '<div class="ref"><small>VOO for reference</small><b>18\u00d7 \u00b7 16% growth</b></div></div>' : '') +
+      (h.mid ? '<p class="hc-mid"><b>Two-year middle case: ours ' + (h.mid.ours > 0 ? '+' : '') + h.mid.ours + '%</b> vs VOO +' + h.mid.voo + '% <small>(dashboard formula ' + (h.mid.formula > 0 ? '+' : h.mid.formula < 0 ? '\u2212' : '') + Math.abs(h.mid.formula) + '%)</small> ' + esc(h.mid.why) + '</p>' : '') +
       '<div class="hc-2">' + box('hcb-mkt', 'The market prices in', h.priced) + box('hcb-us', 'Our view', h.case || h.why) + '</div>' +
       '<div class="hc-2">' + box('hcb-sk', 'Skeptics say', h.bear) + box('hcb-hu', 'What has to happen', h.hurdle) + '</div>' +
       (h.wrong ? '<div class="hc-wrong"><b>Wrong if</b>' + esc(h.wrong) + '</div>' : '') +
@@ -405,6 +406,7 @@ window.MD = (function () {
     var rows = R.rows.map(function (r) {
       var h = (V.holdings || {})[r.sym] || {}, vt = (h.view || {}).type || '';
       return '<tr><td><b>' + esc(r.sym) + '</b> ' + r.w + '% <small class="bl">' + esc(vt) + '</small></td>' +
+        '<td>' + (h.mid ? '+' + h.mid.ours + '% <small>vs +' + h.mid.voo + '%</small>' : '\u2014') + '</td>' +
         '<td>v' + r.versions + ' <small>' + sd(r.entry) + '</small></td>' +
         '<td class="' + (r.price === 'ahead' ? 'up' : r.price === 'behind' ? 'dn' : 'mut') + '">' + pts(r.rel) + ' <small>\u00b1' + (r.sd != null ? r.sd.toFixed(1) : '?') + '</small></td>' +
         '<td>' + (r.met ? '<i class="ok">\u2713' + r.met + '</i> ' : '') + (r.missed ? '<i class="no">\u2717' + r.missed + '</i> ' : '') + '<small>' + r.pending + ' to come</small></td>' +
@@ -414,7 +416,7 @@ window.MD = (function () {
       return '<tr><td>' + sd(c.date) + '</td><td><b>' + esc(c.sym) + '</b> <small>v' + (c.v || '\u2013') + '</small></td><td><small>' + esc(c.trigger) + '</small> ' + esc(c.evidence) + '</td><td class="' + (c.chase ? 'dn' : 'mut') + '">' + pts(c.move) + (c.chase ? ' <small>chasing?</small>' : '') + '</td><td class="' + (c.helped > 0 ? 'up' : c.helped < 0 ? 'dn' : 'mut') + '">' + pts(c.helped) + '</td></tr>'; }).join('') + '</tbody></table></div>'
       : '';
     el.innerHTML = tiles +
-      '<div class="md-tw"><table class="md-ck md-rec"><thead><tr><th>Holding</th><th>Thesis</th><th>vs VOO · noise</th><th>Assumptions</th><th>Verdict</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<div class="md-tw"><table class="md-ck md-rec"><thead><tr><th>Holding</th><th title="Our two-year middle case vs VOO\u2019s +20%">Case vs VOO</th><th>Thesis</th><th>vs VOO · noise</th><th>Assumptions</th><th>Verdict</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
       (log ? '<h4 class="ck-h">Changes of mind</h4>' + log : '') +
       '<details class="ck-rule"><summary>How the record, changes of mind and verdicts work</summary><p><b>The record</b> starts at the Dec 31, 2026 close. Every change is a new dated plan chained onto the last, so the year has one return to set against VOO and none of it can be rewritten. <b>Each holding</b> keeps every version of its thesis with its date and evidence; each version is judged over its own dates. <b>Changes of mind</b> (none yet) are listed here with their evidence, the price move before them and whether they helped. They need a signpost result, a new hard fact, or a price move far beyond the fund\u2019s normal range, and your approval. A change made right after a big move in that fund is flagged, because that is how a portfolio ends up following the market instead of learning. <b>Verdicts:</b> return beyond noise and most assumptions met: right, for the right reasons. Return ahead but assumptions missed: right, but lucky. Assumptions met but return behind: wrong, though the thesis held. Both against us: wrong. Anything else: too early.</p></details>';
   }

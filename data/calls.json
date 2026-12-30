@@ -648,6 +648,94 @@
    "side": "add",
    "what": "XBI (0% to 8.7%)",
    "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "DXJ",
+   "side": "add",
+   "what": "DXJ (8.7% to 9%)",
+   "why": "Reform-driven buybacks at 14× against 18× for the S&P. The dashboard gives no credit for the discount. Held at a 36% gain."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "FLKR",
+   "side": "add",
+   "what": "FLKR (8.7% to 10%)",
+   "why": "Memory makers at about 4× forward earnings. The dashboard caps 2027 growth at 25% and assumes flat 2028 profits, yet even a 2028 downturn is largely in the price."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "GDX",
+   "side": "cut",
+   "what": "GDX (8.7% to 0%)",
+   "why": "Miners at 12× earnings, but their case needs a higher gold price; with gold flat, the middle case is well below VOO's."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "IJR",
+   "side": "add",
+   "what": "IJR (8.7% to 11%)",
+   "why": "13× forward earnings against 18× for the S&P with similar growth. The dashboard gives no credit for that discount. Fed rate rises are the main risk."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "INDA",
+   "side": "cut",
+   "what": "INDA (8.7% to 8%)",
+   "why": "Close to VOO, not above it. Kept because it is already held and adds growth that doesn't depend on AI. Foreign ownership at a 21-year low is the upside."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "KWEB",
+   "side": "add",
+   "what": "KWEB (0% to 8%)",
+   "why": "About 11× forward earnings, near the five-year low of 10× and below the five-year average of about 15×, with earnings forecast to grow about 13% a year. If profits arrive and half that valuation gap closes, two years return about 30%. The dashboard gives no credit for the discount."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "URA",
+   "side": "add",
+   "what": "URA (0% to 8%)",
+   "why": "About 17× forward earnings, near the market's multiple, for earnings Cameco's analysts expect to roughly triple by 2028 as old contracts reprice at record term prices. We assume about half of that growth arrives."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "VIS",
+   "side": "cut",
+   "what": "VIS (8.7% to 0%)",
+   "why": "Industrials should grow about 15% in 2027, like the market, but at about 22× forward earnings against 18×: no case above VOO."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "WTAI",
+   "side": "add",
+   "what": "WTAI (13% to 14%)",
+   "why": "Agrees with the dashboard: the companies using AI, at about 11× forward earnings."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "XBI",
+   "side": "cut",
+   "what": "XBI (8.7% to 8%)",
+   "why": "The dashboard assumes zero growth, because few holdings have profits. Our case rests on takeovers: 55 buyouts of $50 million or more in 2026, the most this decade, about $170 billion in all, as patent cliffs keep buyers paying premiums even while the Fed raises rates."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, sized by conviction",
+   "sym": "XLV",
+   "side": "cut",
+   "what": "XLV (13% to 11%)",
+   "why": "Health care's 2027 earnings growth of about 23% is second only to tech's, at close to the market's multiple; heavy crowding keeps it from scoring higher."
   }
  ],
  "portfolios": [
@@ -834,6 +922,27 @@
     "VOO": 100
    },
    "why": "The starting plan for the 2027 record, set at the Dec 31 close. Three views replace two steadying funds: memory through FLKR (DRAM fails the 21-holding rule), gold miners against a crowded dollar, and equal-weight biotech priced as if setbacks were permanent."
+  },
+  {
+   "id": "model-2026-12-31b",
+   "name": "2027 plan: ten funds, sized by conviction",
+   "date": "2026-12-31",
+   "weights": {
+    "WTAI": 14,
+    "SMH": 13,
+    "XLV": 11,
+    "IJR": 11,
+    "FLKR": 10,
+    "DXJ": 9,
+    "KWEB": 8,
+    "XBI": 8,
+    "URA": 8,
+    "INDA": 8
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "The starting plan for the 2027 record, set at the Dec 31 close. Every fund needs our own two-year middle case above VOO's, or, if already held, close to it. VIS and gold miners (GDX) failed and were replaced by China internet (KWEB) and uranium miners (URA); weights follow conviction, with no fund above 15% and AI-linked funds at 37%."
   }
  ],
  "reviews": [
@@ -861,16 +970,16 @@
    "name": "Same plan, rival funds",
    "date": "2026-12-31",
    "weights": {
+    "AIQ": 14,
     "SOXX": 13,
-    "AIQ": 13,
-    "VHT": 13,
-    "EWJ": 8.7,
-    "XLI": 8.7,
-    "EPI": 8.7,
-    "IWM": 8.7,
-    "EWY": 8.7,
-    "GLD": 8.7,
-    "IBB": 8.7
+    "VHT": 11,
+    "IWM": 11,
+    "EWY": 10,
+    "EWJ": 9,
+    "CQQQ": 8,
+    "IBB": 8,
+    "URNM": 8,
+    "EPI": 8
    },
    "bench": {
     "VOO": 100
@@ -882,11 +991,11 @@
    "name": "Themes we passed on",
    "date": "2026-12-31",
    "weights": {
-    "URA": 20,
+    "VIS": 20,
+    "GDX": 20,
     "IGV": 20,
     "GRID": 20,
-    "IEMG": 20,
-    "SCHY": 20
+    "IEMG": 20
    },
    "bench": {
     "VOO": 100

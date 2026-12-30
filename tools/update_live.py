@@ -29,8 +29,8 @@ ETF = {
  'SOXX': 'Chips (iShares)', 'WTAI': 'AI & innovation', 'AIQ': 'AI & tech', 'SKYY': 'Cloud computing', 'QTUM': 'Quantum & AI',
  'DTCR': 'Data centers & towers', 'SHLD': 'Defense tech', 'UFO': 'Space', 'IYZ': 'Telecom & space', 'PHO': 'Water',
  # countries
- 'EWJ': 'Japan', 'DXJ': 'Japan (yen-hedged)', 'EWJV': 'Japan value', 'EPOL': 'Poland', 'EWG': 'Germany', 'EWU': 'UK', 'EWZ': 'Brazil', 'INDA': 'India', 'MCHI': 'China',
- 'EWT': 'Taiwan', 'EWY': 'South Korea', 'EWW': 'Mexico', 'EWC': 'Canada', 'VEA': 'Developed ex-US', 'VWO': 'Emerging markets',
+ 'EWJ': 'Japan', 'DXJ': 'Japan (yen-hedged)', 'EWJV': 'Japan value', 'EPOL': 'Poland', 'EWG': 'Germany', 'EWU': 'UK', 'EWZ': 'Brazil', 'INDA': 'India', 'MCHI': 'China', 'KWEB': 'China internet',
+ 'EWT': 'Taiwan', 'EWY': 'South Korea', 'FLKR': 'South Korea (low fee)', 'EWW': 'Mexico', 'EWC': 'Canada', 'VEA': 'Developed ex-US', 'VWO': 'Emerging markets',
  # real assets, bonds, diversifiers
  'GLD': 'Gold', 'SLV': 'Silver', 'USO': 'US oil', 'DBC': 'Commodities', 'CPER': 'Copper',
  'TLT': 'Long Treasuries', 'IEF': '7-10y Treasuries', 'SHY': 'Short Treasuries', 'TIP': 'TIPS', 'MBB': 'Mortgage bonds',
@@ -41,7 +41,7 @@ GROUPS = [  # how the ETF page groups the universe, in order
  ('US market & style', 'SPY VOO RSP QQQ IWM MDY IVE IVW MTUM QUAL USMV'),
  ('US sectors', 'XLK XLC XLY XLF XLI XLB XLE XLU XLRE XLV XLP'),
  ('Industries & themes', 'SMH IGV CIBR BOTZ XBI IBB IHI ITA XAR PAVE GRID IFRA TOLZ IYT KRE ITB XME COPX URA NLR GDX MLPX VNQ SRVR SOXX WTAI AIQ SKYY QTUM DTCR SHLD UFO IYZ PHO'),
- ('Countries', 'VEA VWO EWJ DXJ EWJV EPOL EWG EWU EWC EWT EWY INDA MCHI EWW EWZ'),
+ ('Countries', 'VEA VWO EWJ DXJ EWJV EPOL EWG EWU EWC EWT EWY FLKR INDA MCHI KWEB EWW EWZ'),
  ('Real assets', 'GLD SLV CPER USO DBC IBIT'),
  ('Bonds & diversifiers', 'SHY IEF TLT TIP MBB LQD HYG DBMF'),
 ]

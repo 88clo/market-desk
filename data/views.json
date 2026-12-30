@@ -423,7 +423,13 @@
      "High"
     ]
    ],
-   "n": 63
+   "n": 63,
+   "mid": {
+    "ours": 23,
+    "formula": 20,
+    "voo": 20,
+    "why": "Health care's 2027 earnings growth of about 23% is second only to tech's, at close to the market's multiple; heavy crowding keeps it from scoring higher."
+   }
   },
   "MLPX": {
    "sleeve": "Real assets",
@@ -647,7 +653,13 @@
      "Falling: 24%, was 82%"
     ]
    ],
-   "n": 26
+   "n": 26,
+   "mid": {
+    "ours": 25,
+    "formula": 21,
+    "voo": 20,
+    "why": "Forward P/E of 13 after a 34% fall from the high; the dashboard caps growth at 25% though chip earnings are forecast to rise about 67% in 2027."
+   }
   },
   "DXJ": {
    "sleeve": "Growth beyond AI",
@@ -715,7 +727,13 @@
      "Low"
     ]
    ],
-   "n": 432
+   "n": 432,
+   "mid": {
+    "ours": 21,
+    "formula": 13,
+    "voo": 20,
+    "why": "Reform-driven buybacks at 14× against 18× for the S&P. The dashboard gives no credit for the discount. Held at a 36% gain."
+   }
   },
   "EWY": {
    "sleeve": "AI build-out",
@@ -931,7 +949,13 @@
      "High"
     ]
    ],
-   "n": 54
+   "n": 54,
+   "mid": {
+    "ours": 26,
+    "formula": 26,
+    "voo": 20,
+    "why": "Agrees with the dashboard: the companies using AI, at about 11× forward earnings."
+   }
   },
   "IEMG": {
    "sleeve": "AI build-out",
@@ -1050,7 +1074,13 @@
      "Low: 21-year low"
     ]
    ],
-   "n": 173
+   "n": 173,
+   "mid": {
+    "ours": 18,
+    "formula": 13,
+    "voo": 20,
+    "why": "Close to VOO, not above it. Kept because it is already held and adds growth that doesn't depend on AI. Foreign ownership at a 21-year low is the upside."
+   }
   },
   "IJR": {
    "sleeve": "Growth beyond AI",
@@ -1110,7 +1140,13 @@
      "Neutral"
     ]
    ],
-   "n": 652
+   "n": 652,
+   "mid": {
+    "ours": 22,
+    "formula": 18,
+    "voo": 20,
+    "why": "13× forward earnings against 18× for the S&P with similar growth. The dashboard gives no credit for that discount. Fed rate rises are the main risk."
+   }
   },
   "SCHY": {
    "sleeve": "Diversifiers",
@@ -1452,7 +1488,13 @@
      "status": "pending",
      "note": ""
     }
-   ]
+   ],
+   "mid": {
+    "ours": 30,
+    "formula": 18,
+    "voo": 20,
+    "why": "Memory makers at about 4× forward earnings. The dashboard caps 2027 growth at 25% and assumes flat 2028 profits, yet even a 2028 downturn is largely in the price."
+   }
   },
   "GDX": {
    "sleeve": "Growth beyond AI",
@@ -1549,7 +1591,7 @@
    "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying.",
    "case": "The market charges first-time drug makers heavily for FDA risk: a first rejection cost a median 27% the next day. Yet 2026 brought more takeovers, record convertible financing and a productive year for approvals. Buyers who must replace expiring drugs keep paying premiums for exactly these companies. We expect that buying to continue in 2027, which should close more of the gap to cash.",
    "priced": "Up about 27% in 2026, but much of the fund still trades near or below cash: priced for setbacks to be permanent.",
-   "bear": "Many holdings lose money and must keep raising cash; FDA delays and rejections hit hard; it moves with interest rates, and the Fed is still raising them.",
+   "bear": "Many holdings lose money and must keep raising cash; FDA delays and rejections hit hard; it moves with interest rates, and the Fed is still raising them. After a 25–31% gain in 2026 it is less of a bargain than a year ago.",
    "hurdle": "Takeovers and approvals must keep coming at 2026's pace.",
    "top": {
     "name": "Moderna",
@@ -1590,7 +1632,145 @@
      "status": "pending",
      "note": ""
     }
-   ]
+   ],
+   "mid": {
+    "ours": 24,
+    "formula": -8,
+    "voo": 20,
+    "why": "The dashboard assumes zero growth, because few holdings have profits. Our case rests on takeovers: 55 buyouts of $50 million or more in 2026, the most this decade, about $170 billion in all, as patent cliffs keep buyers paying premiums even while the Fed raises rates."
+   }
+  },
+  "KWEB": {
+   "sleeve": "Growth beyond AI",
+   "role": "China's internet leaders, priced for no recovery",
+   "name": "China internet",
+   "n": 45,
+   "view": {
+    "type": "Contrarian",
+    "line": "Tencent, Alibaba, PDD, Meituan and NetEase at about 11× forward earnings after Chinese tech's worst year since 2008. Earnings are still forecast to grow about 13% a year; the price assumes they won't."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "10.8×"
+    ],
+    [
+     "Earnings growth",
+     "~13% a year"
+    ],
+    [
+     "2026",
+     "about −37%"
+    ]
+   ],
+   "why": "China's largest internet companies at about 11× forward earnings after a 37% fall in 2026.",
+   "case": "Weak consumer spending, heavy AI spending and price wars made 2027 profits hard to forecast, and the sector fell about 35–37% in 2026. Brokers still expect earnings to grow about 13% a year, and the sector trades near its five-year-low multiple. If profits simply arrive as forecast and the multiple recovers half way to its five-year average, the two-year return is about 30%.",
+   "priced": "About 11× forward earnings, near the five-year low of about 10× and below the five-year average of about 15× (Deutsche Bank, Dec 22).",
+   "bear": "Profits keep missing (more than half of the sector missed third-quarter revenue forecasts), price wars and AI spending eat margins, ByteDance remains a stronger unlisted rival, and US–China policy can move prices overnight.",
+   "hurdle": "Profits must stop falling short: 2027 results need to meet forecasts.",
+   "wrong": "Fourth-quarter results in March miss again and 2027 earnings forecasts are cut by more than 10%.",
+   "vs": "Over CQQQ and FXI: KWEB is the internet basket (45 holdings) rather than hardware; FXI is mostly state banks.",
+   "top": {
+    "name": "Tencent",
+    "w": 9.7,
+    "asof": "Dec",
+    "growth": "Brokers' preferred China AI name; earnings tied to games, ads and payments",
+    "pe": "About 10.8× 2027 adjusted earnings",
+    "test": "Supports",
+    "note": "Tencent and Alibaba are about 18% of the fund."
+   },
+   "signposts": [
+    {
+     "by": "2027-03-15",
+     "what": "China's National People's Congress (early March)",
+     "good": "New support for consumer spending",
+     "bad": "No new support",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-03-31",
+     "what": "Tencent and Alibaba quarterly results (March)",
+     "good": "Results meet forecasts and 2027 guidance holds",
+     "bad": "Another round of misses and forecast cuts",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "mid": {
+    "ours": 30,
+    "formula": 13,
+    "voo": 20,
+    "why": "About 11× forward earnings, near the five-year low of 10× and below the five-year average of about 15×, with earnings forecast to grow about 13% a year. If profits arrive and half that valuation gap closes, two years return about 30%. The dashboard gives no credit for the discount."
+   }
+  },
+  "URA": {
+   "sleeve": "Real assets",
+   "role": "Uranium miners, sold off with AI stocks",
+   "name": "Uranium miners",
+   "n": 59,
+   "view": {
+    "type": "Differentiated: sold as an AI stock",
+    "line": "Uranium miners fell with AI stocks in 2026 while the long-term contract price that utilities pay reached a record $98.50/lb. Their customers are reactors on long contracts, not data-center budgets."
+   },
+   "kpi": [
+    [
+     "Term price",
+     "$98.50/lb, a record"
+    ],
+    [
+     "2026",
+     "about −31%"
+    ],
+    [
+     "Forward P/E",
+     "about 17×"
+    ]
+   ],
+   "why": "Cameco, NexGen and Kazatomprom, which fell about 31% in 2026 while the contract price for uranium rose to a record.",
+   "case": "Old contracts held Cameco's realized price to a 10% rise in the first nine months of 2026, against a 22% rise in spot. As those contracts roll off at today's record term prices, earnings are expected to roughly triple by 2028. At about 17× forward earnings, the fund is priced near the market for much faster growth. If about half of that growth arrives, two years return about 25%.",
+   "priced": "Priced like an AI-power trade that has ended: the funds fell 46–50% from their highs while physical uranium held near $90/lb.",
+   "bear": "Higher rates hurt long-dated earnings (Cameco trades near 50× forward earnings); utilities could pause contracting or new supply could cap prices; it still trades with AI sentiment, so an AI selloff drags it down.",
+   "hurdle": "Term prices must hold near $95/lb or higher, and Cameco's realized price must keep rising.",
+   "wrong": "The term price falls below $85/lb, or Cameco cuts its 2027 delivery or price outlook.",
+   "vs": "Over URNM and NLR: URA owns producers plus physical uranium (the Sprott trust); NLR is mostly utilities.",
+   "top": {
+    "name": "Cameco",
+    "w": 22.1,
+    "asof": "Nov 8",
+    "growth": "Earnings expected to roughly triple by 2028",
+    "pe": "About 50× forward earnings",
+    "test": "Mixed",
+    "note": "Fast growth, but expensive: the fund's test rests on contract prices."
+   },
+   "signposts": [
+    {
+     "by": "2027-01-31",
+     "what": "Month-end long-term uranium price (Cameco indicator)",
+     "good": "$95/lb or higher",
+     "bad": "Below $90/lb",
+     "est": false,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-28",
+     "what": "Cameco fourth-quarter results and 2027 outlook (February)",
+     "good": "Realized price up and 2027 guidance holds or rises",
+     "bad": "Guidance cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "mid": {
+    "ours": 25,
+    "formula": 22,
+    "voo": 20,
+    "why": "About 17× forward earnings, near the market's multiple, for earnings Cameco's analysts expect to roughly triple by 2028 as old contracts reprice at record term prices. We assume about half of that growth arrives."
+   }
   }
  },
  "groups": {
@@ -1977,10 +2157,22 @@
    }
   ]
  },
- "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Every fund has at least 21 holdings. Funds whose middle case beats VOO get 13%, the rest 8.7%. AI-linked funds are three of the ten. The 2027 record starts at the Dec 31 close and chains every later change, for one number to compare with VOO.",
+ "holdings_note": "Weights follow conviction: how far our two-year middle case beats VOO's (+20%), less for funds with deeper bad cases. No fund above 15%; AI-linked funds (SMH, WTAI, FLKR) total 37%, under a 40% ceiling. Every fund has at least 21 holdings. The 2027 record starts at the Dec 31 close and chains every later change, for one number to compare with VOO.",
  "scorecard": {
   "intro": "Every theme scored on the four things that move returns, then graded monthly once owned. The goal is to beat VOO, so funds that would roughly match it don't earn a place.",
   "rows": [
+   {
+    "t": "AI users and builders",
+    "etf": "WTAI",
+    "alt": "AIQ",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": -1,
+    "v": "Own",
+    "w": 14,
+    "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers."
+   },
    {
     "t": "AI chips and compute",
     "etf": "SMH",
@@ -2002,68 +2194,20 @@
     "p": 0,
     "c": -1,
     "v": "Own",
-    "w": 13,
+    "w": 11,
     "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it."
-   },
-   {
-    "t": "AI users and builders",
-    "etf": "WTAI",
-    "alt": "AIQ",
-    "e": 1,
-    "x": 1,
-    "p": 0,
-    "c": -1,
-    "v": "Own",
-    "w": 13,
-    "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers."
-   },
-   {
-    "t": "Japan, yen-hedged",
-    "etf": "DXJ",
-    "alt": "EWJ",
-    "e": 1,
-    "x": 1,
-    "p": 1,
-    "c": 1,
-    "v": "Own",
-    "w": 8.7,
-    "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
-   },
-   {
-    "t": "India",
-    "etf": "INDA",
-    "alt": "",
-    "e": 1,
-    "x": 0,
-    "p": 0,
-    "c": 1,
-    "v": "Own",
-    "w": 8.7,
-    "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low."
    },
    {
     "etf": "IJR",
     "t": "US small companies",
     "alt": "IWM",
     "v": "Own",
-    "w": 8.7,
+    "w": 11,
     "e": 0,
     "x": 1,
     "p": -1,
     "c": 0,
     "why": "About 13× forward earnings with growth near 16%, close to the S&P's growth at a much lower price."
-   },
-   {
-    "etf": "VIS",
-    "t": "US industrials",
-    "alt": "XLI",
-    "v": "Own",
-    "w": 8.7,
-    "e": 1,
-    "x": 0,
-    "p": 0,
-    "c": -1,
-    "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund."
    },
    {
     "etf": "FLKR",
@@ -2075,19 +2219,31 @@
     "p": -1,
     "c": 0,
     "why": "Korea's memory makers at about 4× forward earnings, at a 0.09% fee, priced for a downturn forecasters place late in 2027 or after.",
-    "w": 8.7
+    "w": 10
    },
    {
-    "etf": "GDX",
-    "t": "Gold miners",
-    "alt": "GLD",
-    "v": "Own",
-    "e": 0,
+    "t": "Japan, yen-hedged",
+    "etf": "DXJ",
+    "alt": "EWJ",
+    "e": 1,
     "x": 1,
+    "p": 1,
+    "c": 1,
+    "v": "Own",
+    "w": 9,
+    "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
+   },
+   {
+    "t": "India",
+    "etf": "INDA",
+    "alt": "",
+    "e": 1,
+    "x": 0,
     "p": 0,
     "c": 1,
-    "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade.",
-    "w": 8.7
+    "v": "Own",
+    "w": 8,
+    "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low."
    },
    {
     "etf": "XBI",
@@ -2099,7 +2255,55 @@
     "p": 0,
     "c": 0,
     "why": "An equal-weight basket of 166 biotechs, where nearly a third of cancer companies trade below their cash while big drugmakers keep buying.",
-    "w": 8.7
+    "w": 8
+   },
+   {
+    "t": "Uranium",
+    "etf": "URA",
+    "alt": "NLR",
+    "e": 1,
+    "x": 1,
+    "p": 1,
+    "c": 0,
+    "v": "Own",
+    "w": 8,
+    "why": "Long-term contract prices at a record while the fund fell about 31% in 2026, trading with the AI selloff. Cameco's earnings are expected to roughly triple by 2028."
+   },
+   {
+    "t": "China internet",
+    "etf": "KWEB",
+    "alt": "CQQQ",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "v": "Own",
+    "w": 8,
+    "why": "China's internet leaders at about 11× forward earnings, near a five-year low, after a 37% fall; earnings are still forecast to grow about 13% a year."
+   },
+   {
+    "etf": "VIS",
+    "t": "US industrials",
+    "alt": "XLI",
+    "v": "Watch",
+    "w": 0,
+    "e": 1,
+    "x": 0,
+    "p": 0,
+    "c": -1,
+    "why": "Industrials should grow about 15% in 2027, like the market, but at about 22× forward earnings against 18×: no case above VOO."
+   },
+   {
+    "etf": "GDX",
+    "t": "Gold miners",
+    "alt": "GLD",
+    "v": "Watch",
+    "e": 0,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "Miners at 12× earnings, but their case needs a higher gold price; with gold flat, the middle case is well below VOO's.",
+    "w": 0
    },
    {
     "t": "Power grid",
@@ -2172,18 +2376,6 @@
     "v": "Watch",
     "w": 0,
     "why": "2026’s best theme (+69%), now about 38× earnings at a record high and widely owned. Buy on a pullback while budgets keep growing."
-   },
-   {
-    "t": "Uranium",
-    "etf": "URA",
-    "alt": "NLR",
-    "e": 0,
-    "x": 1,
-    "p": 1,
-    "c": 0,
-    "v": "Watch",
-    "w": 0,
-    "why": "Contract prices near records while the fund fell about 45% from January, as it traded with the AI selloff. Not in the ten: its largest holding, Cameco, is about 22% and it moves with AI stocks."
    },
    {
     "t": "Defense tech",
