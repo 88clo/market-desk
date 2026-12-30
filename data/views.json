@@ -360,9 +360,9 @@
   "XLV": {
    "sleeve": "Growth beyond AI",
    "role": "Defensive growth",
-   "why": "Health-care earnings are forecast to grow about 22% in 2027, second only to tech, yet the sector still trades as a laggard.",
+   "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it.",
    "vs": "Over IHI: drugmakers, insurers and tools, not devices alone.",
-   "priced": "Under-owned; trailing P/E looks high only because 2025–26 earnings were depressed.",
+   "priced": "About 19× forward earnings, near VOO's 18×, and crowded: health care is fund managers' biggest overweight since 2022 (BofA December survey).",
    "signposts": [
     {
      "by": "2027-01-14",
@@ -394,7 +394,7 @@
    ],
    "case": "Analysts expect health care to be the only sector besides tech to grow earnings more than 20% in 2027. Two years of drug-pricing fear cut the multiple; recovering earnings and patent-cliff dealmaking can re-rate it.",
    "wrong": "The 2027 health-care earnings-growth forecast falls below 15%.",
-   "bear": "Drug-pricing policy can hit at any time, and Eli Lilly is a large share of the fund, so it rests heavily on obesity drugs delivering.",
+   "bear": "It's crowded: managers' biggest overweight since 2022, so the 2027 rebound may already be expected. Drug-pricing policy can hit at any time, and Eli Lilly is about a sixth of the fund.",
    "hurdle": "The roughly 22% 2027 sector growth forecast must hold through the Q4 results season and the J.P. Morgan conference.",
    "top": {
     "name": "Eli Lilly",
@@ -1251,10 +1251,10 @@
     "e": 1,
     "x": 0,
     "p": 0,
-    "c": 1,
+    "c": -1,
     "v": "Own",
     "w": 16,
-    "why": "Health-care earnings are forecast to grow about 22% in 2027, second only to tech, yet the sector still trades as a laggard."
+    "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it."
    },
    {
     "t": "Pipelines",

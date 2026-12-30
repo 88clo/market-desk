@@ -33,5 +33,9 @@ for view in SLUG:
     chat = os.environ.get('MD_ETF_CHAT', '')  # the owner's private chat link: never stored in this public repo
     if view == 'etf' and chat.startswith('https://claude.ai/'):
         s = s.replace('"chat":""', '"chat":"%s"' % chat, 1)
+    pf = os.environ.get('MD_PORTFOLIO', '')  # the owner's private holdings dashboard: only in the claude.ai copy
+    if view == 'etf' and pf.startswith('https://claude.ai/artifact/'):
+        s = s.replace('window.MD_DATA=', 'window.MD_PORTFOLIO_URL=' + json.dumps(pf) + ';window.MD_DATA=', 1)
+        s = s.replace('Open chat \u2197</a>', 'Open chat \u2197</a><a class="chat" href="%s" target="_blank" rel="noopener" title="Your actual ETF holdings (only you can open it)">My holdings \u2197</a>' % pf, 1)
     open(os.path.join(OUT, view + '.html'), 'w').write(s)
     print(view, SLUG[view], len(s))
