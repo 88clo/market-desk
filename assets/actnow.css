@@ -454,3 +454,15 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
 #actnow p.hc-ver { margin: -4px 0 10px; font: 600 11.5px "IBM Plex Mono", monospace; color: var(--an-mut); }
 #actnow ul.hc-log { margin: -6px 0 10px; padding-left: 16px; font-size: 13px; color: var(--an-ink2); }
 #actnow details.an-appx > summary { font-weight: 600; font-size: 15px; cursor: pointer; padding: 10px 0; }
+
+#actnow .rec-bar { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; font-size: 13.5px; margin: 2px 0 8px; }
+#actnow .rec-bar small { color: var(--an-mut); font-size: 12px; } #actnow .rec-bar .up { color: var(--an-up); } #actnow .rec-bar .dn { color: var(--an-dn); }
+#actnow .rec-bar .nr { background: #fff3b0; border: 1.5px solid var(--an-ink); border-radius: 6px; padding: 2px 9px; }
+#actnow .md-rec { font-size: 13px; } #actnow .md-rec td { padding: 4px 8px; white-space: nowrap; vertical-align: middle; } #actnow .md-rec th { padding: 4px 8px; }
+#actnow .md-rec td small { display: inline; } #actnow .md-rec td small.bl { margin-left: 4px; } #actnow .md-rec td i { font-style: normal; font-weight: 600; } #actnow .md-rec td i.ok { color: var(--an-up); } #actnow .md-rec td i.no { color: var(--an-dn); }
+#actnow .md-rec .ck { font-size: 11px; padding: 1px 6px; }
+#actnow .pass-g { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 18px; }
+#actnow .pass-g h5 { margin: 0 0 4px; } #actnow .pass-g p { margin: 0; padding: 3px 0; border-bottom: 1px solid var(--an-line); font-size: 13px; line-height: 1.3; cursor: help; }
+#actnow .pass-g p small { display: block; color: var(--an-mut); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#actnow .pass-g p .up { color: var(--an-up); font-weight: 600; } #actnow .pass-g p .dn { color: var(--an-dn); font-weight: 600; } #actnow .pass-g p .mut { color: var(--an-mut); font-size: 12px; }
+@media (max-width: 760px) { #actnow .pass-g { grid-template-columns: minmax(0, 1fr); } #actnow .md-rec td.hs { display: none; } }
