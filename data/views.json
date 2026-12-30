@@ -257,7 +257,7 @@
    "sleeve": "AI hardware and tech",
    "stance": "Underweight, building",
    "etf": "SMH",
-   "w": 20,
+   "w": 12.5,
    "why": "A third below its high; history says the hardest-hit area leads the rebound, but capex guidance in late January decides it.",
    "change": "Add the next third if late-January reports hold 2027 capex; stop adding if capex is cut."
   },
@@ -265,7 +265,7 @@
    "sleeve": "Software",
    "stance": "Building",
    "etf": "IGV",
-   "w": 10,
+   "w": 0,
    "why": "The fear that AI replaces software is fading while 2027 estimates hold; a first 5% step.",
    "change": "Add a second step if February reports show steady renewals; stop if large vendors cut guidance."
   },
@@ -273,7 +273,7 @@
    "sleeve": "Health care",
    "stance": "Overweight",
    "etf": "XLV · IBB",
-   "w": 20,
+   "w": 0,
    "why": "Earnings comeback, held up in the fall (it rose), and leads analysts' 2027 growth list with tech.",
    "change": "Trim if drug-price controls advance or insurers cut guidance."
   },
@@ -281,7 +281,7 @@
    "sleeve": "Real assets and infrastructure",
    "stance": "Overweight",
    "etf": "MLPX · GRID · COPX",
-   "w": 30,
+   "w": 0,
    "why": "Pipelines are steady earners near their high; grid equipment is the power bottleneck, bought in stages.",
    "change": "Pause GRID if AI capex is cut; trim MLPX if oil and gas volumes fall."
   },
@@ -297,7 +297,7 @@
    "sleeve": "International developed",
    "stance": "Overweight Japan",
    "etf": "DXJ",
-   "w": 14,
+   "w": 8.35,
    "why": "Rising earnings at 15×, governance reform, and hedging earns the rate gap; Europe still lacks momentum.",
    "change": "Trim if 2027 estimates are cut or the yen surges."
   },
@@ -305,7 +305,7 @@
    "sleeve": "Emerging markets",
    "stance": "Korea memory only",
    "etf": "EWY",
-   "w": 8,
+   "w": 0,
    "why": "Memory is the tightest link in AI supply at about 7× earnings; India and China lack earnings momentum.",
    "change": "Exit if memory prices fall for a quarter."
   },
@@ -806,6 +806,279 @@
     "test": "Weak",
     "note": "The fund is nearly equal-weighted, so one holding says less, but the biggest miner shows no growth. Weight cut to 6%."
    }
+  },
+  "WTAI": {
+   "sleeve": "AI build-out",
+   "role": "AI users and builders",
+   "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers.",
+   "case": "Its top holdings are the AI spenders themselves. Meta's earnings are expected to grow about 21% in 2027 on 22% revenue growth, and the fund trades near 11× forward earnings against 18× for VOO. If AI spending turns into revenue in 2027, the users gain as well as the suppliers.",
+   "priced": "About 11× forward earnings, but crowded: chip stocks are fund managers' second most crowded trade.",
+   "bear": "About a third of it overlaps SMH, so together they are a large bet on one AI cycle, and its 0.45% fee is above SMH's. It also holds shares of Anthropic, which makes Claude.",
+   "hurdle": "AI must start showing in Meta's and Amazon's revenue, not just in their spending.",
+   "top": {
+    "name": "Meta",
+    "w": 5.5,
+    "asof": "Dec 11",
+    "growth": "Earnings expected +21% in 2027 on revenue +22%",
+    "pe": "About 19× 2027 earnings",
+    "test": "Supports",
+    "note": "A heavy AI user growing fast at a fair price."
+   },
+   "wrong": "Meta and Amazon both guide 2027 revenue growth below 15% while raising spending.",
+   "vs": "Over AIQ: a lower fee for much the same large AI companies (AIQ charges 0.68%).",
+   "signposts": [
+    {
+     "by": "2027-01-27",
+     "what": "Microsoft Q2 (Dec quarter)",
+     "good": "Cloud growth near 30%",
+     "bad": "Below 25%",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-28",
+     "what": "Meta Q4",
+     "good": "2027 revenue growth guided near 20%, spending plan held",
+     "bad": "Revenue guide slows while spending rises",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-04",
+     "what": "Amazon Q4",
+     "good": "AWS growth holds or speeds up",
+     "bad": "AWS slows",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "name": "AI & innovation"
+  },
+  "IEMG": {
+   "sleeve": "AI build-out",
+   "role": "Emerging markets, chip-led",
+   "why": "The cheapest region here at about 8× forward earnings, with profits expected to grow about 30%, led by TSMC, Samsung and SK hynix.",
+   "case": "TSMC, its largest holding, is expected to grow earnings about 35% next year on revenue up 38%, and the fund also owns Samsung and SK hynix, so it keeps part of the memory upside with far less concentration than Korea alone. Over 2,600 companies and a 2.75% dividend add breadth.",
+   "priced": "About 8× forward earnings, though managers already hold more emerging markets than usual.",
+   "bear": "About a quarter of the fund is three chip companies, so it does not diversify away from AI, and a strong dollar, near a 21-month high, weighs on emerging markets.",
+   "hurdle": "Chip profits outside the US must keep rising and the dollar must stop climbing.",
+   "top": {
+    "name": "TSMC",
+    "w": 13.4,
+    "asof": "Dec 7",
+    "growth": "Earnings expected +35% next year on revenue +38%",
+    "pe": "About 16× next year's earnings",
+    "test": "Supports",
+    "note": "Fast growth at a lower multiple than US chipmakers."
+   },
+   "wrong": "Profit forecasts outside technology start falling, or TSMC cuts its 2027 outlook.",
+   "vs": "Over EWY: the memory upside without two companies making up 42% of the fund, at 0.09% instead of 0.59%. EWY can return after Feb 1 if January's memory data confirm.",
+   "signposts": [
+    {
+     "by": "2027-01-08",
+     "what": "Samsung Q4 preliminary results",
+     "good": "Memory profit at or above estimates",
+     "bad": "Miss",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-14",
+     "what": "TSMC Q4 results",
+     "good": "2027 capex above 2026; AI outlook held",
+     "bad": "Capex flat or cut",
+     "est": false,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-29",
+     "what": "US dollar at checkpoint",
+     "good": "Flat or weaker since Dec 30",
+     "bad": "Up another 3% or more",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "name": "Emerging markets"
+  },
+  "INDA": {
+   "sleeve": "Growth beyond AI",
+   "role": "Durable growth outside AI",
+   "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low.",
+   "case": "One broker expects 13–15% earnings growth in each of the next two fiscal years, local savers invest every month, and foreign ownership sits at a 21-year low. If foreign money returns in 2027, the shares re-rate on growth that has little to do with AI spending.",
+   "priced": "About 20× forward earnings, above VOO, after a flat 2026.",
+   "bear": "It already costs more than the S&P 500, earnings have disappointed for a year, and India's software outsourcers are exposed to AI.",
+   "hurdle": "Earnings growth must recover toward 15% in the January–February results.",
+   "top": {
+    "name": "HDFC Bank",
+    "w": 6.9,
+    "asof": "Aug 31",
+    "growth": "Earnings expected +8% this fiscal year and +16% next",
+    "pe": "Rupee figures; not comparable",
+    "test": "Mixed",
+    "note": "Slow this year, faster next: the turn is the test."
+   },
+   "wrong": "Earnings growth stays below 10% through the January–February results.",
+   "vs": "Over small-company India funds: the broad large-company index, at a much lower multiple.",
+   "signposts": [
+    {
+     "by": "2027-01-17",
+     "what": "HDFC Bank Q3 results",
+     "good": "Loan growth and margins improve",
+     "bad": "Both weaken",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-01",
+     "what": "India's budget",
+     "good": "Spending keeps growth near 7%",
+     "bad": "Sharp tightening",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-03-31",
+     "what": "Foreign flows in Q1",
+     "good": "Foreign investors net buyers",
+     "bad": "Selling continues",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "name": "India"
+  },
+  "IJR": {
+   "sleeve": "Diversifiers",
+   "role": "US growth beyond the giants",
+   "why": "About 13× forward earnings with growth near 16%, close to the S&P's growth at a much lower price.",
+   "case": "Small companies are expected to grow earnings about 16% in 2027, roughly what large companies will, yet they trade near 13× forward earnings against 18× for VOO. The position is a bet that growth broadens beyond the largest companies.",
+   "priced": "Five weak years, then a strong 2026; still about 13× forward earnings.",
+   "bear": "Small companies feel high rates more and the Fed is still raising them; AI may help large rivals more than small ones.",
+   "hurdle": "Earnings forecasts must hold as rates rise, without falling behind large companies'.",
+   "top": {
+    "name": "No single company",
+    "w": 0.7,
+    "asof": "Dec 23",
+    "growth": "Hundreds of companies; none above 0.7%",
+    "pe": "About 13× forward earnings",
+    "test": "Too spread out",
+    "note": "No one holding can test a fund this spread out; the signposts carry the test."
+   },
+   "wrong": "Small-company earnings forecasts fall behind large companies' for two quarters.",
+   "vs": "Over IWM: the S&P 600 requires profits to get in, so fewer money-losing companies, at a lower fee.",
+   "signposts": [
+    {
+     "by": "2027-01-27",
+     "what": "Fed January meeting",
+     "good": "No hike, or fewer signalled",
+     "bad": "Hike with more signalled",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-28",
+     "what": "Small-company Q4 results",
+     "good": "2027 forecasts hold near 15%",
+     "bad": "Cut below 10%",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "name": "US small companies"
+  },
+  "SCHY": {
+   "sleeve": "Diversifiers",
+   "role": "Income abroad, little tech",
+   "why": "A 3.7% dividend at about 13× forward earnings, in markets fund managers hold less than usual.",
+   "case": "Growth is slower, about 10% expected in 2027, but with a high dividend, a low price and managers underweight Europe and the UK, it should need only steady earnings to return well, and it falls less when AI stocks fall.",
+   "priced": "About 13× forward earnings and under-owned.",
+   "bear": "It lags when growth stocks lead, and its largest holdings (BHP, Enel, Unilever) show little earnings growth.",
+   "hurdle": "Dividends must hold and the dollar must not strengthen further.",
+   "top": {
+    "name": "BHP",
+    "w": 4.1,
+    "asof": "Dec 3",
+    "growth": "Earnings expected flat next year",
+    "pe": "About 28× earnings",
+    "test": "Weak",
+    "note": "Nearly equal-weighted, so one holding says little; its job is income and ballast, not growth."
+   },
+   "wrong": "Dividend cuts spread across its largest holdings.",
+   "vs": "Over IDV: a lower fee (0.08%) and a quality screen that avoids the riskiest high payers.",
+   "signposts": [
+    {
+     "by": "2027-02-17",
+     "what": "BHP half-year results",
+     "good": "Dividend held",
+     "bad": "Dividend cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-28",
+     "what": "European Q4 results",
+     "good": "2027 forecasts held",
+     "bad": "Forecasts cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "name": "International dividends"
+  },
+  "LCTD": {
+   "sleeve": "Diversifiers",
+   "role": "Developed markets abroad",
+   "why": "Developed markets outside the US at about 15× forward earnings, full of companies that use AI rather than build it.",
+   "case": "Europe and Japan hold many companies that should save costs with AI rather than spend on it, and managers hold less Europe than usual. Its largest holding, ASML, is expected to grow earnings about 38% in 2027.",
+   "priced": "About 15× forward earnings and under-owned.",
+   "bear": "Growth is slow (about 10%), the fund is small, its climate tilt may not add return, and it overlaps DXJ in Japan.",
+   "hurdle": "European earnings must grow in 2027 rather than stall.",
+   "top": {
+    "name": "ASML",
+    "w": 2.4,
+    "asof": "Oct 16",
+    "growth": "Earnings expected +38% in 2027 on revenue +30%",
+    "pe": "About 21× 2027 earnings",
+    "test": "Supports",
+    "note": "Healthy, but at 2.4% one holding says little about a fund this spread out."
+   },
+   "wrong": "European earnings forecasts for 2027 fall below 5% growth.",
+   "vs": "Over EFA: similar markets at a lower fee.",
+   "signposts": [
+    {
+     "by": "2027-01-27",
+     "what": "ASML Q4 results",
+     "good": "2027 orders and outlook hold",
+     "bad": "Orders fall",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-28",
+     "what": "European Q4 results",
+     "good": "2027 forecasts held",
+     "bad": "Forecasts cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ],
+   "name": "Developed ex-US"
   }
  },
  "groups": {
@@ -1192,7 +1465,7 @@
    }
   ]
  },
- "holdings_note": "This is a growth portfolio built to beat VOO, not a whole-portfolio allocation. It has no bonds or cash: keep those in your safer money. Expect bigger swings than VOO in both directions.",
+ "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Funds whose middle case beats VOO get a 12.5% slot, the rest 8.3%. At most four are AI-linked. No bonds or cash: keep those in safer money. Expect bigger swings than VOO in both directions.",
  "scorecard": {
   "intro": "Every theme scored on the four things that move returns, then graded monthly once owned. The goal is to beat VOO, so funds that would roughly match it don't earn a place.",
   "rows": [
@@ -1205,44 +1478,8 @@
     "p": -1,
     "c": 0,
     "v": "Own",
-    "w": 20,
+    "w": 12.5,
     "why": "AI spending plans keep rising, but chip stocks are priced as if they have peaked."
-   },
-   {
-    "t": "Software",
-    "etf": "IGV",
-    "alt": "SKYY",
-    "e": 1,
-    "x": 1,
-    "p": 0,
-    "c": 1,
-    "v": "Own",
-    "w": 10,
-    "why": "AI agents are starting to be billed, and software trades about 50% below its five-year peak valuations."
-   },
-   {
-    "t": "Power grid",
-    "etf": "GRID",
-    "alt": "PAVE",
-    "e": 1,
-    "x": 1,
-    "p": 1,
-    "c": 0,
-    "v": "Own",
-    "w": 12,
-    "why": "Grid equipment is sold out for years, so much of 2027's revenue is already in the order book."
-   },
-   {
-    "t": "Japan, yen-hedged",
-    "etf": "DXJ",
-    "alt": "EWJ",
-    "e": 1,
-    "x": 1,
-    "p": 1,
-    "c": 1,
-    "v": "Own",
-    "w": 14,
-    "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
    },
    {
     "t": "Health care",
@@ -1253,20 +1490,116 @@
     "p": 0,
     "c": -1,
     "v": "Own",
-    "w": 16,
+    "w": 12.5,
     "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it."
    },
    {
-    "t": "Pipelines",
-    "etf": "MLPX",
-    "alt": "AMLP",
+    "t": "AI users and builders",
+    "etf": "WTAI",
+    "alt": "AIQ",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": -1,
+    "v": "Own",
+    "w": 12.5,
+    "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers."
+   },
+   {
+    "etf": "IEMG",
+    "t": "Emerging markets",
+    "alt": "VWO",
+    "v": "Own",
+    "w": 12.5,
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": -1,
+    "why": "The cheapest region here at about 8× forward earnings, with profits expected to grow about 30%, led by TSMC, Samsung and SK hynix."
+   },
+   {
+    "t": "Japan, yen-hedged",
+    "etf": "DXJ",
+    "alt": "EWJ",
+    "e": 1,
+    "x": 1,
+    "p": 1,
+    "c": 1,
+    "v": "Own",
+    "w": 8.35,
+    "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
+   },
+   {
+    "t": "Power grid",
+    "etf": "GRID",
+    "alt": "PAVE",
+    "e": 1,
+    "x": 1,
+    "p": 1,
+    "c": 0,
+    "v": "Own",
+    "w": 8.33,
+    "why": "Grid equipment is sold out for years, so much of 2027's revenue is already in the order book."
+   },
+   {
+    "t": "India",
+    "etf": "INDA",
+    "alt": "",
     "e": 1,
     "x": 0,
     "p": 0,
-    "c": 0,
+    "c": 1,
     "v": "Own",
-    "w": 6,
-    "why": "US LNG exports hit a record in 2027 as three new terminals start, and pipelines are paid on volume."
+    "w": 8.33,
+    "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low."
+   },
+   {
+    "etf": "IJR",
+    "t": "US small companies",
+    "alt": "IWM",
+    "v": "Own",
+    "w": 8.33,
+    "e": 0,
+    "x": 1,
+    "p": -1,
+    "c": 0,
+    "why": "About 13× forward earnings with growth near 16%, close to the S&P's growth at a much lower price."
+   },
+   {
+    "etf": "SCHY",
+    "t": "International dividends",
+    "alt": "IDV",
+    "v": "Own",
+    "w": 8.33,
+    "e": -1,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "A 3.7% dividend at about 13× forward earnings, in markets fund managers hold less than usual."
+   },
+   {
+    "etf": "LCTD",
+    "t": "Developed markets abroad",
+    "alt": "EFA",
+    "v": "Own",
+    "w": 8.33,
+    "e": 0,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "Developed markets outside the US at about 15× forward earnings, full of companies that use AI rather than build it."
+   },
+   {
+    "t": "Software",
+    "etf": "IGV",
+    "alt": "SKYY",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "v": "Watch",
+    "w": 0,
+    "why": "Its largest holdings are expensive (Palo Alto near 80×) with modest growth; the cheap software names are small weights."
    },
    {
     "t": "Memory makers (Korea)",
@@ -1276,9 +1609,9 @@
     "x": 1,
     "p": 0,
     "c": 0,
-    "v": "Own",
-    "w": 8,
-    "why": "Memory makers at about 4× forward earnings, priced for a downturn that forecasters place late in 2027 or after."
+    "v": "Watch",
+    "w": 0,
+    "why": "Memory makers at about 4× forward earnings: the most extreme mispricing, but a cycle with a clock. Back in only if January's memory data confirm, and after Feb 1."
    },
    {
     "t": "Large biotech",
@@ -1288,33 +1621,9 @@
     "x": 0,
     "p": 0,
     "c": 0,
-    "v": "Own",
-    "w": 8,
-    "why": "Patent cliffs force big pharma to buy growth, and large biotech is where it shops."
-   },
-   {
-    "t": "Copper miners",
-    "etf": "COPX",
-    "alt": "CPER",
-    "e": 0,
-    "x": 1,
-    "p": 0,
-    "c": 1,
-    "v": "Own",
-    "w": 6,
-    "why": "Copper miners at about 11× after a 23% copper slide, while bank forecasts put 2027 prices 10–30% higher."
-   },
-   {
-    "t": "AI & innovation",
-    "etf": "WTAI",
-    "alt": "AIQ",
-    "e": 1,
-    "x": 1,
-    "p": 0,
-    "c": 0,
     "v": "Watch",
     "w": 0,
-    "why": "A reasonable one-fund way to own AI across chips, software and platforms (Meta, Amazon, Nvidia are its top holdings), about 27% below its October level. It overlaps SMH and IGV, which let us size compute and software separately. It holds shares of Anthropic, which makes Claude."
+    "why": "Takeovers help, but its largest holdings grow slowly; XLV carries health care's 2027 rebound with less risk."
    },
    {
     "t": "Cybersecurity",
@@ -1353,6 +1662,18 @@
     "why": "Rising budgets, but about 30× earnings and only +3% in 2026."
    },
    {
+    "t": "Pipelines",
+    "etf": "MLPX",
+    "alt": "AMLP",
+    "e": 1,
+    "x": 0,
+    "p": 0,
+    "c": 0,
+    "v": "Hold elsewhere",
+    "w": 0,
+    "why": "A steady compounder (top holding +5% earnings growth), unlikely to beat VOO by much."
+   },
+   {
     "t": "Water",
     "etf": "PHO",
     "alt": "FIW",
@@ -1365,16 +1686,28 @@
     "why": "A steady compounder (Ecolab, Waters, Agilent) at about 27× earnings with infrastructure-spending support. Good to own for steadiness; unlikely to beat VOO by much."
    },
    {
-    "t": "India",
-    "etf": "INDA",
-    "alt": "",
+    "t": "Bonds and managed futures",
+    "etf": "SHY",
+    "alt": "DBMF",
     "e": 0,
     "x": 0,
+    "p": -1,
+    "c": 0,
+    "v": "Hold elsewhere",
+    "w": 0,
+    "why": "Useful ballast, but they lower the odds of beating VOO. Keep them in your safer money, outside this growth portfolio."
+   },
+   {
+    "t": "Copper miners",
+    "etf": "COPX",
+    "alt": "CPER",
+    "e": 0,
+    "x": 1,
     "p": 0,
     "c": 1,
-    "v": "Watch",
+    "v": "Avoid",
     "w": 0,
-    "why": "Diversifies away from AI, but it fell about 5% in 2026 as foreign investors left, at about 22× earnings, with no sign yet of a turn."
+    "why": "Forecasts range from a 2027 surplus to a deficit and the biggest holding expects flat earnings; revisit only if copper holds above $12,000."
    },
    {
     "t": "Energy producers",
@@ -1399,18 +1732,6 @@
     "v": "Avoid",
     "w": 0,
     "why": "Down about 45% in 2026 with no earnings to anchor a value."
-   },
-   {
-    "t": "Bonds and managed futures",
-    "etf": "SHY",
-    "alt": "DBMF",
-    "e": 0,
-    "x": 0,
-    "p": -1,
-    "c": 0,
-    "v": "Hold elsewhere",
-    "w": 0,
-    "why": "Useful ballast, but they lower the odds of beating VOO. Keep them in your safer money, outside this growth portfolio."
    }
   ]
  },
@@ -1450,7 +1771,7 @@
   ]
  },
  "checkpoints": {
-  "portfolio": "model-2026-12-29c",
+  "portfolio": "model-2026-12-30",
   "bench": "VOO",
   "dates": [
    [

@@ -107,7 +107,7 @@ You keep the views honest and the record growing:
 - **Mondays, also:** for the 5 S&P 500 stocks with the biggest 1-month moves (up or down) in `data/live.json`,
   read one news source on why, and add a one-sentence note to `recent` in `data/drivers.json`
   (`{"SYM": {"date": "Mon D", "text": "..."}}`). Say what was expected as well as what happened.
-- **Monthly, with the review:** re-score `scorecard` in data/views.json (each theme +1/0/−1 on earnings, price, policy, crowding, with the reason and numbers). The growth model's goal is to beat VOO; any change to its weights is a new dated portfolio and calls, never an edit. Keep AI-linked holdings at or below half.
+- **Monthly, with the review:** re-score `scorecard` in data/views.json (each theme +1/0/−1 on earnings, price, policy, crowding, with the reason and numbers). The growth model's goal is to beat VOO; any change to its weights is a new dated portfolio and calls, never an edit. Keep at most four AI-linked funds and at most half the weight in them. The model is ten funds, the same ten as the owner's private holdings dashboard: funds whose middle case beats VOO's get 1.5 shares (12.5%), the rest 1 share (8.3%). Never put the owner's holdings, gains or trades in this repo.
 - **First Monday of each month:** add an entry to `reviews` in `data/calls.json`: `date`, `score`
   (one sentence with the numbers from `live.json`: add calls vs S&P, cut calls vs S&P, model vs
   60/40), `learned` (2–4 lessons, each tied to specific calls, including sizing and changes of

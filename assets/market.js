@@ -356,7 +356,7 @@ window.MD = (function () {
     return '<div class="hc"><p class="hc-case">' + esc(h.case || h.why || '') + '</p>' +
       (h.priced ? '<p class="hc-l"><b>Priced in</b>' + esc(h.priced) + '</p>' : '') +
       (h.bear ? '<p class="hc-l"><b class="no">Skeptics say</b>' + esc(h.bear) + '</p><p class="hc-l"><b>Real hurdle</b>' + esc(h.hurdle || '') + '</p>' : '') +
-      (h.top ? '<p class="hc-l"><b>Top holding</b>' + esc(h.top.name) + ' (' + h.top.w + '%): ' + esc(h.top.growth) + '; ' + esc(h.top.pe) + '. <span class="tt ' + (/Weak/.test(h.top.test) ? 'no' : /Mixed/.test(h.top.test) ? 'mid' : 'ok') + '">' + esc(h.top.test) + '</span></p>' : '') +
+      (h.top ? '<p class="hc-l"><b>Top holding</b>' + esc(h.top.name) + ' (' + h.top.w + '%): ' + esc(h.top.growth) + '; ' + esc(h.top.pe) + '. <span class="tt ' + (/Weak/.test(h.top.test) ? 'no' : /Mixed|spread/.test(h.top.test) ? 'mid' : 'ok') + '">' + esc(h.top.test) + '</span></p>' : '') +
       (h.signposts ? '<table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
         return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
       '<p class="hc-l"><b class="no">Wrong if</b>' + esc(h.wrong || '') + '</p><p class="hc-l"><b>Why this fund</b>' + esc(h.vs || '') + '</p><p class="hc-l"><b>Today</b>' + live(L, s) + '</p></div>';
@@ -365,7 +365,7 @@ window.MD = (function () {
   function topTest(V, P) {
     var syms = Object.keys(P.weights).sort(function (a, b) { return P.weights[b] - P.weights[a]; });
     return '<h4 class="ck-h">Top-holding test: does each fund\u2019s biggest company show the growth we\u2019re paying for?</h4><div class="md-tw"><table class="md-ck md-top"><thead><tr><th>Fund</th><th>Largest holding</th><th>Expected growth</th><th class="hide-s">Valuation</th><th>Test</th></tr></thead><tbody>' +
-      syms.map(function (s) { var t = ((V.holdings || {})[s] || {}).top; if (!t) return ''; var c = /Weak/.test(t.test) ? 'no' : /Mixed/.test(t.test) ? 'mid' : 'ok';
+      syms.map(function (s) { var t = ((V.holdings || {})[s] || {}).top; if (!t) return ''; var c = /Weak/.test(t.test) ? 'no' : /Mixed|spread/.test(t.test) ? 'mid' : 'ok';
         return '<tr><td><b>' + esc(s) + '</b> <small>' + P.weights[s] + '%</small></td><td>' + esc(t.name) + ' <small>' + t.w + '% \u00b7 ' + esc(t.asof) + '</small></td><td>' + esc(t.growth) + '<small class="show-s">' + esc(t.pe) + '</small></td><td class="hide-s">' + esc(t.pe) + '</td><td><span class="ck ' + c + '">' + esc(t.test) + '</span></td></tr>'; }).join('') +
       '</tbody></table></div><p class="md-cap">Consensus forecasts from StockAnalysis (S&amp;P Global), at the date shown. A weak result lowers the fund\u2019s weight; it does not decide alone, since broad funds hold dozens of companies.</p>';
   }
@@ -374,20 +374,20 @@ window.MD = (function () {
     var PS = C.portfolios, P = PS[PS.length - 1], prev = PS.length > 1 ? PS[PS.length - 2].weights : {}, Hd = V.holdings || {};
     var lp = (L.portfolios || []).filter(function (x) { return x.id === P.id; })[0];
     var first = function (t) { var m = String(t || '').match(/^.*?[.!?](\s|$)/); return m ? m[0].trim() : t; };
-    var order = ['AI build-out', 'Growth beyond AI', 'Real assets', 'Stocks', 'Protection'];
+    var order = ['AI build-out', 'Growth beyond AI', 'Diversifiers', 'Real assets', 'Stocks', 'Protection'];
     var syms = Object.keys(P.weights).sort(function (a, b) { return P.weights[b] - P.weights[a]; });
     var max = P.weights[syms[0]];
     var gone = Object.keys(prev).filter(function (s) { return !(s in P.weights); });
     var tot = function (g) { return syms.filter(function (s) { return (Hd[s] || {}).sleeve === g; }).reduce(function (t, s) { return t + P.weights[s]; }, 0); };
     var row = function (s) {
       var h = Hd[s] || {}, e = L.etf[s] || {}, w = P.weights[s], d = w - (prev[s] || 0);
-      var chg = !(s in prev) ? '<em class="new">new</em>' : d ? '<em class="' + (d > 0 ? 'up' : 'dn') + '">' + (d > 0 ? '+' : '\u2212') + Math.abs(d) + '</em>' : '';
-      return '<details class="mh"><summary><span class="w">' + w + '%</span><span class="bar"><i style="width:' + (w / max * 100) + '%"></i></span><span class="t"><b>' + esc(s) + '</b> ' + esc(e.n || '') + ' ' + chg + '<small>' + esc(h.role || '') + '</small></span><span class="one">' + esc(first(h.why)) + '</span></summary>' +
+      var chg = !(s in prev) ? '<em class="new">new</em>' : d ? '<em class="' + (d > 0 ? 'up' : 'dn') + '">' + (d > 0 ? '+' : '\u2212') + Math.round(Math.abs(d) * 100) / 100 + '</em>' : '';
+      return '<details class="mh"><summary><span class="w">' + w + '%</span><span class="bar"><i style="width:' + (w / max * 100) + '%"></i></span><span class="t"><b>' + esc(s) + '</b> ' + esc(e.n || h.name || '') + ' ' + chg + '<small>' + esc(h.role || '') + '</small></span><span class="one">' + esc(first(h.why)) + '</span></summary>' +
         card(h, L, s) + '</details>';
     };
     el.innerHTML = '<p class="mh-sum">' + esc(P.why || '') + (gone.length ? ' Removed: ' + gone.map(function (s) { return esc(s) + ' (was ' + prev[s] + '%)'; }).join(', ') + '.' : '') +
-      (lp && P.date < L.date ? ' Since ' + esc(P.date) + ': <b class="' + (lp.ret >= lp.bench ? 'up' : 'dn') + '">' + pc(lp.ret) + '</b> vs ' + pc(lp.bench) + ' for 60/40.' : '') + '</p>' +
-      order.map(function (g) { var xs = syms.filter(function (s) { return (Hd[s] || {}).sleeve === g; }); return xs.length ? '<div class="mh-g"><h4>' + g + ' <span>' + tot(g) + '%</span></h4>' + xs.map(row).join('') + '</div>' : ''; }).join('') +
+      (lp && P.date < L.date ? ' Since ' + esc(P.date) + ': <b class="' + (lp.ret >= lp.bench ? 'up' : 'dn') + '">' + pc(lp.ret) + '</b> vs ' + pc(lp.bench) + ' for ' + esc(lp.bench_label || 'the benchmark') + '.' : '') + '</p>' +
+      order.map(function (g) { var xs = syms.filter(function (s) { return (Hd[s] || {}).sleeve === g; }); return xs.length ? '<div class="mh-g"><h4>' + g + ' <span>' + Math.round(tot(g) * 10) / 10 + '%</span></h4>' + xs.map(row).join('') + '</div>' : ''; }).join('') +
       topTest(V, P) +
       '<p class="md-cap">Tap a holding for its 2027 case, what the price assumes, and the dated signposts we grade it on. ' + esc(V.holdings_note || '') + '</p>';
   }

@@ -376,6 +376,126 @@
    "side": "cut",
    "what": "The metal AI needs (8% to 6%)",
    "why": "The fund is nearly equal-weighted, so one holding says less, but the biggest miner shows no growth. Weight cut to 6%."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "COPX",
+   "side": "cut",
+   "what": "COPX (6% to 0%)",
+   "why": "Copper miners at about 11× after a 23% copper slide, while bank forecasts put 2027 prices 10–30% higher."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "DXJ",
+   "side": "cut",
+   "what": "DXJ (14% to 8.35%)",
+   "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "EWY",
+   "side": "cut",
+   "what": "EWY (8% to 0%)",
+   "why": "Memory makers at about 4× forward earnings, priced for a downturn that forecasters place late in 2027 or after."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "GRID",
+   "side": "cut",
+   "what": "GRID (12% to 8.33%)",
+   "why": "Grid equipment is sold out for years, so much of 2027's revenue is already in the order book."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "IBB",
+   "side": "cut",
+   "what": "IBB (8% to 0%)",
+   "why": "Patent cliffs force big pharma to buy growth, and large biotech is where it shops."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "IEMG",
+   "side": "add",
+   "what": "IEMG (0% to 12.5%)",
+   "why": "The cheapest region here at about 8× forward earnings, with profits expected to grow about 30%, led by TSMC, Samsung and SK hynix."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "IGV",
+   "side": "cut",
+   "what": "IGV (10% to 0%)",
+   "why": "AI agents are starting to be billed, and software trades about 50% below its five-year peak valuations."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "IJR",
+   "side": "add",
+   "what": "IJR (0% to 8.33%)",
+   "why": "About 13× forward earnings with growth near 16%, close to the S&P's growth at a much lower price."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "INDA",
+   "side": "add",
+   "what": "INDA (0% to 8.33%)",
+   "why": "Earnings growth of about 13–16% a year for two years that depends little on AI, with foreign ownership at a 21-year low."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "LCTD",
+   "side": "add",
+   "what": "LCTD (0% to 8.33%)",
+   "why": "Developed markets outside the US at about 15× forward earnings, full of companies that use AI rather than build it."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "MLPX",
+   "side": "cut",
+   "what": "MLPX (6% to 0%)",
+   "why": "US LNG exports hit a record in 2027 as three new terminals start, and pipelines are paid on volume."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "SCHY",
+   "side": "add",
+   "what": "SCHY (0% to 8.33%)",
+   "why": "A 3.7% dividend at about 13× forward earnings, in markets fund managers hold less than usual."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "SMH",
+   "side": "cut",
+   "what": "SMH (20% to 12.5%)",
+   "why": "AI spending plans keep rising, but chip stocks are priced as if they have peaked."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "WTAI",
+   "side": "add",
+   "what": "WTAI (0% to 12.5%)",
+   "why": "The cheapest AI fund here at about 11× forward earnings, owning the companies that use AI (Meta, Amazon) as well as the chipmakers."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (merged)",
+   "sym": "XLV",
+   "side": "cut",
+   "what": "XLV (16% to 12.5%)",
+   "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it."
   }
  ],
  "portfolios": [
@@ -478,6 +598,27 @@
     "VOO": 100
    },
    "why": "Refined after testing each fund's largest holding and the skeptics' case: more in chips (Nvidia near 8.5× next year's earnings) and health care (Lilly +43% earnings growth expected), less in software, pipelines and copper, whose top holdings show expensive or slow growth. AI-linked holdings stay at half."
+  },
+  {
+   "id": "model-2026-12-30",
+   "name": "One plan: ten funds (Dec 30)",
+   "date": "2026-12-30",
+   "weights": {
+    "SMH": 12.5,
+    "WTAI": 12.5,
+    "IEMG": 12.5,
+    "XLV": 12.5,
+    "DXJ": 8.35,
+    "GRID": 8.33,
+    "INDA": 8.33,
+    "IJR": 8.33,
+    "SCHY": 8.33,
+    "LCTD": 8.33
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "Merged with the holdings dashboard: its scoring, ten-fund rule and AI limit, plus this page's forward checks. Funds whose middle case beats VOO get bigger slots. Adds WTAI, IEMG, INDA, IJR, SCHY and LCTD; drops IGV, EWY, IBB, MLPX and COPX."
   }
  ],
  "reviews": [
@@ -501,19 +642,20 @@
  ],
  "shadows": [
   {
-   "id": "rivals-2026-12-29",
-   "name": "Same model, rival funds",
-   "date": "2026-12-29",
+   "id": "rivals-2026-12-30",
+   "name": "Same plan, rival funds",
+   "date": "2026-12-30",
    "weights": {
-    "SOXX": 20,
-    "SKYY": 10,
-    "PAVE": 12,
-    "EWY": 8,
-    "EWJ": 14,
-    "IHI": 16,
-    "XBI": 8,
-    "AMLP": 6,
-    "CPER": 6
+    "SOXX": 12.5,
+    "AIQ": 12.5,
+    "VWO": 12.5,
+    "VHT": 12.5,
+    "EWJ": 8.35,
+    "PAVE": 8.33,
+    "EPI": 8.33,
+    "IWM": 8.33,
+    "IDV": 8.33,
+    "EFA": 8.33
    },
    "bench": {
     "VOO": 100
@@ -521,20 +663,20 @@
    "why": "Tests fund choice: the same themes and weights, each through its closest rival."
   },
   {
-   "id": "watch-2026-12-29",
-   "name": "Watch list, equal weight",
-   "date": "2026-12-29",
+   "id": "watch-2026-12-30",
+   "name": "Themes we passed on",
+   "date": "2026-12-30",
    "weights": {
-    "WTAI": 20,
-    "CIBR": 20,
-    "URA": 20,
-    "SHLD": 20,
-    "INDA": 20
+    "EWY": 20,
+    "IGV": 20,
+    "IBB": 20,
+    "MLPX": 20,
+    "COPX": 20
    },
    "bench": {
     "VOO": 100
    },
-   "why": "Tests theme choice: the themes we passed on. If these win by more than noise for two checkpoints, our selection is off."
+   "why": "Tests theme choice. If these lead by more than noise at two checkpoints, our selection is off."
   }
  ]
 }
