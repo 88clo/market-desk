@@ -404,7 +404,25 @@
     "pe": "About 27× 2027 earnings",
     "test": "Supports",
     "note": "Fast growth at a reasonable multiple for it. Weight raised to 16%."
-   }
+   },
+   "view": {
+    "type": "Consensus",
+    "line": "Weak edge: the 22% earnings rebound is widely expected and managers already own a lot of health care. We hold it for fast growth outside AI, not because others have missed it."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "19×"
+    ],
+    [
+     "2027 growth",
+     "22%"
+    ],
+    [
+     "Crowding",
+     "High"
+    ]
+   ]
   },
   "MLPX": {
    "sleeve": "Real assets",
@@ -558,7 +576,7 @@
    "role": "Core AI engine",
    "why": "AI spending plans keep rising, but chip stocks are priced as if they have peaked.",
    "vs": "Over SOXX: more weight in Nvidia and TSMC, where the earnings are.",
-   "priced": "About 21× earnings, a third below the June high: priced for a 2027 slowdown that spending plans don't yet show.",
+   "priced": "About 13× forward earnings (21× trailing), a third below the June high: priced for a 2027 slowdown that spending plans don't yet show.",
    "signposts": [
     {
      "by": "2027-01-14",
@@ -609,7 +627,25 @@
     "pe": "About 8.5× next year's earnings",
     "test": "Supports",
     "note": "The cheapest growth among our top holdings: priced as if the next-year forecast is badly wrong."
-   }
+   },
+   "view": {
+    "type": "Compounding, bought cheaper",
+    "line": "Not a new insight: the bet is that AI spending keeps beating forecasts, as it has for three years, but bought at about 13× after a third off rather than at the peak. Our real disagreement is about 2028, not 2027."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "13×"
+    ],
+    [
+     "Top holding growth",
+     "Nvidia +72% next year"
+    ],
+    [
+     "Crowding",
+     "Falling: 24%, was 82%"
+    ]
+   ]
   },
   "DXJ": {
    "sleeve": "Growth beyond AI",
@@ -658,7 +694,25 @@
     "pe": "About 13× earnings",
     "test": "Supports",
     "note": "Banks gain from Japan's rate rises; cheap and steady. The fund is broad, so one holding tells less here."
-   }
+   },
+   "view": {
+    "type": "Re-rating",
+    "line": "Strategists like Japan, but global funds still hold little of it. The edge is the yen hedge plus buybacks and reform lifting the multiple on steady growth."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "14×"
+    ],
+    [
+     "2027 growth",
+     "About 13%"
+    ],
+    [
+     "Crowding",
+     "Low"
+    ]
+   ]
   },
   "EWY": {
    "sleeve": "AI build-out",
@@ -855,7 +909,25 @@
      "note": ""
     }
    ],
-   "name": "AI & innovation"
+   "name": "AI & innovation",
+   "view": {
+    "type": "Compounding",
+    "line": "A plain bet that the big AI users keep growing about 20% a year, at a low price (about 11×). Little edge beyond price; it also stays because selling would cost a lot in tax."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "11×"
+    ],
+    [
+     "Top holding growth",
+     "Meta +21% in 2027"
+    ],
+    [
+     "Crowding",
+     "High"
+    ]
+   ]
   },
   "IEMG": {
    "sleeve": "AI build-out",
@@ -955,7 +1027,25 @@
      "note": ""
     }
    ],
-   "name": "India"
+   "name": "India",
+   "view": {
+    "type": "Contrarian",
+    "line": "A real contrarian call: foreign investors hold the least in 21 years after a disappointing year, yet growth of 13–15% is forecast for two years. Paying 20× makes it a bet that the turn comes in 2027."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "20×"
+    ],
+    [
+     "2027 growth",
+     "13–15%"
+    ],
+    [
+     "Crowding",
+     "Low: 21-year low"
+    ]
+   ]
   },
   "IJR": {
    "sleeve": "Diversifiers",
@@ -996,7 +1086,25 @@
      "note": ""
     }
    ],
-   "name": "US small companies"
+   "name": "US small companies",
+   "view": {
+    "type": "Re-rating",
+    "line": "Small companies are forecast to grow about as fast as large ones at a much lower price. The edge is valuation, and it needs the rally to broaden beyond the giants despite rising rates."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "13×"
+    ],
+    [
+     "2027 growth",
+     "About 16%"
+    ],
+    [
+     "Crowding",
+     "Neutral"
+    ]
+   ]
   },
   "SCHY": {
    "sleeve": "Diversifiers",
@@ -1037,7 +1145,25 @@
      "note": ""
     }
    ],
-   "name": "International dividends"
+   "name": "International dividends",
+   "view": {
+    "type": "Ballast",
+    "line": "No growth edge: about 10% growth. It is here for a 3.7% dividend and to fall less when AI stocks fall."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "13×"
+    ],
+    [
+     "2027 growth",
+     "About 10%"
+    ],
+    [
+     "Dividend",
+     "3.7%"
+    ]
+   ]
   },
   "LCTD": {
    "sleeve": "Diversifiers",
@@ -1078,7 +1204,25 @@
      "note": ""
     }
    ],
-   "name": "Developed ex-US"
+   "name": "Developed ex-US",
+   "view": {
+    "type": "Ballast",
+    "line": "Little growth edge: about 10% growth at 15×, under-owned. It spreads risk across companies that use AI rather than build it."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "15×"
+    ],
+    [
+     "2027 growth",
+     "About 10%"
+    ],
+    [
+     "Crowding",
+     "Low"
+    ]
+   ]
   },
   "DRAM": {
    "sleeve": "AI build-out",
@@ -1137,6 +1281,24 @@
      "status": "pending",
      "note": ""
     }
+   ],
+   "view": {
+    "type": "Differentiated: timing",
+    "line": "A real disagreement: the market prices the memory peak early in 2027 and a sharp fall after; forecasters see prices rising about 40% through 2027. If the peak comes late, earnings beat what a 4–5× price implies."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "About 4.5× (est.)"
+    ],
+    [
+     "Top holding growth",
+     "Micron +14% after +139%"
+    ],
+    [
+     "Crowding",
+     "High: record inflows"
+    ]
    ]
   },
   "VIS": {
@@ -1187,6 +1349,24 @@
      "status": "pending",
      "note": ""
     }
+   ],
+   "view": {
+    "type": "Consensus",
+    "line": "No special edge: a broad recovery that analysts already forecast. It earns its place by growing about 15% with far less exposure to data-center politics than the grid fund."
+   },
+   "kpi": [
+    [
+     "Forward P/E",
+     "22×"
+    ],
+    [
+     "2027 growth",
+     "About 15%"
+    ],
+    [
+     "Crowding",
+     "Moderate to high"
+    ]
    ]
   }
  },
@@ -1925,5 +2105,14 @@
    ]
   ],
   "intro": "Owned themes are graded two ways: return against VOO, counted only beyond the fund's normal noise, and whether their dated signposts went our way."
+ },
+ "view_types": {
+  "Differentiated: timing": "We disagree with the market on a specific, checkable point.",
+  "Contrarian": "We are buying what most investors are avoiding, for stated reasons.",
+  "Re-rating": "Growth is ordinary; the bet is that the price people pay for it rises.",
+  "Compounding, bought cheaper": "The trend is well known; the edge is the lower price.",
+  "Compounding": "The trend is well known; we expect it to continue.",
+  "Consensus": "Most analysts agree; we hold it for what it adds, not for an edge.",
+  "Ballast": "Here to steady the portfolio, not to beat VOO."
  }
 }

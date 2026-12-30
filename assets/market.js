@@ -353,14 +353,24 @@ window.MD = (function () {
   function sd(d) { return MON[+d.slice(5, 7) - 1] + ' ' + (+d.slice(8, 10)); }
   function card(h, L, s) {
     var mk = { met: '<i class="ok">\u2713</i>', missed: '<i class="no">\u2717</i>', pending: '' };
-    return '<div class="hc"><p class="hc-case">' + esc(h.case || h.why || '') + '</p>' +
-      (h.priced ? '<p class="hc-l"><b>Priced in</b>' + esc(h.priced) + '</p>' : '') +
-      (h.bear ? '<p class="hc-l"><b class="no">Skeptics say</b>' + esc(h.bear) + '</p><p class="hc-l"><b>Real hurdle</b>' + esc(h.hurdle || '') + '</p>' : '') +
-      (h.top ? '<p class="hc-l"><b>Top holding</b>' + esc(h.top.name) + ' (' + h.top.w + '%): ' + esc(h.top.growth) + '; ' + esc(h.top.pe) + '. <span class="tt ' + (/Weak/.test(h.top.test) ? 'no' : /Mixed|spread/.test(h.top.test) ? 'mid' : 'ok') + '">' + esc(h.top.test) + '</span></p>' : '') +
-      (h.signposts ? '<table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
+    var vt = (h.view || {}).type || '', vcls = /Differentiated|Contrarian/.test(vt) ? 'hi' : /Re-rating|cheaper/.test(vt) ? 'mid' : /Ballast/.test(vt) ? 'bal' : 'lo';
+    var box = function (cls, title, txt) { return txt ? '<div class="hc-box ' + cls + '"><h5>' + title + '</h5><p>' + esc(txt) + '</p></div>' : ''; };
+    var t = h.top, tc = t ? (/Weak/.test(t.test) ? 'no' : /Mixed|spread/.test(t.test) ? 'mid' : 'ok') : '';
+    return '<div class="hc">' +
+      (h.view ? '<div class="hc-top"><span class="vt vt-' + vcls + '">' + esc(vt) + '</span><p>' + esc(h.view.line) + '</p></div>' : '') +
+      (h.kpi ? '<div class="hc-kpi">' + h.kpi.map(function (k) { return '<div><small>' + esc(k[0]) + '</small><b>' + esc(k[1]) + '</b></div>'; }).join('') + '<div class="ref"><small>VOO for reference</small><b>18\u00d7 \u00b7 16% growth</b></div></div>' : '') +
+      '<div class="hc-2">' + box('hcb-mkt', 'The market prices in', h.priced) + box('hcb-us', 'Our view', h.case || h.why) + '</div>' +
+      '<div class="hc-2">' + box('hcb-sk', 'Skeptics say', h.bear) + box('hcb-hu', 'What has to happen', h.hurdle) + '</div>' +
+      (h.wrong ? '<div class="hc-wrong"><b>Wrong if</b>' + esc(h.wrong) + '</div>' : '') +
+      '<div class="hc-meta">' +
+        (t ? '<div><small>Top holding</small><span>' + esc(t.name) + ' (' + t.w + '%): ' + esc(t.growth) + '; ' + esc(t.pe) + ' <span class="tt ' + tc + '">' + esc(t.test) + '</span></span></div>' : '') +
+        '<div><small>Why this fund</small><span>' + esc(h.vs || '') + '</span></div>' +
+        (function () { var lv = live(L, s); return lv ? '<div><small>Today</small><span>' + lv + '</span></div>' : ''; })() + '</div>' +
+      (h.signposts ? '<h5 class="hc-sph">Dates to watch</h5><table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
         return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
-      '<p class="hc-l"><b class="no">Wrong if</b>' + esc(h.wrong || '') + '</p><p class="hc-l"><b>Why this fund</b>' + esc(h.vs || '') + '</p><p class="hc-l"><b>Today</b>' + live(L, s) + '</p></div>';
+      '</div>';
   }
+
 
   function topTest(V, P) {
     var syms = Object.keys(P.weights).sort(function (a, b) { return P.weights[b] - P.weights[a]; });
