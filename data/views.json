@@ -1497,7 +1497,7 @@
    }
   },
   "GDX": {
-   "sleeve": "Growth beyond AI",
+   "sleeve": "Real assets",
    "role": "Gold miners, against a crowded dollar",
    "name": "Gold miners",
    "n": 62,
@@ -1511,19 +1511,19 @@
      "About 12× (trailing)"
     ],
     [
-     "Margin over costs",
-     "About $1,690 an ounce"
+     "Gold vs 2027 forecasts",
+     "$3,550 vs $4,150–4,550"
     ],
     [
-     "Crowding",
-     "Low"
+     "Margin over costs",
+     "About $1,620 an ounce"
     ]
    ],
    "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade.",
-   "case": "Gold fell more than 15% in 2026 on Fed-hike bets, and miners fell further. But average all-in costs of about $1,930 an ounce still leave miners a wide margin, and nearly all their output sells at market prices. With the dollar the most crowded trade, a turn in the dollar or the Fed lifts miners more than gold. We expect that turn in 2027, when the Fed's hiking cycle should end.",
-   "priced": "About 12× trailing earnings after miners fell about 35% from their high: priced for more Fed hikes and a strong dollar.",
-   "bear": "Costs are at records and rising, miners fall faster than gold, and more Fed hikes would keep pressure on gold.",
-   "hurdle": "Gold must hold around $3,500 while the dollar stops climbing.",
+   "case": "Gold fell from nearly $5,600 in January to about $3,550, its worst year since 2013, on Fed-hike bets and a strong dollar. Most 2027 forecasts sit at $4,150–4,550 an ounce. With record costs near $1,930, every $100 on gold lifts miners' margins about 6%: if gold gets only half way to the low end of the forecasts, miners' earnings rise about 18% at 12× earnings; reaching it lifts them about 37%. With long dollar the most crowded trade, a turn in the dollar or the Fed is the catalyst.",
+   "priced": "About 12× trailing earnings, with gold about 37% below its January high: priced for more Fed hikes and a strong dollar.",
+   "bear": "Costs are at records and rising, the Fed is still raising rates (markets priced an 85% chance of a January hike), and miners fell with stocks this autumn, so they are not a reliable crash hedge.",
+   "hurdle": "Gold must hold around $3,500 while the dollar stops climbing, and miners must keep costs near $2,000 an ounce.",
    "top": {
     "name": "Newmont",
     "w": 11.5,
@@ -1563,7 +1563,13 @@
      "status": "pending",
      "note": ""
     }
-   ]
+   ],
+   "mid": {
+    "ours": 22,
+    "formula": 2,
+    "voo": 20,
+    "why": "The dashboard assumes zero growth for commodity funds. Our case: if gold gets half way to the low end of 2027 forecasts ($4,150), miners' earnings rise about 18% at 12× earnings; the full move is about +37%. It also moves differently from VOO most of the time, which helps your overall portfolio, though it fell with stocks this autumn."
+   }
   },
   "XBI": {
    "sleeve": "Growth beyond AI",
@@ -1638,72 +1644,6 @@
     "formula": -8,
     "voo": 20,
     "why": "The dashboard assumes zero growth, because few holdings have profits. Our case rests on takeovers: 55 buyouts of $50 million or more in 2026, the most this decade, about $170 billion in all, as patent cliffs keep buyers paying premiums even while the Fed raises rates."
-   }
-  },
-  "KWEB": {
-   "sleeve": "Growth beyond AI",
-   "role": "China's internet leaders, priced for no recovery",
-   "name": "China internet",
-   "n": 45,
-   "view": {
-    "type": "Contrarian",
-    "line": "Tencent, Alibaba, PDD, Meituan and NetEase at about 11× forward earnings after Chinese tech's worst year since 2008. Earnings are still forecast to grow about 13% a year; the price assumes they won't."
-   },
-   "kpi": [
-    [
-     "Forward P/E",
-     "10.8×"
-    ],
-    [
-     "Earnings growth",
-     "~13% a year"
-    ],
-    [
-     "2026",
-     "about −37%"
-    ]
-   ],
-   "why": "China's largest internet companies at about 11× forward earnings after a 37% fall in 2026.",
-   "case": "Weak consumer spending, heavy AI spending and price wars made 2027 profits hard to forecast, and the sector fell about 35–37% in 2026. Brokers still expect earnings to grow about 13% a year, and the sector trades near its five-year-low multiple. If profits simply arrive as forecast and the multiple recovers half way to its five-year average, the two-year return is about 30%.",
-   "priced": "About 11× forward earnings, near the five-year low of about 10× and below the five-year average of about 15× (Deutsche Bank, Dec 22).",
-   "bear": "Profits keep missing (more than half of the sector missed third-quarter revenue forecasts), price wars and AI spending eat margins, ByteDance remains a stronger unlisted rival, and US–China policy can move prices overnight.",
-   "hurdle": "Profits must stop falling short: 2027 results need to meet forecasts.",
-   "wrong": "Fourth-quarter results in March miss again and 2027 earnings forecasts are cut by more than 10%.",
-   "vs": "Over CQQQ and FXI: KWEB is the internet basket (45 holdings) rather than hardware; FXI is mostly state banks.",
-   "top": {
-    "name": "Tencent",
-    "w": 9.7,
-    "asof": "Dec",
-    "growth": "Brokers' preferred China AI name; earnings tied to games, ads and payments",
-    "pe": "About 10.8× 2027 adjusted earnings",
-    "test": "Supports",
-    "note": "Tencent and Alibaba are about 18% of the fund."
-   },
-   "signposts": [
-    {
-     "by": "2027-03-15",
-     "what": "China's National People's Congress (early March)",
-     "good": "New support for consumer spending",
-     "bad": "No new support",
-     "est": true,
-     "status": "pending",
-     "note": ""
-    },
-    {
-     "by": "2027-03-31",
-     "what": "Tencent and Alibaba quarterly results (March)",
-     "good": "Results meet forecasts and 2027 guidance holds",
-     "bad": "Another round of misses and forecast cuts",
-     "est": true,
-     "status": "pending",
-     "note": ""
-    }
-   ],
-   "mid": {
-    "ours": 30,
-    "formula": 13,
-    "voo": 20,
-    "why": "About 11× forward earnings, near the five-year low of 10× and below the five-year average of about 15×, with earnings forecast to grow about 13% a year. If profits arrive and half that valuation gap closes, two years return about 30%. The dashboard gives no credit for the discount."
    }
   },
   "URA": {
@@ -2270,6 +2210,18 @@
     "why": "Long-term contract prices at a record while the fund fell about 31% in 2026, trading with the AI selloff. Cameco's earnings are expected to roughly triple by 2028."
    },
    {
+    "etf": "GDX",
+    "t": "Gold miners",
+    "alt": "GLD",
+    "v": "Own",
+    "e": 1,
+    "x": 1,
+    "p": 0,
+    "c": 1,
+    "why": "Gold about 37% below its January high and below most 2027 forecasts; miners at 12× earnings gain about 6% of margin for every $100 on gold, and long dollar is the most crowded trade.",
+    "w": 8
+   },
+   {
     "t": "China internet",
     "etf": "KWEB",
     "alt": "CQQQ",
@@ -2277,9 +2229,9 @@
     "x": 1,
     "p": 0,
     "c": 1,
-    "v": "Own",
-    "w": 8,
-    "why": "China's internet leaders at about 11× forward earnings, near a five-year low, after a 37% fall; earnings are still forecast to grow about 13% a year."
+    "v": "Watch",
+    "w": 0,
+    "why": "About 11× forward earnings, but the cheapness has been a trap: down about 56% over five years after inflation, and after past drops of this size it rose over the next year only 2 times in 5."
    },
    {
     "etf": "VIS",
@@ -2292,18 +2244,6 @@
     "p": 0,
     "c": -1,
     "why": "Industrials should grow about 15% in 2027, like the market, but at about 22× forward earnings against 18×: no case above VOO."
-   },
-   {
-    "etf": "GDX",
-    "t": "Gold miners",
-    "alt": "GLD",
-    "v": "Watch",
-    "e": 0,
-    "x": 1,
-    "p": 0,
-    "c": 1,
-    "why": "Miners at 12× earnings, but their case needs a higher gold price; with gold flat, the middle case is well below VOO's.",
-    "w": 0
    },
    {
     "t": "Power grid",

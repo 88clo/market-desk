@@ -351,54 +351,6 @@
     }
    }
   ],
-  "KWEB": [
-   {
-    "v": 1,
-    "frm": "2026-12-31",
-    "to": null,
-    "approved": "2026-12-30",
-    "trigger": "initial",
-    "evidence": "Starting thesis for the 2027 record.",
-    "thesis": {
-     "view": {
-      "type": "Contrarian",
-      "line": "Tencent, Alibaba, PDD, Meituan and NetEase at about 11× forward earnings after Chinese tech's worst year since 2008. Earnings are still forecast to grow about 13% a year; the price assumes they won't."
-     },
-     "priced": "About 11× forward earnings, near the five-year low of about 10× and below the five-year average of about 15× (Deutsche Bank, Dec 22).",
-     "case": "Weak consumer spending, heavy AI spending and price wars made 2027 profits hard to forecast, and the sector fell about 35–37% in 2026. Brokers still expect earnings to grow about 13% a year, and the sector trades near its five-year-low multiple. If profits simply arrive as forecast and the multiple recovers half way to its five-year average, the two-year return is about 30%.",
-     "bear": "Profits keep missing (more than half of the sector missed third-quarter revenue forecasts), price wars and AI spending eat margins, ByteDance remains a stronger unlisted rival, and US–China policy can move prices overnight.",
-     "hurdle": "Profits must stop falling short: 2027 results need to meet forecasts.",
-     "wrong": "Fourth-quarter results in March miss again and 2027 earnings forecasts are cut by more than 10%.",
-     "why": "China's largest internet companies at about 11× forward earnings after a 37% fall in 2026.",
-     "signposts": [
-      {
-       "by": "2027-03-15",
-       "what": "China's National People's Congress (early March)",
-       "good": "New support for consumer spending",
-       "bad": "No new support",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      },
-      {
-       "by": "2027-03-31",
-       "what": "Tencent and Alibaba quarterly results (March)",
-       "good": "Results meet forecasts and 2027 guidance holds",
-       "bad": "Another round of misses and forecast cuts",
-       "est": true,
-       "status": "pending",
-       "note": ""
-      }
-     ],
-     "mid": {
-      "ours": 30,
-      "formula": 13,
-      "voo": 20,
-      "why": "About 11× forward earnings, near the five-year low of 10× and below the five-year average of about 15×, with earnings forecast to grow about 13% a year. If profits arrive and half that valuation gap closes, two years return about 30%. The dashboard gives no credit for the discount."
-     }
-    }
-   }
-  ],
   "XBI": [
    {
     "v": 1,
@@ -504,6 +456,63 @@
     }
    }
   ],
+  "GDX": [
+   {
+    "v": 1,
+    "frm": "2026-12-31",
+    "to": null,
+    "approved": "2026-12-30",
+    "trigger": "initial",
+    "evidence": "Starting thesis for the 2027 record.",
+    "thesis": {
+     "view": {
+      "type": "Contrarian",
+      "line": "A real contrarian call: the long dollar is now the most crowded trade and a record share of fund managers call gold undervalued, yet miners fell much more than gold. If the dollar trade unwinds, miners gain more than the metal."
+     },
+     "priced": "About 12× trailing earnings, with gold about 37% below its January high: priced for more Fed hikes and a strong dollar.",
+     "case": "Gold fell from nearly $5,600 in January to about $3,550, its worst year since 2013, on Fed-hike bets and a strong dollar. Most 2027 forecasts sit at $4,150–4,550 an ounce. With record costs near $1,930, every $100 on gold lifts miners' margins about 6%: if gold gets only half way to the low end of the forecasts, miners' earnings rise about 18% at 12× earnings; reaching it lifts them about 37%. With long dollar the most crowded trade, a turn in the dollar or the Fed is the catalyst.",
+     "bear": "Costs are at records and rising, the Fed is still raising rates (markets priced an 85% chance of a January hike), and miners fell with stocks this autumn, so they are not a reliable crash hedge.",
+     "hurdle": "Gold must hold around $3,500 while the dollar stops climbing, and miners must keep costs near $2,000 an ounce.",
+     "wrong": "Gold breaks below $3,300, or the big miners guide 2027 costs above $2,100 an ounce.",
+     "why": "Gold miners at about 12× earnings still clear about $1,690 an ounce over record costs, and the dollar they fell against is now the most crowded trade.",
+     "signposts": [
+      {
+       "by": "2027-01-27",
+       "what": "Fed January meeting",
+       "good": "No hike, or fewer signalled",
+       "bad": "Hike with more signalled",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-01-29",
+       "what": "Gold price at checkpoint",
+       "good": "At or above $3,500",
+       "bad": "Below $3,300",
+       "est": false,
+       "status": "pending",
+       "note": ""
+      },
+      {
+       "by": "2027-02-19",
+       "what": "Newmont and Agnico Eagle Q4",
+       "good": "2027 cost guidance at or below $2,000 an ounce, payouts up",
+       "bad": "Costs guided above $2,100",
+       "est": true,
+       "status": "pending",
+       "note": ""
+      }
+     ],
+     "mid": {
+      "ours": 22,
+      "formula": 2,
+      "voo": 20,
+      "why": "The dashboard assumes zero growth for commodity funds. Our case: if gold gets half way to the low end of 2027 forecasts ($4,150), miners' earnings rise about 18% at 12× earnings; the full move is about +37%. It also moves differently from VOO most of the time, which helps your overall portfolio, though it fell with stocks this autumn."
+     }
+    }
+   }
+  ],
   "INDA": [
    {
     "v": 1,
@@ -563,5 +572,5 @@
   ]
  },
  "changes": [],
- "note": "Version 1 of every thesis is the plan at the Dec 31, 2026 close. VIS and GDX were drafted on Dec 30 and dropped before the record began, so they have no version."
+ "note": "Version 1 of every thesis is the plan at the Dec 31, 2026 close. VIS and KWEB were drafted on Dec 30 and dropped before the record began, so they have no version."
 }

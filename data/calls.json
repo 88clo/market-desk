@@ -736,6 +736,22 @@
    "side": "cut",
    "what": "XLV (13% to 11%)",
    "why": "Health care's 2027 earnings growth of about 23% is second only to tech's, at close to the market's multiple; heavy crowding keeps it from scoring higher."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, final",
+   "sym": "GDX",
+   "side": "add",
+   "what": "GDX (0% to 8%)",
+   "why": "Gold about 37% below its January high and below most 2027 forecasts; miners at 12× earnings gain about 6% of margin for every $100 on gold, and long dollar is the most crowded trade."
+  },
+  {
+   "date": "2026-12-31",
+   "src": "2027 plan, final",
+   "sym": "KWEB",
+   "side": "cut",
+   "what": "KWEB (8% to 0%)",
+   "why": "About 11× forward earnings, but the cheapness has been a trap: down about 56% over five years after inflation, and after past drops of this size it rose over the next year only 2 times in 5."
   }
  ],
  "portfolios": [
@@ -943,6 +959,27 @@
     "VOO": 100
    },
    "why": "The starting plan for the 2027 record, set at the Dec 31 close. Every fund needs our own two-year middle case above VOO's, or, if already held, close to it. VIS and gold miners (GDX) failed and were replaced by China internet (KWEB) and uranium miners (URA); weights follow conviction, with no fund above 15% and AI-linked funds at 37%."
+  },
+  {
+   "id": "model-2026-12-31c",
+   "name": "2027 plan: ten funds, sized by conviction",
+   "date": "2026-12-31",
+   "weights": {
+    "WTAI": 14,
+    "SMH": 13,
+    "XLV": 11,
+    "IJR": 11,
+    "FLKR": 10,
+    "DXJ": 9,
+    "XBI": 8,
+    "URA": 8,
+    "GDX": 8,
+    "INDA": 8
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "The starting plan for the 2027 record, set at the Dec 31 close. Every fund needs our own two-year middle case above VOO's, or, if already held at a gain, close to it. Gold miners (GDX) return in place of China internet (KWEB): gold is far below its 2027 forecasts and miners add a different driver from VOO, while KWEB's cheapness has been a trap for five years. VIS stays out. Weights follow conviction, no fund above 15%, AI-linked funds at 37%."
   }
  ],
  "reviews": [
@@ -976,9 +1013,9 @@
     "IWM": 11,
     "EWY": 10,
     "EWJ": 9,
-    "CQQQ": 8,
     "IBB": 8,
     "URNM": 8,
+    "GLD": 8,
     "EPI": 8
    },
    "bench": {
@@ -992,7 +1029,7 @@
    "date": "2026-12-31",
    "weights": {
     "VIS": 20,
-    "GDX": 20,
+    "KWEB": 20,
     "IGV": 20,
     "GRID": 20,
     "IEMG": 20
