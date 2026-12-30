@@ -370,7 +370,7 @@ window.MD = (function () {
         (h.n ? '<div><small>Holdings</small><span>' + h.n + (h.n >= 21 ? ' \u2713 meets the 21-holding rule' : ' \u2717 below the 21-holding rule') + '</span></div>' : '') +
         (function () { var lv = live(L, s); return lv ? '<div><small>Today</small><span>' + lv + '</span></div>' : ''; })() + '</div>' +
       (h.signposts ? '<h5 class="hc-sph">Assumptions we are testing</h5><table class="hc-sp"><thead><tr><th>Date</th><th>What we watch</th><th class="ok">On track if</th><th class="no">Warning if</th></tr></thead><tbody>' + h.signposts.map(function (x) {
-        return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
+        return '<tr class="' + x.status + '"><td>' + mk[x.status] + sd(x.by) + (x.est ? '<small>est.</small>' : '') + '</td><td><b>' + esc(x.what) + '</b>' + (x.note ? '<small>' + esc(x.note) + '</small>' : '') + (x.expect ? '<small class="exp"><b>Our call (Dec 30):</b> ' + esc(x.expect) + '</small>' : '') + '</td><td>' + esc(x.good) + '</td><td>' + esc(x.bad) + '</td></tr>'; }).join('') + '</tbody></table>' : '') +
       '</div>';
   }
 

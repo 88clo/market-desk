@@ -367,11 +367,12 @@
     {
      "by": "2027-01-14",
      "what": "J.P. Morgan Healthcare Conference (Jan 11–14)",
-     "good": "2027 guidance at or above estimates from big pharma and insurers",
-     "bad": "Guidance cuts",
+     "good": "Eli Lilly's 2027 revenue guidance at or above consensus, and no large drugmaker cuts its outlook",
+     "bad": "Lilly, or two large drugmakers, guide below consensus",
      "est": false,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "A coin flip, about 50%. The question is how much price erosion Lilly assumes after its pricing deals, and Lilly is 16% of the fund. A miss would not end the thesis: the exit rule is the sector's 2027 growth forecast falling below 15%."
     },
     {
      "by": "2027-02-01",
@@ -588,11 +589,12 @@
     {
      "by": "2027-01-14",
      "what": "TSMC Q4 results",
-     "good": "2027 capex above 2026; AI revenue outlook held",
-     "bad": "Capex flat or cut",
+     "good": "2027 capex guided at $80 billion or more, and first-quarter gross margin at 65% or higher",
+     "bad": "Capex below $75 billion, or margin guided below 63%",
      "est": false,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 75%. Morgan Stanley expects $80–85 billion, about 30% above 2026, and JPMorgan up to $90 billion. Capex merely above 2026 was too easy a bar, so it now has to meet these expectations."
     },
     {
      "by": "2027-01-27",
@@ -675,7 +677,8 @@
      "bad": "Surprise hike; yen up 5% in a week",
      "est": false,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 85%. Markets price over 90% for no change and officials have reportedly opposed a January hike; the risk is the press conference moving the yen."
     },
     {
      "by": "2027-02-12",
@@ -904,12 +907,13 @@
    "signposts": [
     {
      "by": "2027-01-27",
-     "what": "Microsoft Q2 (Dec quarter)",
-     "good": "Cloud growth near 30%",
-     "bad": "Below 25%",
+     "what": "Microsoft fiscal Q2 (December quarter)",
+     "good": "Azure growth of 49% or more, as guided",
+     "bad": "Azure growth below 46%",
      "est": true,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 70%. Microsoft guided 49–50% and says demand exceeds the capacity it has; the risk is delayed third-party GPU capacity."
     },
     {
      "by": "2027-01-28",
@@ -1028,13 +1032,14 @@
    "vs": "Over small-company India funds: the broad large-company index, at a much lower multiple.",
    "signposts": [
     {
-     "by": "2027-01-17",
+     "by": "2027-01-16",
      "what": "HDFC Bank Q3 results",
-     "good": "Loan growth and margins improve",
-     "bad": "Both weaken",
+     "good": "Net interest margin above the 3.16% of September, with loans growing about 16%",
+     "bad": "Margin lower again",
      "est": true,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 60%. Management said margins bottomed and should improve from this quarter as loans reprice; results are due Jan 16."
     },
     {
      "by": "2027-02-01",
@@ -1105,11 +1110,12 @@
     {
      "by": "2027-01-27",
      "what": "Fed January meeting",
-     "good": "No hike, or fewer signalled",
-     "bad": "Hike with more signalled",
+     "good": "No hike, or a hike with a signal that the Fed may pause",
+     "bad": "A hike with a signal of more than the two the Fed's December projections imply",
      "est": true,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Neutral. A quarter-point hike is about 85% priced, so the hike itself is no news; the test is whether the Fed signals more than its projections. We expect a hike with no new signal. The first version, which counted any hike as bad, would have graded a priced event."
     },
     {
      "by": "2027-02-28",
@@ -1455,11 +1461,12 @@
     {
      "by": "2027-01-08",
      "what": "Samsung Q4 preliminary results",
-     "good": "Memory profit at or above estimates",
-     "bad": "Miss",
+     "good": "Operating profit at or above the ₩125–134 trillion brokers expect",
+     "bad": "Below ₩120 trillion",
      "est": true,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 65%. Memory prices kept rising through the quarter and Samsung beat in each recent quarter. The risk is the reaction: brokers already see growth slowing to about 5% in the first quarter of 2027, so the stock can fall on good news. Not a sell trigger; the exit rule is memory contract prices falling."
     },
     {
      "by": "2027-01-28",
@@ -1539,11 +1546,12 @@
     {
      "by": "2027-01-27",
      "what": "Fed January meeting",
-     "good": "No hike, or fewer signalled",
-     "bad": "Hike with more signalled",
+     "good": "No hike, or a hike with a signal that the Fed may pause",
+     "bad": "A hike with a signal of more than the two the Fed's December projections imply",
      "est": true,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Neutral. A quarter-point hike is about 85% priced, so the hike itself is no news; the test is whether the Fed signals more than its projections. We expect a hike with no new signal. The first version, which counted any hike as bad, would have graded a priced event."
     },
     {
      "by": "2027-01-29",
@@ -1552,7 +1560,8 @@
      "bad": "Below $3,300",
      "est": false,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Uncertain, about 55% good. Gold is at about $3,550, just above the $3,500 line, after a hike-driven fall. This is the weakest near-term signpost of the ten; the case rests on 2027 forecasts above $4,150, not on January."
     },
     {
      "by": "2027-02-19",
@@ -1614,11 +1623,12 @@
     {
      "by": "2027-01-14",
      "what": "J.P. Morgan Healthcare Conference (Jan 11–14)",
-     "good": "Three or more takeovers of XBI companies announced",
-     "bad": "None",
+     "good": "Two or more takeovers of XBI companies announced from Jan 4 to Jan 15",
+     "bad": "None, and financing slows",
      "est": false,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 60%, but the bar was set too high before. At last January's conference no major biotech takeover was announced, though three came the week before, so three or more in one week was mostly luck. The quarterly count below is the real test."
     },
     {
      "by": "2027-03-31",
@@ -1637,6 +1647,16 @@
      "est": true,
      "status": "pending",
      "note": ""
+    },
+    {
+     "by": "2027-03-31",
+     "what": "First-quarter biotech buyouts of $50 million or more upfront",
+     "good": "12 or more (2026 ran about 14 a quarter)",
+     "bad": "Fewer than 7",
+     "est": false,
+     "status": "pending",
+     "note": "",
+     "expect": "Likely good, about 65%. Patent expiries keep buyers coming, but rate rises make the checks smaller."
     }
    ],
    "mid": {
@@ -1693,7 +1713,8 @@
      "bad": "Below $90/lb",
      "est": false,
      "status": "pending",
-     "note": ""
+     "note": "",
+     "expect": "Likely good, about 85%. The long-term price was $99/lb at Christmas and has not fallen in a single month since mid-2025."
     },
     {
      "by": "2027-02-28",

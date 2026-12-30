@@ -468,3 +468,5 @@ body.an-lean #actnow ~ *:not(script):not(style):not(link):not(meta):not(title) {
 @media (max-width: 760px) { #actnow .pass-g { grid-template-columns: minmax(0, 1fr); } #actnow .md-rec td.hs { display: none; } }
 
 #actnow p.hc-mid { margin: 8px 0 4px; padding: 7px 10px; background: #f3f7ff; border-left: 3px solid #2f5fd0; border-radius: 4px; font-size: 13px; line-height: 1.4; } #actnow p.hc-mid small { color: var(--an-mut); }
+
+#actnow .hc-sp small.exp { display: block; margin-top: 3px; color: #2f5fd0; } #actnow .hc-sp small.exp b { color: #2f5fd0; }
