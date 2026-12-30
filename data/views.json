@@ -1138,6 +1138,56 @@
      "note": ""
     }
    ]
+  },
+  "VIS": {
+   "sleeve": "Growth beyond AI",
+   "role": "Industrial recovery",
+   "name": "US industrials",
+   "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund.",
+   "case": "After a year dragged down by a few names, analysts expect industrial earnings to grow about 15% in 2027, and its largest holding, GE Aerospace, about 14%. Jet engines, defense and machinery are driven by air travel, government budgets and factory spending rather than data-center permits.",
+   "priced": "About 22× forward earnings, and industrials were a popular holding in November.",
+   "bear": "It is not cheap, and its top holdings are richly valued; a slowing economy or a strong dollar would hit machinery and exporters.",
+   "hurdle": "Orders must hold up as the Fed raises rates.",
+   "top": {
+    "name": "GE Aerospace",
+    "w": 5.1,
+    "asof": "Oct 23",
+    "growth": "Earnings expected +14% in 2027 on revenue +12%",
+    "pe": "About 31× 2027 earnings",
+    "test": "Mixed",
+    "note": "Healthy growth, but expensive; the fund's case rests on the sector forecast."
+   },
+   "wrong": "Industrial earnings forecasts for 2027 fall below 10%.",
+   "vs": "Over GRID: the same broad industrial cycle with much less exposure to data-center politics; over XLI: a broader index at a similar fee.",
+   "signposts": [
+    {
+     "by": "2027-01-22",
+     "what": "GE Aerospace Q4 and 2027 outlook",
+     "good": "Outlook at or above estimates",
+     "bad": "Cut",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-01-30",
+     "what": "Caterpillar Q4",
+     "good": "Orders and backlog up",
+     "bad": "Orders down",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    },
+    {
+     "by": "2027-02-02",
+     "what": "January factory survey (ISM)",
+     "good": "Above 50 (expanding)",
+     "bad": "Below 48",
+     "est": true,
+     "status": "pending",
+     "note": ""
+    }
+   ]
   }
  },
  "groups": {
@@ -1524,7 +1574,7 @@
    }
   ]
  },
- "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Funds whose middle case beats VOO get a 13% slot, the rest 8.7%. At most four are AI-linked. No bonds or cash: keep those in safer money. Expect bigger swings than VOO in both directions.",
+ "holdings_note": "One plan: the same ten funds and weights as the private holdings page, which also handles taxes and timing. Funds whose middle case beats VOO get a 13% slot, the rest 8.7%. AI-linked funds are three of the ten, about a third of the weight. No bonds or cash: keep those in safer money.",
  "scorecard": {
   "intro": "Every theme scored on the four things that move returns, then graded monthly once owned. The goal is to beat VOO, so funds that would roughly match it don't earn a place.",
   "rows": [
@@ -1575,18 +1625,6 @@
     "v": "Own",
     "w": 8.7,
     "why": "Japan's profits keep compounding with reform-driven buybacks, at 15× earnings against 22× for VOO."
-   },
-   {
-    "t": "Power grid",
-    "etf": "GRID",
-    "alt": "PAVE",
-    "e": 1,
-    "x": 1,
-    "p": 1,
-    "c": 0,
-    "v": "Own",
-    "w": 8.7,
-    "why": "Grid equipment is sold out for years, so much of 2027's revenue is already in the order book."
    },
    {
     "t": "India",
@@ -1647,6 +1685,30 @@
     "p": -1,
     "c": -1,
     "why": "Pure memory: Samsung, Micron and SK hynix at about 4–5× forward earnings, priced for a downturn forecasters place late in 2027 or after."
+   },
+   {
+    "etf": "VIS",
+    "t": "US industrials",
+    "alt": "XLI",
+    "v": "Own",
+    "w": 8.7,
+    "e": 1,
+    "x": 0,
+    "p": 0,
+    "c": -1,
+    "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund."
+   },
+   {
+    "t": "Power grid",
+    "etf": "GRID",
+    "alt": "PAVE",
+    "e": 1,
+    "x": 1,
+    "p": 1,
+    "c": 0,
+    "v": "Watch",
+    "w": 0,
+    "why": "The holding most exposed to the fight over data-center construction in Congress and in towns; grid demand is real, but the policy path is now the main risk."
    },
    {
     "etf": "IEMG",
@@ -1842,7 +1904,7 @@
   ]
  },
  "checkpoints": {
-  "portfolio": "model-2026-12-30b",
+  "portfolio": "model-2026-12-30c",
   "bench": "VOO",
   "dates": [
    [

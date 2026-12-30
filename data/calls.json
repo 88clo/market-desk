@@ -584,6 +584,22 @@
    "side": "add",
    "what": "XLV (12.5% to 13%)",
    "why": "Health-care earnings are forecast to grow about 22–23% in 2027, second only to tech, though managers already own a lot of it."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (less AI)",
+   "sym": "GRID",
+   "side": "cut",
+   "what": "GRID (8.7% to 0%)",
+   "why": "Grid equipment is sold out for years, so much of 2027's revenue is already in the order book."
+  },
+  {
+   "date": "2026-12-30",
+   "src": "One plan (less AI)",
+   "sym": "VIS",
+   "side": "add",
+   "what": "VIS (0% to 8.7%)",
+   "why": "Industrials are forecast to grow earnings about 15% in 2027, third among sectors, with far less dependence on AI data-center politics than the grid fund."
   }
  ],
  "portfolios": [
@@ -728,6 +744,27 @@
     "VOO": 100
    },
    "why": "IEMG replaced by DRAM: IEMG's growth is mostly the same chip names diluted, so memory is now held directly at 8.7%, with GRID kept for power. Funds whose middle case beats VOO get 13%, the rest 8.7%."
+  },
+  {
+   "id": "model-2026-12-30c",
+   "name": "One plan: ten funds (Dec 30, less AI)",
+   "date": "2026-12-30",
+   "weights": {
+    "SMH": 13,
+    "WTAI": 13,
+    "XLV": 13,
+    "DXJ": 8.7,
+    "VIS": 8.7,
+    "INDA": 8.7,
+    "IJR": 8.7,
+    "SCHY": 8.7,
+    "LCTD": 8.7,
+    "DRAM": 8.7
+   },
+   "bench": {
+    "VOO": 100
+   },
+   "why": "GRID replaced by industrials (VIS) to cut exposure to data-center politics; AI-linked funds are now three of ten, about a third of the weight. Funds whose middle case beats VOO get 13%, the rest 8.7%."
   }
  ],
  "reviews": [
@@ -759,7 +796,7 @@
     "AIQ": 13,
     "VHT": 13,
     "EWJ": 8.7,
-    "PAVE": 8.7,
+    "XLI": 8.7,
     "EPI": 8.7,
     "IWM": 8.7,
     "IDV": 8.7,
@@ -778,7 +815,7 @@
    "weights": {
     "EWY": 20,
     "IGV": 20,
-    "IBB": 20,
+    "GRID": 20,
     "IEMG": 20,
     "COPX": 20
    },
