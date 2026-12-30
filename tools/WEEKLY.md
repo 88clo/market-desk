@@ -193,6 +193,8 @@ Every holding in the growth model answers six questions in data/views.json `hold
 - **21+ holdings:** every fund in the model must hold at least 21 distinct companies (count swaps of one company once). Record the count as `n` on each holding.
 - **Shadows** (calls.json `shadows`): rival funds and the watch list, tracked from the same date. If either beats the model by more than the noise band for two checkpoints, say so in the review and re-score the scorecard.
 
+- **Home page pictures:** the three dashboard cards on the home page (S&P path, stage gauge, model portfolio) are drawn from the `CARDS` block that `tools/build_hub.py` writes from prices.json, live.json, calls.json and views.json. Never hand-edit them: whenever a dashboard, prices or the model portfolio changes, run build_hub.py and update the claude.ai hub copy too.
+
 ### 2e. Living theses and the monthly review (1st of each month)
 
 - data/theses.json keeps every version of each holding's thesis (`tools/thesis.py`). Version 1 was frozen for the Dec 31, 2026 start. Never edit or delete a past version.
