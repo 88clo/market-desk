@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "label": "Wed, Dec 30",
+ "date": "2026-12-31",
+ "label": "Thu, Dec 31",
  "items": [
   {
    "cat": "Money",
@@ -20,21 +20,21 @@
   {
    "cat": "Politics",
    "g": "pol",
-   "head": "Kayleigh's Law makes no-contact orders last a lifetime",
-   "hook": "President Trump signed Kayleigh's Law on Dec 28. Federal judges must now issue a permanent no-contact order at sentencing for people convicted of certain violent or sexual crimes, with no fee for the victim.",
-   "deep": "The law is named for Kayleigh Kozak, who was abused by her soccer coach in sixth grade. He took a plea deal, served nine months and was released on lifetime probation; in 2020 he asked to end that probation early, and she had to testify again about 14 years after his sentencing. The judge said no, but she realized the protection from her abuser could end with his probation. The new order bars contact by any means, written, spoken, digital or in person, and continues after prison, probation or supervised release end. Sen. Mike Lee (R-Utah) led the Senate effort, which passed by voice vote. The path wasn't smooth: Sen. Cory Booker (D-N.J.) first blocked a quick-passage attempt over concerns about the bill's reach, and the two agreed to keep talking about possible changes next Congress. Kozak's testimony in April: \"Broken and overwhelmed, I had to do what no victim should ever have to do.\"",
-   "ask": "Should a court order protecting a victim ever expire once the offender has served their sentence?",
+   "head": "Trump tells Congress the Cuba strikes were 'limited'",
+   "hook": "In a formal letter to Senate President Pro Tempore Chuck Grassley, President Trump called Monday's airstrikes on Havana \"limited, measured, planned\" and said US forces \"remain postured to defend\" Guantanamo Bay and the US Embassy if Cuba escalates, AP reports.",
+   "deep": "The letter is the legal paperwork for a use of force taken without a vote of Congress, and it lands days before a new Congress is sworn in. The administration's case rests on several claims: that Cuba was \"developing and testing a weapons program\" of drones, missiles and underwater systems (Cuba denies it, and no evidence was offered), that Cuba gives US rivals a foothold, and what Defense Secretary Pete Hegseth called \"the Trump corollary to the Monroe Doctrine.\" Trump acknowledged there was no evidence of an imminent attack, and Democrats who were briefed said they heard nothing showing imminent danger. Diplomacy is running alongside: Secretary of State Marco Rubio was \"dispatched to deliver our terms\" and briefly phoned Raúl Castro's grandson after the operation. Watch whether the new Congress tests its war powers with a resolution, and whether the terms produce talks or more strikes.",
+   "ask": "When a president strikes without an imminent threat, who should decide what comes next: the White House or Congress?",
    "src": [
     [
-     "White House fact sheet, Dec 28",
-     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/"
+     "AP via PBS NewsHour, Dec 30",
+     "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
     ],
     [
-     "Deseret News, Dec 21",
-     "https://www.deseret.com/politics/2026/12/21/mike-lee-pass-bill-protecting-victims-from-convicted-offenders/"
+     "AP via PBS NewsHour, Dec 29",
+     "https://pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes"
     ]
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "cat": "World",
@@ -77,40 +77,40 @@
   {
    "cat": "New York",
    "g": "city",
-   "head": "Good Riddance Day shreds Hinge, exes and bad plumbing",
-   "hook": "At the 20th annual Good Riddance Day on Monday, people in Times Square wrote down what they wanted to leave in 2026 and had it shredded. Rain forced the event indoors.",
-   "deep": "Jess Morris, visiting from Maryland, shredded \"Negative people!\" Arie Zinger, single for a while, shredded her dating app, Hinge, saying she's out of the apps and hopes to meet her husband soon. Host Jonathan Bennett, who hosts Times Square's New Year's Eve, said the idea comes from a Latin American tradition of burning life-sized dolls on New Year's Eve to get rid of the old year's bad energy. This year added a twist for America's 250th: visitors could pledge to give to a cause by leaving a postcard at an Airstream in Times Square through Dec 29, to be mailed back to them on Jan 4. America Gives also picked 250 volunteers to steer $4,000 each, about $1 million in all, to nonprofits. Cassandra, an animal-rescue volunteer from Philadelphia who came with her dog Galileo, said she was \"so touched\" to direct money to another rescue.",
-   "ask": "What's the one thing from 2026 you'd feed to the shredder?",
+   "head": "New York's minimum wage freezes for the first time in years",
+   "hook": "On Jan. 1 New York's minimum wage stays at $17 an hour in the city, Long Island and Westchester and $16 elsewhere, after a small drop in statewide jobs tripped an \"off-ramp\" in the 2023 wage law. New Jersey rises to $16.48 and Connecticut to $17.48 the same day.",
+   "deep": "The 2023 law tied annual raises to inflation but built in brakes that suspend the increase when conditions such as falling statewide employment are met, and for the first time one has been triggered, ending three straight years of raises. The non-obvious angle is that an automatic, technocratic formula has turned a wage rise back into a political choice: Gov. Kathy Hochul now proposes changing the off-ramp so the inflation raise takes effect March 1 ($17.60 downstate, $16.55 elsewhere), which needs the Legislature. Mayor Zohran Mamdani wants $20 in 2027 and $30 by 2030, and some City Council members want the city to set its own standard, though its power to do so is unclear. Home care aides still get their scheduled raise to $20 downstate. Watch the budget session: whether Albany overrides its own brake when the economy is softening says a lot about how far the state will lean against a slowdown.",
+   "ask": "Should a wage formula built to take politics out of pay be overridden the first time it bites?",
    "src": [
     [
-     "CBS New York, Dec 28",
-     "https://www.cbsnews.com/newyork/news/times-square-good-riddance-day-2026/"
+     "ABC7 New York, Dec 29",
+     "https://abc7ny.com/story/ny-minimum-wage-frozen-nj-ct-workers-get-raises/20204793/"
     ],
     [
-     "Yahoo News, Dec 28",
-     "https://www.yahoo.com/news/articles/good-riddance-2026-yorkers-tourists-234316623.html"
+     "New York Governor's Office (primary)",
+     "https://governor.ny.gov/new-york-state-minimum-wage-2027"
     ]
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "cat": "Sports",
    "g": "sport",
-   "head": "Giants lose to Detroit but still lead the NFC East",
-   "hook": "The Lions beat the Giants 17-10 on Monday night for their fourth straight win. New York fell to 8-6-1 but still tops the NFC East, a game ahead of Washington (7-7-1), and plays at Dallas on Sunday.",
-   "deep": "Jahmyr Gibbs scored twice, giving him 23 scrimmage touchdowns this season, tying Randy Moss for the most by any player since 2007. Amon-Ra St. Brown caught five passes for 104 yards while playing with a broken rib; Dan Campbell called him \"the combination of a Ferrari and an old beat-up pickup truck.\" The Giants cost themselves points: Ben Sauls missed a 49-yard field goal, and John Harbaugh twice went for it on fourth down instead of kicking, once at the Detroit 27 with two seconds left in the half. \"We want to be an aggressive team that goes for it — most of the time,\" Harbaugh said. New York played without its top three cornerbacks, and quarterback J.J. McCarthy left late with an injured right thumb. Detroit lost safety Brian Branch to a hospital evaluation after a violent collision. Abdul Carter's take: \"We still control our own destiny.\"",
-   "ask": "Do you want a coach who goes for it on fourth down, even when it costs points?",
+   "head": "A federal probe unwinds Mark Walter's sports empire",
+   "hook": "The Dodgers' owner is selling most of what he built over 15 years: the Lakers to Josh Kushner and Bob Iger at a record $12.5 billion, his Chelsea stake, and deals in the works for the Sparks and the Cadillac F1 team, Entrepreneur reports, citing Bloomberg.",
+   "deep": "The trigger is a federal investigation into his finances: FBI agents seized Walter's laptop and phone from his private jet in September 2025, and his insurers later said they failed to correctly identify more than $20 billion sent to his other businesses, per Bloomberg. Walter has not been charged, says he did nothing wrong and insists the Dodgers are not for sale. The non-obvious angle is how much of modern sports runs on one person's financial structure: he bought the Lakers at a $10 billion valuation and is selling barely a year later at $12.5 billion (Front Office Sports), so even a forced exit made money, which shows how hot team values are. Watch who buys the Sparks and the F1 team, whether the probe reaches the Dodgers, and whether leagues tighten scrutiny of where owners' money comes from.",
+   "ask": "Should leagues vet the money behind a buyer as hard as they vet the buyer?",
    "src": [
     [
-     "ESPN (AP recap), Dec 28",
-     "https://www.espn.com/nfl/recap?gameId=401873155"
+     "Entrepreneur, Dec 30 (citing Bloomberg, Dec 29)",
+     "https://www.entrepreneur.com/business-news/he-spent-15-years-building-a-sports-empire-it-fell-apart-in-a-few-months"
     ],
     [
-     "Fox Sports, Dec 28",
-     "https://www.foxsports.com/stories/nfl/new-york-giants-vs-detroit-lions-nfl-takeaways-december-28-2026"
+     "Front Office Sports via Yahoo Sports, Dec 15",
+     "https://sports.yahoo.com/sports-business/articles/lakers-sale-wnba-cba-2026-110000563.html"
     ]
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "cat": "Tech",
@@ -134,17 +134,21 @@
   {
    "cat": "Science",
    "g": "sci",
-   "head": "Most New Year's resolutions survive the year, study finds",
-   "hook": "A Stockholm University study in PLOS One followed people monthly for a year and found about six in ten were still largely keeping their resolutions in December. It was published Dec 28.",
-   "deep": "Persistence slipped but didn't collapse: 81% were keeping their resolutions fully or partly at the end of January and 67% in April. Men and women did about the same (60% and 59%). The most common goals were exercise (32%), weight loss (13%) and eating better (11%). The surprise is what didn't help: people given classic advice, such as getting a friend's support, setting milestones or making goals specific and measurable, did no better than people given no advice at all. Lead researcher Per Carlbring says the secret isn't trying harder but taking a long view. One caveat worth knowing: Carlbring and two co-authors get royalties from a book on resolutions based partly on this study. Next, they plan to test an AI coach with regular check-ins through 2027.",
-   "ask": "Are you making a resolution this year, and does knowing most people keep theirs change it?",
+   "head": "The year AI claimed three Millennium Prize problems",
+   "hook": "In a little over three months, AI labs announced solutions to Navier-Stokes, the Birch and Swinnerton-Dyer conjecture and, via Anthropic's Claude, a claimed proof of the Riemann hypothesis. Quanta's year-end look calls 2026 the year mathematics changed forever.",
+   "deep": "The latest claim, OpenAI's Dec. 19 proof of Birch and Swinnerton-Dyer, comes as an 896-page manuscript plus a Lean formal proof of nearly 2.1 million lines that MIT's Andrew Sutherland checked; Bartosz Naskręcki calls it \"the deepest discovery in number theory in many years,\" and Duke's Samit Dasgupta credits AI with \"theory-building at the highest level\" while admitting he does not fully understand the technique. That is the non-obvious tension: machine-checked does not mean understood. Quanta says mathematicians are still struggling to follow the Riemann proof, and across 30 interviews it found excitement alongside bewilderment, anxiety and, for some, grief. Galyna Livshyts of Georgia Tech wonders whether anyone will care about her own work in 50 years. Watch 2027 for whether human experts can actually absorb these proofs, and whether the Clay Institute pays out for results no person fully grasps.",
+   "ask": "If a proof is verified by computer but understood by no one, has humanity learned anything?",
    "src": [
     [
-     "Brightsurf (Stockholm University release), Dec 28",
-     "https://www.brightsurf.com/news/LN2453K1/dont-give-up-new-years-resolutions-are-more-successful-than-you-might-think.html"
+     "Quanta Magazine, Dec 23",
+     "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+    ],
+    [
+     "Quanta Magazine, Dec 21",
+     "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
     ]
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "cat": "Climate",
