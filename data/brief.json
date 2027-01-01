@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "label": "Thu, Dec 31",
+ "date": "2027-01-01",
+ "label": "Fri, Jan 1",
  "items": [
   {
    "cat": "Money",
@@ -115,21 +115,21 @@
   {
    "cat": "Tech",
    "g": "sci",
-   "head": "AI-aided hackers hit 50+ Chinese payment firms",
-   "hook": "Hackers using AI tools broke into links between companies and Chinese banks and sent fraudulent transfers, Caixin reported, hitting settlement accounts tied to more than 50 payment providers. At least one company lost millions of yuan.",
-   "deep": "The latest wave came on Christmas Eve. According to Security Affairs, the attackers got in through weak spots in office and accounting software, then altered code to issue fake payment orders through direct bank connections; in one case a \"fourth-party\" provider's interface let them reach merchants they had no direct contact with. The unsettling part is how simple it was: no exotic tools needed. Caixin called it the first reported case in mainland China since a global wave of AI-assisted attacks on financial firms began in late September. Group-IB counted AI-driven intrusions at 54 financial organizations worldwide from August to early December, up from one in the first half of the year, and recovered logs showing an AI agent generated more than 2,000 attack templates by itself. Who did it is unknown. Software maker Kingdee advised second approvals, payee whitelists and transfer limits.",
-   "ask": "Would you accept an extra approval step on every payment if it stopped this kind of theft?",
+   "head": "A hacker stole code from two of Google's new Gemini models",
+   "hook": "Google says an attacker used a weakness involving an employee credential to break into a cloud testing environment and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. Experts quoted by Reuters called it the first disclosed theft of AI technology from a major Silicon Valley firm.",
+   "deep": "The break-in happened on Dec 24-25 and Google disclosed it in a blog post on Dec 29; Alphabet reported it to the SEC as a material cybersecurity incident, and the FBI is reportedly investigating. Google says it cut off access and found no sign of tampering, insider help, or access to customer, user or training data, or to its other models. The open question is what \"model code\" means: the software that runs the model, or the weights, the learned numbers that are the model itself. A person close to the investigation told the FT recreating either model would be \"hard,\" but if weights were taken, attackers could run them without Google's safety guardrails. The larger lesson is the old one: billions spent securing frontier models can be undone by one weak login. Alphabet shares fell nearly 2% before paring losses. Watch for whether weights are confirmed taken and what the SEC filing says.",
+   "ask": "Should frontier AI models be guarded like trade secrets or like weapons-grade material?",
    "src": [
     [
-     "SCMP, Dec 27",
-     "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+     "Reuters via SCMP, Dec 30",
+     "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
     ],
     [
-     "Security Affairs, Dec 27",
-     "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+     "The New Stack, Dec 30",
+     "https://thenewstack.io/google-gemini-code-theft/"
     ]
    ],
-   "updated": "2026-12-29"
+   "updated": "2027-01-01"
   },
   {
    "cat": "Science",
@@ -153,17 +153,17 @@
   {
    "cat": "Climate",
    "g": "sci",
-   "head": "New permitting law curbs states' power over pipelines",
-   "hook": "The Bipartisan American Affordability and Jobs Act, signed in December to speed energy projects, narrows what states and tribes can weigh when they certify pipelines and transmission lines under the Clean Water Act, Inside Climate News reports.",
-   "deep": "Under Section 401, states and tribes may now consider only pollutants a pipeline or power line puts directly into federal waters, not effects like streambank erosion or warmer water, and must show \"clear and convincing evidence\" that any condition is necessary and \"least burdensome.\" Their review window shrinks from a year to nine months; miss it and the review is waived with no court challenge. Wetland general permits stretch from five to 10 years. The law cuts both ways: it was built to speed renewables and transmission as much as gas and mining, and developers like the certainty, says Allen Matkins attorney Jennifer Jeffers. Critics, including 15 state attorneys general and D.C., warned of more litigation; NRDC's Jon Devine says it \"all but eliminates\" state authority for those projects. Watch the courts, which will define what \"least burdensome\" means, and states that may pass their own backstop laws.",
-   "ask": "If faster permits are the price of building clean power at scale, how much local veto are you willing to give up?",
+   "head": "Wind overtakes gas as Britain's power use starts rising",
+   "hook": "UK electricity demand rose about 1.5% in 2026, the third straight year of growth after more than a decade of decline, Carbon Brief finds. About half the rise came from electric cars, a quarter from data centres and a fifth from air conditioning.",
+   "deep": "The country that led the rich world's fall in power use is now seeing the reverse, driven by the same forces that will shape every grid: EVs (over 8TWh of charging), AI data centres and heat. Summer 2026 was the UK's hottest on record, and cooling demand in its big cities more than tripled. Supply kept up on the clean side: renewables hit a record 49% of generation and clean power a record 60%, and wind (94TWh) passed gas (91TWh) as the largest single source. The catch is the grid: a record 12TWh of wind was switched off for lack of wires, and total constraint costs rose 59% to £2.3 billion, pushed up by gas prices during the Hormuz crisis. Carbon Brief estimates wind and solar saved £5.9 billion in gas imports during that crisis. The FT reports the government has quietly dropped its 95% clean-power-by-2030 target. Watch Hornsea 3 and East Anglia 3, which started generating in December.",
+   "ask": "If demand for power is growing again, is the real bottleneck now generation or the grid?",
    "src": [
     [
-     "Inside Climate News, Dec 30",
-     "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/"
+     "Carbon Brief, Jan 1",
+     "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026"
     ]
    ],
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "cat": "Film",
@@ -187,21 +187,21 @@
   {
    "cat": "Stage",
    "g": "cult",
-   "head": "A scientist donor saves 'Galileo' and gives seats away",
-   "hook": "Broadway's rock musical \"Galileo,\" starring Raúl Esparza at the Shubert, had posted a Jan 10 closing notice. An anonymous philanthropist \"from the scientific community\" has extended it to Jan 24, with free seats for students, educators, scientists and clergy.",
-   "deep": "Producers posted the closing notice on Dec 15 for the $23 million production; Esparza announced the reprieve himself at curtain call. From Jan 13 to Jan 24 the free tickets come through an expansion of the show's Map the Sky Initiative. The guest list is the clever part: a show about a scientist tried by the Church is now offering free seats to both scientists and clergy. The rescue comes as Broadway overall is doing well: the Broadway League says the 2026-27 season passed $1 billion in grosses after its best week yet, $50.1 million for the week ending Dec 20, led by \"Hamilton\" at $3.96 million, though the season still trails last year's record pace by about 6%.",
-   "ask": "If you could fund free Broadway seats for one group of people, who would you pick?",
+   "head": "The Shuberts' plan to rebuild the Imperial, paid in air",
+   "hook": "The Shubert Organization wants a 21,000-square-foot expansion of the 1923 Imperial Theatre, a landmark, and in return would get about 266,000 square feet of development rights to use elsewhere in the Theatre District. Manhattan Borough President Brad Hoylman-Sigal has backed the plan.",
+   "deep": "The money behind this is air. Under a 1988 zoning system, owners of landmark Broadway houses can sell or move the unused building rights above their theatres as long as the venues stay theatres. That is how a century-old hall gets new dressing rooms with accessible showers, a wider lobby, lounges, better sightlines and modern light and sound. The Imperial, where \"Les Misérables\" ran for 12 years and Billy Crystal's \"860\" plays now, sits next to a vacant lot that may be where the rights end up, though any tower there would need its own city review. Nobody opposes the plan outright, but Hoylman-Sigal and Community Board 5 want City Planning to look again at what owners pay into the Theater Subdistrict Fund in exchange. Broadway can afford to modernize: Christmas week grossed $56.35 million, the most since 2018 and less than $2 million short of the all-time weekly record.",
+   "ask": "Should a landmark theatre be able to pay for its own renovation by selling the sky above it?",
    "src": [
     [
-     "Bushwick Daily, Dec 25",
-     "https://bushwickdaily.com/arts-culture/anonymous-science-donor-extends-broadways-23-million-galileo-through-jan-24-with-free-tickets/"
+     "Playbill, Dec 28",
+     "https://playbill.com/article/manhattan-borough-president-brad-hoylman-sigal-throws-support-behind-imperial-theatre-renovation-plans"
     ],
     [
-     "Bushwick Daily, grosses",
-     "https://bushwickdaily.com/news/broadway-hits-1-billion-in-2026-27-grosses-after-501m-week/"
+     "Playbill, grosses, Dec 29",
+     "https://playbill.com/article/christmas-brings-the-largest-weekly-box-office-since-2018-and-more-from-last-weeks-broadway-grosses"
     ]
    ],
-   "updated": "2026-12-29"
+   "updated": "2027-01-01"
   }
  ]
 }
